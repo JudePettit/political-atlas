@@ -346,23 +346,24 @@
     "executive": {
       "leader": "headOfGovernment",
       "headOfState": { "name": "Felipe VI", "title": "King", "since": "2014" },
-      "headOfGovernment": { "name": "Pedro Sánchez", "title": "President of the Government", "party": "PSOE", "since": "2018" },
-      "governingParties": ["PSOE", "Sumar (minority coalition)"]
+      "headOfGovernment": { "name": "Pedro Sánchez", "title": "President of the Government (acting since the 29 Nov 2026 election)", "party": "PSOE", "since": "2018" },
+      "governingParties": ["PSOE (acting)", "Sumar (acting; minority coalition)"]
     },
     "legislature": [
-      { "name": "Congress of Deputies (350)", "control": "Dissolved — snap election 29 Nov 2026", "detail": "Minority government lost key housing votes after Junts withdrew support." },
-      { "name": "Senate (266)", "control": "People's Party majority" }
+      { "name": "Congress of Deputies (350)", "control": "Elected 29 Nov 2026; the new Congress meets on 23 Dec 2026", "detail": "Provisional count, 99.99% counted: PP 132, PSOE 116, Vox 52, ERC 11, Frente Amplio 10, EH Bildu 7, Junts 5, Adelante Andalucía 4, Compromís 3, BNG 3, PNV 3, Coalición Canaria 2, UPN-PP 2. A majority is 176; the PP and Vox together hold 184 seats, 186 with UPN-PP." },
+      { "name": "Senate (266)", "control": "Elected 29 Nov 2026; the new Senate meets on 23 Dec 2026", "detail": "Provisional count: the PP won 128 of the directly elected seats, including 2 for UPN-PP, a majority of them. The other senators are appointed by the regional parliaments." }
     ],
     "judiciary": "Constitutional Court and Supreme Court; corruption probes touch PSOE figures.",
     "elections": [
       { "name": "General election", "date": "2023-07-23", "status": "held" },
-      { "name": "Snap general election", "date": "2026-11-29", "status": "upcoming", "note": "Called on 5 Oct 2026; polls favour PP, possibly with Vox." }
+      { "name": "Snap general election", "date": "2026-11-29", "status": "held", "note": "Called on 5 October 2026 and held on 29 November 2026. Interior Ministry provisional count with 99.99% counted, as published by the press; turnout 79.52%. Congress of Deputies (350 seats; 176 for a majority): PP 132 (32.53%), PSOE 116 (28.87%), Vox 52 (16.10%), ERC 11 (3.00%), Frente Amplio 10 (5.07%), EH Bildu 7 (1.81%), Junts 5 (1.51%), Adelante Andalucía 4 (1.91%), Compromís 3 (1.39%), BNG 3 (1.01%), PNV 3 (0.90%), Coalición Canaria 2 (0.45%), UPN-PP 2 (0.41%). The PP and Vox together hold 184 seats, 186 with UPN-PP. In the Senate the PP won 128 of the directly elected seats, including 2 for UPN-PP, a majority of them. The final count by the electoral boards has not been published. The new Cortes meet on 23 December 2026; until a new government takes office, Sánchez's government continues in office as a caretaker (en funciones)." },
+      { "name": "General election (due)", "date": "2030", "status": "upcoming", "note": "Due by the end of the four-year term of the Cortes elected in 2026 (Article 68 of the Constitution), unless they are dissolved earlier." }
     ],
-    "synopsis": "Sánchez called a snap election for 29 November 2026 after parliament rejected his housing decrees. The Socialists trail the People's Party in polls.",
+    "synopsis": "Sánchez called a snap election for 29 November 2026 after parliament rejected his housing decrees. On the provisional count the People's Party came first with 132 of the 350 seats in the Congress, ahead of the Socialists with 116 and Vox with 52; the PP and Vox together hold 184 seats, more than the 176 needed for a majority. No new government has been formed: the new Cortes meet on 23 December 2026, and Sánchez's government continues in office as a caretaker until a new one takes office.",
     "policies": ["Housing affordability and rent regulation", "Labour-market and minimum-wage policy", "Migration regularisation", "Catalan amnesty and regional financing"],
     "challenges": ["Housing crisis and protests", "Corruption investigations", "No budget passed since 2023", "Migration pressure (Ceuta, Canaries)"],
-    "lastVerified": "2026-10-25",
-    "reviewNote": "Snap election on 29 Nov 2026 — update result."
+    "lastVerified": "2026-11-30",
+    "reviewNote": "The 29 Nov 2026 results are the Interior Ministry's provisional count with 99.99% counted, as published by El Español, Público and The Objective (29-30 Nov); the ministry's own results site refused access and was not read. Seats and vote shares agree in Público and The Objective; El Español and Público count the PP's seats as 134 including the 2 of UPN-PP. The PP's 128 elected senators include 2 for UPN-PP (Público; The Objective lists PP 126 and UPN-PP 2 separately). The Objective's list of elected senators adds up to 209, one more than the 208 the electoral law provides, so the record gives no total of elected seats. The constitutive sessions of both chambers on 23 Dec 2026 at 10:00 are set by Royal Decree 806/2026 (BOE, 6 Oct 2026). Under Article 101 of the Constitution the outgoing government continues in office until the new one takes office; Público calls Sánchez president 'en funciones'. Not yet published: the final count by the electoral boards and any investiture timetable. Update the executive when a new President of the Government takes office."
   },
   {
     "iso3": "PRT", "iso2": "pt", "numeric": "620", "name": "Portugal", "region": "Europe",

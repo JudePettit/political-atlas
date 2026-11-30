@@ -473,8 +473,8 @@
       {
         "name": "Local (sectional) elections and Citizen Participation and Social Control Council (CPCCS) election",
         "date": "2026-11-29",
-        "status": "upcoming",
-        "note": "Brought forward from 14 February 2027. Voters elect 23 prefects, 222 mayors, councillors, parish boards and seven CPCCS councillors; the campaign runs from 12 to 26 November 2026."
+        "status": "held",
+        "note": "Brought forward from 14 February 2027 and held on 29 November 2026 for 23 prefects, 222 mayors, councillors, parish boards and seven CPCCS councillors. The results are the National Electoral Council's (CNE) preliminary count: by mid-morning on 30 November it had processed 89.69% of the tally sheets nationally, and the official count may take up to ten days. No quick count was run. The CNE president, José Cabrera, said turnout was above 80%. In Quito the mayor, Pabel Muñoz, was re-elected with 39.87% (99.25% counted), and Harold Burbano of ADN (21.14%) conceded. Guayaquil was undecided: Cynthia Viteri of ADN had 36.29% and Fiorella Icaza 35.97% with 97.96% counted, and the Guayas provincial electoral board paused its review of the remaining tally sheets on 30 November. In Cuenca Juan Cristóbal Lloret led with 39.79% (99.63% counted). ADN led in seven of the 23 prefectures, including Guayas (Andrés Guschmer, 39.68%), Azuay and Manabí; in Pichincha Alexandro Tonello led Giovanna Ubidia of ADN. The seven CPCCS councillors had not been decided."
       },
       {
         "name": "General election (president and National Assembly)",
@@ -483,7 +483,7 @@
         "note": "Next presidential and legislative election due by law at the end of the 2025–2029 term."
       }
     ],
-    "synopsis": "Daniel Noboa of National Democratic Action, first elected in a 2023 snap election, won a full term in April 2025 and governs with a working majority in the National Assembly. His government has focused on a militarized response to organized crime, including repeated states of exception, but voters rejected all four of his referendum questions in November 2025, including a call for a new constitution. Nationwide local elections are scheduled for 29 November 2026.",
+    "synopsis": "Daniel Noboa of National Democratic Action, first elected in a 2023 snap election, won a full term in April 2025 and governs with a working majority in the National Assembly. His government has focused on a militarized response to organized crime, including repeated states of exception, but voters rejected all four of his referendum questions in November 2025, including a call for a new constitution. In the local elections of 29 November 2026, on the preliminary count, ADN led in seven of the 23 prefectures, Pabel Muñoz was re-elected mayor of Quito, and the race for mayor of Guayaquil was too close to call.",
     "policies": [
       "Militarized security policy against organized crime and drug-trafficking gangs, including repeated states of exception, curfews and a larger military role in internal security",
       "Building new maximum-security prisons, such as El Encuentro in Santa Elena, which began receiving prisoners in November 2025",
@@ -495,10 +495,10 @@
       "Legal disputes with the Constitutional Court over security measures and urgent laws",
       "Voters' rejection of the government's November 2025 referendum proposals, including a new constitution",
       "Human rights concerns raised about the use of the military in internal security",
-      "Frequent elections: the November 2026 local vote is the sixth electoral process in less than four years"
+      "Frequent elections: the November 2026 local vote was the sixth electoral process in less than four years"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Not confirmed: the Social Christian Party's February 2025 seat count (4 on its own, 5 with an allied list in some sources), and the current size of the pro-government bloc (about 78 members, from a single source)."
+    "lastVerified": "2026-11-30",
+    "reviewNote": "Not confirmed: the Social Christian Party's February 2025 seat count (4 on its own, 5 with an allied list in some sources), and the current size of the pro-government bloc (about 78 members, from a single source). The 29 Nov 2026 local results are the CNE's preliminary count as reported by Primicias, El Comercio, Vistazo and Bloomberg Línea on 30 Nov; the CNE's own site refused access and was not read. Turnout 'above 80%' is the CNE president's statement on 29 Nov, not a published figure. Guayaquil's mayor, the seven CPCCS councillors and results by party for the 222 mayors had not been published; check the CNE's official count and proclamations."
   },
   {
     "iso3": "GUY",
