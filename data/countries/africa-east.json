@@ -56,7 +56,7 @@
         "name": "Presidential election",
         "date": "2027-05-03",
         "status": "upcoming",
-        "note": "The election commission has set the vote for 3 May 2027, with campaigning from 10 to 30 April, a possible second round on 1 June and a budget of about 115.8 billion Burundian francs. On 27 November 2026 it accepted 7 of the 10 candidacy files: President Ndayishimiye (CNDD-FDD), Abel Gashatsi (UPRONA), Gabriel Banzawitonde (APDR), Francis Rohero (FP Ineza), Nestor Girukwishaka (CNL) and the independents Abel Nduwimana and Dieudonné Nahimana. It rejected two other files and the independent bid of the opposition leader Agathon Rwasa, ruling that he was still a member of the CNL. Rejected candidates may appeal to the Constitutional Court, and the final list is due on 6 December. The presidential term is seven years."
+        "note": "The election commission (CENI) announced the 3 May 2027 date on 8 May 2026, with campaigning from 10 to 30 April 2027, a possible second round on 1 June and a budget of about 115.8 billion Burundian francs. Candidates could file from 13 to 22 November 2026; President Ndayishimiye (CNDD-FDD) filed first, on 13 November. On 27 November 2026 the CENI accepted 7 of the 10 candidacy files: Ndayishimiye, Abel Gashatsi (UPRONA), Gabriel Banzawitonde (APDR), Francis Rohero (FP Ineza), Nestor Girukwishaka (CNL) and the independents Abel Nduwimana and Dieudonné Nahimana. It rejected Valentin Kavakure, Aloys Kamenyero and the opposition leader Agathon Rwasa. Rwasa, the 2020 runner-up, had filed as an independent, and the CENI said he made a 'false declaration' because he was still a party member. His team said it would appeal to the Constitutional Court, which received appeals on 28 and 29 November. The final list of candidates is due on 6 December. The presidential term is seven years."
       },
       {
         "name": "National Assembly election",
@@ -65,22 +65,23 @@
         "note": "Next election due by law in 2030."
       }
     ],
-    "synopsis": "Burundi is a presidential republic ruled by the CNDD-FDD since 2005. President Évariste Ndayishimiye has been in office since 2020 and is the party's candidate for the 2027 presidential election. After the 2025 legislative and Senate elections, the ruling party holds every elected seat in both chambers of parliament. Ndayishimiye has also chaired the African Union since February 2026.",
+    "synopsis": "Burundi is a presidential republic ruled by the CNDD-FDD since 2005. President Évariste Ndayishimiye has been in office since 2020, has chaired the African Union since February 2026, and is the ruling party's candidate in the presidential election of 3 May 2027. The ruling party holds every elected seat in both chambers of parliament, and the electoral commission has excluded the main opposition leader, Agathon Rwasa, from the provisional list of presidential candidates.",
     "policies": [
       "Long-term development plan aiming for Burundi to be an emerging country by 2040 and a developed one by 2060",
       "Territorial reform that cut the number of provinces and communes in 2025",
       "Military cooperation with the Democratic Republic of the Congo against the M23 rebels in the east of that country",
       "Frequent cabinet reshuffles, including in January and April 2026, ahead of the 2027 presidential election",
-      "Chairing the African Union in 2026"
+      "Chairing the African Union in 2026, with water security and sanitation as the year's theme"
     ],
     "challenges": [
       "Severe poverty, a shortage of foreign currency, fuel shortages and high inflation",
       "Spillover from the conflict in eastern DR Congo and tense relations with Rwanda",
       "Little room for opposition parties and civil society, and a parliament with no opposition",
       "Rapid population growth and food insecurity in a largely farming economy",
-      "Exclusion of the main opposition leader, Agathon Rwasa, from the 2027 presidential race"
+      "The electoral commission's exclusion of the main opposition leader, Agathon Rwasa, from the 2027 presidential race, now under appeal"
     ],
-    "lastVerified": "2026-11-27"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed on 2026-12-01: President Ndayishimiye and Prime Minister Ntahontuye (in office since 5 August 2025) are still in office. Ndayishimiye has chaired the African Union since 14 February 2026. The presidential election is set for 3 May 2027, and on 27 November 2026 the CENI accepted 7 of 10 candidacy files and rejected Rwasa, Kavakure and Kamenyero. Search limits stopped me before I could confirm the following, so I kept the existing values: (1) whether the Constitutional Court has ruled on Rwasa's appeal; the final list is due on 6 December; (2) the party labels of the other accepted candidates, the second-round date and the election budget; (3) the 2025 seat counts in both chambers and the dates of the 2026 cabinet reshuffles; (4) any new developments on the DR Congo and Rwanda front."
   },
   {
     "iso3": "COM",
@@ -157,8 +158,8 @@
       "Poverty, reliance on imports and high fuel prices",
       "Dangerous migration by boat toward Mayotte"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Not confirmed by two independent sources: the date Speaker Moustadroine Abdou was re-elected (4 April 2025), and 3 April 2019 as the start of Azali Assoumani's current tenure after the 2019 interim period."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "The 2026-12-01 review could not check any facts against current sources because the web search tool failed (a timeout, then repeated tool-limit errors). Every value is kept from the 2026-11-13 record and needs re-checking, including any reshuffle, change of status or developments after mid-November 2026. Still unconfirmed by two independent sources from the earlier review: the date Speaker Moustadroine Abdou was re-elected (4 April 2025), and 3 April 2019 as the start of Azali Assoumani's current tenure after the 2019 interim period."
   },
   {
     "iso3": "DJI",
@@ -180,7 +181,8 @@
       "headOfGovernment": {
         "name": "Abdoulkader Kamil Mohamed",
         "title": "Prime Minister",
-        "since": "2013-03"
+        "party": "People's Rally for Progress (RPP)",
+        "since": "2013-04-01"
       },
       "governingParties": [
         "Union for the Presidential Majority (UMP)"
@@ -225,12 +227,11 @@
     "challenges": [
       "High external debt, much of it owed to China for the Addis Ababa railway and other infrastructure",
       "Revenue shortfalls, which led to a 2.2% cut in the 2026 budget in October 2026",
-      "Uncertainty over who will succeed a 78-year-old president who has held power since 1999",
+      "Uncertainty over who will succeed a 79-year-old president who has held power since 1999",
       "Restrictions on the media and the opposition, and limited political competition",
       "Instability in the Horn of Africa and the Red Sea that affects port trade"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "A Dawan Africa report of 22 October 2026 calls Ali Hassan Bahdon, the Minister of Justice, 'interim Prime Minister'. No other source reports a change of prime minister: Abdoulkader Kamil Mohamed was reappointed in May 2026 and is reported acting as Prime Minister on 21 September 2026, so Bahdon was most likely standing in during an absence, but this is not confirmed. If Kamil has left office, update the head of government and consider setting the status to in-flux. Kamil's party could not be confirmed."
+    "lastVerified": "2026-12-01"
   },
   {
     "iso3": "ERI",
@@ -283,13 +284,13 @@
       "Improving relations with the United States, which on 18 September 2026 let its 2021 Ethiopia-related sanctions order lapse and removed Eritrea's ruling party and armed forces from its sanctions list"
     ],
     "challenges": [
-      "Risk of war with Ethiopia over the border, Tigray and Ethiopia's push for access to the Red Sea, including the port of Assab",
+      "Risk of a wider regional war with Ethiopia amid renewed fighting in northern Ethiopia, disputes over Tigray and Ethiopia's push for access to the Red Sea, including the port of Assab",
       "No elections, no implemented constitution and no functioning legislature",
       "Arbitrary detention, restrictions on rights and large numbers of people leaving the country",
       "Succession uncertainty, as the president turned 80 in February 2026"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Not fully confirmed: how the 75 members of the transitional National Assembly who are not central committee members were chosen (sources variously say by regional assemblies, from the 1997 Constituent Assembly, or by appointment); whether the Supreme Court was ever set up or has been defunct since 2001-2002, and whether the special courts still sit (the US State Department described them as operating in 2023; the Bertelsmann BTI country report calls them defunct)."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Partly verified on 2026-12-01. The search tool stopped working after one query. That query (a BBC report syndicated on Yahoo News) confirmed that Eritrea cut diplomatic ties with Ethiopia in response to an Ethiopian decision, that renewed fighting in northern Ethiopia is raising fears of a wider regional conflict, and that Ethiopia accuses Eritrea of helping an alliance of Ethiopian rebels. The 'challenges' entry was updated to reflect this. These existing values could not be re-checked and were kept: the exact 1 October date and the expulsion of ten diplomats; the June 2026 Cairo and October 2026 Moscow visits; the 18 September 2026 lapse of US sanctions; and whether any developments since mid-November 2026 affect the leadership or status. Still not confirmed from earlier reviews: how the 75 non-central-committee members of the transitional National Assembly were chosen (by regional assemblies, from the 1997 Constituent Assembly, or by appointment); whether the Supreme Court was ever set up or has been defunct since 2001-2002; and whether the special courts still sit (the US State Department described them as operating in 2023; the Bertelsmann BTI calls them defunct)."
   },
   {
     "iso3": "ETH",
@@ -321,20 +322,21 @@
       {
         "name": "House of Peoples' Representatives",
         "control": "Prosperity Party (supermajority)",
-        "detail": "547 seats. 1 June 2026 election, results certified for 486 constituencies: Prosperity Party 438, Ethiopian Citizens for Social Justice (Ezema) 13, National Movement of Amhara 6, Medrek 3, independents 8, other opposition parties the rest. No vote yet in the remaining constituencies, including Tigray. Speaker: Ahmed Shide."
+        "detail": "547 seats. 1 June 2026 election, results certified for 486 constituencies: Prosperity Party 438, Ethiopian Citizens for Social Justice (Ezema) 13, National Movement of Amhara 6, Medrek 3, independents 8, other opposition parties the rest. No vote yet in the remaining constituencies, including Tigray. Speaker: Ahmed Shide (since 5 October 2026); Deputy Speaker: Ayelech Eshete."
       },
       {
         "name": "House of the Federation",
-        "control": "Indirectly chosen by regional state councils, which the Prosperity Party dominates"
+        "control": "Indirectly chosen by regional state councils, which the Prosperity Party dominates",
+        "detail": "Speaker: Muferihat Kamil (since 5 October 2026); Deputy Speaker: Desta Ledamo."
       }
     ],
-    "judiciary": "The Federal Supreme Court heads the federal courts. Constitutional interpretation belongs to the House of the Federation, advised by the Council of Constitutional Inquiry, not to the courts.",
+    "judiciary": "The Federal Supreme Court heads the federal courts. Its President is Tewodros Mihret (since January 2023). Constitutional interpretation belongs to the House of the Federation, advised by the Council of Constitutional Inquiry, not to the courts.",
     "elections": [
       {
         "name": "General election (7th), House of Peoples' Representatives and regional councils",
         "date": "2026-06-01",
         "status": "held",
-        "note": "Prosperity Party won 438 of the 486 seats certified by the election board; Ezema won 13, NaMA 6 and independents 8. Tigray did not vote and insecurity disrupted the vote elsewhere. Abiy Ahmed was sworn in for a new five-year term on 5 October 2026."
+        "note": "Prosperity Party won 438 of the 486 seats certified by the election board; Ezema won 13, NaMA 6 and independents 8. Tigray did not vote and insecurity disrupted the vote elsewhere. The new parliament reappointed Abiy Ahmed as Prime Minister on 5 October 2026 and approved his new cabinet on 8 October 2026."
       },
       {
         "name": "Presidential election (indirect, by joint session of parliament)",
@@ -349,7 +351,7 @@
         "note": "Due by law five years after the 2026 election."
       }
     ],
-    "synopsis": "Ethiopia is a federal parliamentary republic. Prime Minister Abiy Ahmed's Prosperity Party holds an overwhelming majority after the June 2026 general election, and Abiy began a new five-year term in October 2026. His government faces renewed fighting in Tigray, insurgencies in Amhara and Oromia, and strained relations with Eritrea and Sudan.",
+    "synopsis": "Ethiopia is a federal parliamentary republic. Prime Minister Abiy Ahmed's Prosperity Party holds an overwhelming majority after the June 2026 general election, and parliament reappointed Abiy for a new five-year term in October 2026. His government faces a federal military offensive in Tigray that has been going on since late September 2026, insurgencies in Amhara and Oromia, and strained relations with Eritrea and Sudan.",
     "policies": [
       "Economic reforms that keep liberalising the economy and attracting investment",
       "Seeking access to the Red Sea for landlocked Ethiopia",
@@ -358,14 +360,14 @@
       "The 'Medemer' agenda of national unity under the Prosperity Party"
     ],
     "challenges": [
-      "Renewed fighting between federal forces and Tigrayan forces, and a new federal-backed interim administration in Tigray",
+      "Fighting between federal forces and Tigrayan (TPLF) forces since September 2026, with a federal-backed interim administration in Tigray",
       "Insurgencies in Amhara and Oromia regions and attacks on civilians, including drone strikes",
       "Diplomatic rupture with Eritrea, and Ethiopia and Sudan closing each other's consulates",
       "Restrictions on the press and opposition, including the suspension of a leading independent newspaper's registration",
       "Humanitarian needs and displacement in the north"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Not confirmed by a second source: Ahmed Shide's election as Speaker of the House of Peoples' Representatives on 5 October 2026 (reported by Dawan Africa); the same outlet reports Muferihat Kamil as Speaker of the House of the Federation. Not confirmed: the current size of the House of the Federation, how the remaining non-Prosperity Party seats are split, whether opposition figures sit in the new cabinet, and who presides over the Federal Supreme Court."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed in this review: Ahmed Shide as Speaker of the House of Peoples' Representatives and Muferihat Kamil as Speaker of the House of the Federation (both elected 5 October 2026); Abiy reappointed on 5 October 2026; cabinet approved 8 October 2026 (Fitsum Assefa replaces Ahmed Shide as Finance Minister, and Birhanu Nega remains Education Minister); Tewodros Mihret as Federal Supreme Court President; Prosperity Party's 438 seats; fighting still going on in Tigray in November 2026. Not confirmed in this review because the search limit was reached: how the remaining non-Prosperity Party seats are split; the current size of the House of the Federation; whether Birhanu Nega or other cabinet members still represent opposition parties, so governingParties lists only the Prosperity Party; the reported Eritrean involvement in the fighting; the Eritrea and Sudan consulate disputes; the newspaper suspension; and the COP32 hosting arrangements. Existing values were kept for these."
   },
   {
     "iso3": "KEN",
@@ -426,6 +428,7 @@
     "synopsis": "Kenya is a presidential republic led by President William Ruto, who took office in 2022 and governs through a 'broad-based government' in which his UDA cooperates with the ODM, now led by Oburu Oginga. The ruling parties won all parliamentary seats in the November 2025 by-elections. Politics is now focused on the general election of 10 August 2027, where a coalition of opposition leaders aims to field one candidate against Ruto.",
     "policies": [
       "UDA-ODM cooperation under the broad-based government, including joint parliamentary group meetings and talks on the 2027 elections",
+      "Building modern markets for small traders and rolling out health coverage through the Social Health Authority (SHA)",
       "Local manufacturing, including a plan for domestic producers to supply leather shoes to Kenya's 14 million school children",
       "Infrastructure spending, including dualling the Nairobi-Mombasa highway",
       "Judicial reform, including a new High Court division for international and organised crimes that began work in October 2026"
@@ -436,7 +439,8 @@
       "Strains within the ruling camp, including public debate over whether Deputy President Kithure Kindiki will stay on Ruto's 2027 ticket",
       "Disputes between the branches of government, including court rulings against parliamentary and executive decisions"
     ],
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Only partly verified on 2026-12-01 because the search tool hit its usage limit after one query. A 30 November 2026 report (allAfrica) confirms that William Ruto is still President and is campaigning on his markets programme and the Social Health Authority rollout, and that he is defending them against opposition criticism. That item was added to policies. Nothing else could be checked again, so it is unchanged from the 2026-11-13 record. That includes the governing parties, ODM's leadership and the broad-based arrangement, the Majority Leaders, the Chief Justice, court rulings, the 2027 election date and the opposition's single-candidate plans. Executive leader stays headOfState because Ruto is both head of state and head of government."
   },
   {
     "iso3": "MDG",
@@ -464,46 +468,47 @@
     "legislature": [
       {
         "name": "National Assembly",
-        "control": "Elected before the October 2025 change of power and kept by the transitional authorities as the only national institution not dissolved; it now sits as a single chamber. No current majority bloc has been confirmed.",
-        "detail": "163 seats; elected in 2024"
+        "control": "Elected in May 2024, when Andry Rajoelina's IRMAR coalition won an absolute majority. It was kept by the transitional authorities as the only national institution not dissolved, and now sits as a single chamber because the Senate was dissolved. On 24 November 2026 deputies removed Speaker Siteny Randrianasoloniaiko. On 25 November they elected Marco Tsaradia, of the VFM grouping that backs Colonel Randrianirina's administration, with 129 of 130 votes cast. The current breakdown of seats by bloc has not been confirmed.",
+        "detail": "163 seats; elected 29 May 2024 (IRMAR 84, independents 50, Firaisankina 22, others 7)"
       }
     ],
     "judiciary": "The High Constitutional Court (HCC) confirmed Colonel Michael Randrianirina as the country's leader in October 2025. Since then it has advised on the transition, and on 4 November 2026 it gave an opinion that a constitutional referendum before the presidential election is legally possible.",
     "elections": [
       {
         "name": "National Assembly election",
-        "date": "2024",
+        "date": "2024-05-29",
         "status": "held",
-        "note": "Elected the current 163-member National Assembly, which the transitional authorities kept after the October 2025 change of power."
+        "note": "The HCC's official results gave President Rajoelina's IRMAR coalition 84 of 163 seats, an absolute majority. Independents won 50 and the opposition Firaisankina coalition 22. The transitional authorities kept this assembly after the October 2025 change of power."
       },
       {
         "name": "Constitutional referendum",
         "date": "2027-06",
         "status": "upcoming",
-        "note": "In May 2026 the Independent National Electoral Commission (CENI) set the referendum for June 2027, to approve a new constitution for a Fifth Republic. In November 2026 consultations still favoured holding the referendum before the presidential election, possibly with several constitutional options on the ballot."
+        "note": "In May 2026 the Independent National Electoral Commission (CENI) set the referendum for June 2027, to approve a new constitution for a Fifth Republic. In August 2026 the transitional authority spoke of a first vote in July 2027. In November 2026 the electoral consultations held at Ivato recommended holding the referendum before the other 2027 votes. The wider national consultation led by the churches' council (FFKM) was running behind schedule."
       },
       {
         "name": "Presidential election",
         "date": "2027-10",
         "status": "upcoming",
-        "note": "Scheduled by CENI to follow the constitutional referendum."
+        "note": "In May 2026 CENI scheduled it for October 2027, after the constitutional referendum; some sources give September 2027. The transitional authorities have committed to holding it by the end of 2027."
       }
     ],
-    "synopsis": "In October 2025, mass Gen Z-led protests ended with Colonel Michael Randrianirina and the CAPSAT military unit taking power. President Andry Rajoelina fled the country, and the High Constitutional Court confirmed Randrianirina, who was sworn in on 17 October 2025. He leads a transitional government and has named anti-corruption official Mamitiana Rajaonarison prime minister. Under the current timetable, the transition is due to end with a constitutional referendum and a presidential election in 2027.",
+    "synopsis": "In October 2025, mass Gen Z-led protests ended with Colonel Michael Randrianirina and the CAPSAT military unit taking power. President Andry Rajoelina fled, and Randrianirina was sworn in on 17 October 2025. He leads a transitional government, with Mamitiana Rajaonarison, head of the financial intelligence unit SAMIFIN, as prime minister since March 2026. The transition is due to end with a constitutional referendum and a presidential election in 2027, though the national consultations meant to prepare them have been delayed.",
     "policies": [
       "Drafting a new constitution for a Fifth Republic, to be put to a referendum",
-      "Holding national consultations on the transition roadmap and the order of the elections",
+      "Holding national consultations, led by the churches' council (FFKM), on the transition roadmap and the order of the elections",
       "Fighting corruption and the capture of the state by private interests",
       "Restoring stability after the 2025 unrest and keeping working relations with the Southern African Development Community (SADC)"
     ],
     "challenges": [
-      "Keeping to the 2027 election timetable and returning to civilian constitutional rule",
+      "Keeping to the 2027 election timetable while the national consultations run late, and returning to civilian constitutional rule",
       "Shortages of water and electricity, poverty and the cost of living, which drove the 2025 protests",
       "Entrenched corruption and state capture",
+      "Political realignment in the National Assembly, including the November 2026 removal of the speaker, before the constitutional and electoral votes",
       "Questions abroad about Russia's growing influence around the transitional leadership"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "The military leadership announced the dissolution of the Senate and the High Constitutional Court on 14 October 2025 and kept the National Assembly; no report of the Senate being restored was found. Unconfirmed: the party or coalition breakdown of the 163 National Assembly seats and which bloc now holds a majority, and the exact date of the 2024 legislative election. The June 2027 referendum date set by CENI may change: in August 2026 the head of state said the first vote would be in July 2027, and consultations on the order of the votes were still going on in November 2026."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: President Randrianirina (since 17 October 2025) and Prime Minister Rajaonarison (since 15 March 2026; he replaced Herintsalama Rajaonarivelo). Confirmed: the 29 May 2024 legislative results; the Senate remaining dissolved; the speaker's removal on 24 November 2026; and Marco Tsaradia's election on 25 November 2026. The search limit was reached before these could be checked: the 4 November 2026 HCC opinion (kept as recorded), the speaker's exact title, and the current breakdown of seats by bloc after the realignment. The military leadership announced the dissolution of the HCC on 14 October 2025, but the court then confirmed and swore in Randrianirina and has kept working. The June 2027 referendum date set by CENI may change: the head of state spoke of July 2027, consultations in November 2026 were still discussing the order of the votes, and some sources give September 2027 for the presidential election."
   },
   {
     "iso3": "MWI",
@@ -536,23 +541,29 @@
     "legislature": [
       {
         "name": "National Assembly",
-        "control": "Democratic Progressive Party is the largest party but has no outright majority on its own; a large bloc of independents holds the balance",
-        "detail": "229 seats (2025 election): DPP 78, independents 73, MCP 52, UTM 8, UDF 4, AFORD 3, PP 3, NDP 1, PDP 1, FP 1, 5 not filled at the general election. Speaker: Sameer Suleman (DPP), elected 29 October 2025."
+        "control": "The Democratic Progressive Party is the largest party but does not have a majority on its own. A large group of independents holds the balance of power.",
+        "detail": "229 seats (2025 election): DPP 78, independents 73, MCP 52, UTM 8, UDF 4, AFORD 3, PP 3, NDP 1, PDP 1, FP 1, and 5 not filled at the general election (later filled through by-elections and fresh elections in 2026). Speaker: Sameer Suleman (DPP), elected 29 October 2025. In a letter dated 23 October 2026, the President directed that the Fourth Meeting of the 52nd Session (the mid-year budget review, set for 9 November–11 December 2026) be postponed until the next Budget Meeting."
       }
     ],
-    "judiciary": "The Supreme Court of Appeal is the highest court, and the High Court hears constitutional and electoral cases; Rizine Mzikamanda was the most recently confirmed Chief Justice. The judiciary has a record of independence, including annulling the 2019 presidential election. In late 2026 there was public debate over whether the President could put off a sitting of Parliament.",
+    "judiciary": "The Supreme Court of Appeal is the highest court. The High Court hears constitutional and electoral cases, with panels of at least three judges sitting as a Constitutional Court. Rizine Mzikamanda is Chief Justice. The judiciary has a record of independence, including annulling the 2019 presidential election. In November 2026 the Chief Justice certified a case involving Speaker Sameer Suleman as a constitutional matter. This came amid public debate over whether the President may postpone a sitting of Parliament.",
     "elections": [
       {
         "name": "General election (presidential, parliamentary and local)",
         "date": "2025-09-16",
         "status": "held",
-        "note": "Peter Mutharika (DPP) won the presidency with 56.76% of valid votes against incumbent Lazarus Chakwera (MCP) with 33.01%; the DPP won 78 of 229 National Assembly seats, independents 73 and the MCP 52."
+        "note": "Peter Mutharika (DPP) won the presidency with 56.76% of valid votes, against 33.01% for incumbent Lazarus Chakwera (MCP). In the 229-seat National Assembly the DPP won 78 seats, independents 73 and the MCP 52."
       },
       {
-        "name": "Parliamentary by-elections and fresh elections",
+        "name": "Parliamentary and local by-elections",
+        "date": "2026-03-17",
+        "status": "held",
+        "note": "First by-elections after the 2025 general election, held in four constituencies (Nkhotakota Liwaladzi, Dedza Mtakataka, Blantyre West, Rumphi Central) and nine wards. Results were announced on 20 March 2026."
+      },
+      {
+        "name": "Parliamentary by-elections and fresh election",
         "date": "2026-06-30",
         "status": "held",
-        "note": "By-elections in Lilongwe City Bwaila and Machinga Mikoko and a fresh election in Balaka Mulunguzi, among other by-polls held in 2026."
+        "note": "By-elections in Lilongwe City Bwaila and Machinga Mikoko constituencies and in two local wards, plus a fresh parliamentary election in Balaka Mulunguzi."
       },
       {
         "name": "General election (presidential, parliamentary and local)",
@@ -561,22 +572,22 @@
         "note": "Due by law five years after the 2025 general election."
       }
     ],
-    "synopsis": "Peter Mutharika of the Democratic Progressive Party returned to the presidency in October 2025 after defeating incumbent Lazarus Chakwera, whose Malawi Congress Party now leads the opposition. The DPP is the largest party in a National Assembly with an unusually large independent bloc. The government faces shortages of fuel, power and foreign exchange.",
+    "synopsis": "Peter Mutharika of the Democratic Progressive Party (DPP) returned to the presidency in October 2025 after defeating incumbent Lazarus Chakwera, whose Malawi Congress Party (MCP) now leads the opposition. The DPP is the largest party in a National Assembly with an unusually large group of independents. The government faces shortages of fuel, power and foreign exchange and an El Niño-related food threat, and in late 2026 it postponed Parliament's mid-year budget review meeting.",
     "policies": [
       "Anti-corruption pledge to end the looting of public resources",
       "Economic stabilisation, including a fuel price rise of more than 40% in January 2026",
-      "Ending fuel shortages and electricity blackouts by fixing supply logistics",
-      "Redirecting public spending to urgent national needs, including postponing a parliamentary meeting in late 2026"
+      "Ending fuel shortages and electricity blackouts by improving supply logistics",
+      "Moving public spending to the El Niño response and the fuel situation, which was the stated reason for postponing Parliament's November–December 2026 meeting"
     ],
     "challenges": [
       "Long-running fuel shortages and electricity blackouts",
       "Foreign-exchange shortages and high living costs",
-      "Questions about the 86-year-old president's health and his long private stays in South Africa",
-      "Dispute over the executive's postponement of the National Assembly's November–December 2026 meeting",
-      "Food insecurity and vulnerability to climate shocks"
+      "Questions over the 86-year-old president's health after a three-week private stay in South Africa in October 2026. The Public Affairs Committee called for transparency, and the president said he kept full control of government.",
+      "Dispute over the executive's postponement of the National Assembly's mid-year budget review, and a related constitutional case involving the Speaker",
+      "Food insecurity and exposure to climate shocks, including an El Niño threat for the 2026/27 season"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "National Assembly seat counts are from the September 2025 election; the current breakdown after the 2026 by-elections and fresh elections is not confirmed. AFORD's place in government rests on Enoch Chihana's appointment as Second Vice-President in October 2025; whether other parties are also in government is not confirmed. The Judiciary's own site shows Rizine Mzikamanda acting as Chief Justice until at least September 2026; no independent news report confirms this."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Mutharika is President; the Parliament meeting was postponed by a letter dated 23 October 2026; Rizine Mzikamanda is Chief Justice (news reports from April and November 2026), so the earlier note on this is dropped. Not confirmed: (1) National Assembly seat counts are still from the September 2025 election, and the current breakdown after the 2026 by-elections and fresh election is not known. (2) Results of the March and June 2026 polls. (3) AFORD's place in government rests on Enoch Chihana's appointment as Second Vice-President in October 2025; whether other parties are also in government is not confirmed. (4) What exactly is at issue in the constitutional case involving Speaker Sameer Suleman."
   },
   {
     "iso3": "MUS",
@@ -611,7 +622,7 @@
       {
         "name": "National Assembly",
         "control": "Prime Minister Ramgoolam's governing coalition (Labour Party, Mauritian Militant Movement, New Democrats, Rezistans ek Alternativ), elected as the Alliance du Changement, holds a large majority",
-        "detail": "2024 election: Alliance du Changement won all 60 elected seats on the main island of Mauritius; the Rodrigues People's Organisation won the 2 Rodrigues seats; 4 best-loser seats went to Alliance Liberation of Rodrigues (2), the MSM (1) and the PMSD (1). In April 2026 Paul Bérenger and other MPs left the MMM and later formed the Fron Militan Progresis (FMP). The FMP's Chetan Baboolall became Leader of the Opposition on 6 August 2026, and Labour MP Sydney Pierre joined the FMP in October 2026."
+        "detail": "2024 election: Alliance du Changement won all 60 elected seats on the main island of Mauritius; the Rodrigues People's Organisation won the 2 Rodrigues seats; 4 best-loser seats went to Alliance Liberation of Rodrigues (2), the MSM (1) and the PMSD (1). On 13 April 2026 Paul Bérenger, Joanna Bérenger and Chetan Baboolall left the MMM and formed the Fron Militan Progresis (FMP). The FMP's Chetan Baboolall became Leader of the Opposition on 6 August 2026, replacing the MSM's Joe Lesjongard. Labour MP Sydney Pierre is reported to have joined the FMP in October 2026."
       }
     ],
     "judiciary": "The Supreme Court of Mauritius heads the judiciary, and final appeals go to the Judicial Committee of the Privy Council in London. The courts are generally regarded as independent.",
@@ -635,22 +646,22 @@
         "note": "Due when the five-year parliament elected in November 2024 ends; no date has been set."
       }
     ],
-    "synopsis": "Mauritius is a stable multiparty parliamentary democracy. Navin Ramgoolam's Alliance du Changement won every elected seat on the main island in the November 2024 election. In 2026 Deputy Prime Minister Paul Bérenger resigned and formed the opposition Fron Militan Progresis while his former party, the MMM, stayed in government, and in October riots over a police shooting led to a curfew.",
+    "synopsis": "Mauritius is a stable multiparty parliamentary democracy. Navin Ramgoolam's Alliance du Changement won every elected seat on the main island in the November 2024 election. In 2026 Deputy Prime Minister Paul Bérenger resigned and formed the opposition Fron Militan Progresis while his former party, the MMM, stayed in government under new Deputy Prime Minister Arianne Navarre-Marie, and in October riots over water shortages, living costs and a police shooting led to a curfew.",
     "policies": [
       "Electoral reform adding 20 seats filled by proportional representation and ending the requirement for candidates to declare their community",
       "Fiscal consolidation, including higher taxes on high incomes and large profits and a gradual rise in the basic retirement pension age to 65",
-      "Pursuing Mauritian sovereignty over the Chagos Archipelago, including a 2026 suspension of diplomatic ties with the Maldives over the issue",
-      "Electricity-saving measures introduced in 2026 in response to an international energy crisis"
+      "Pursuing Mauritian sovereignty over the Chagos Archipelago, including the February 2026 break in diplomatic relations with the Maldives over the issue",
+      "Electricity-saving measures introduced in March 2026 in response to an international energy crisis"
     ],
     "challenges": [
-      "Cost of living and water shortages, which led to protests and the October 2026 riots",
-      "Weaker growth and higher inflation linked to the Middle East conflict",
+      "Cost of living and water shortages, which led to protests and the October 2026 riots, the worst unrest since 1999",
+      "Weaker growth and higher inflation linked to the Middle East conflict; the central bank raised its key rate to 5.00% in November 2026",
       "Strains in the governing coalition after Bérenger's resignation and the MMM split",
       "Public finances and pension reform, which some coalition partners criticise",
       "Police conduct and public order after the October 2026 shooting"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Current seat totals by party after the 2026 defections could not be confirmed, so the detail gives the 2024 result. One source says the Rodrigues People's Organisation and Alliance Liberation joined the government; this could not be confirmed, so they are not listed among the governing parties. The next general election year is derived from the five-year term, not from an official announcement."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: President Gokhool, Prime Minister Ramgoolam, Arianne Navarre-Marie as Deputy Prime Minister since 4 May 2026 (Bérenger left the post on 20 March 2026), the founding of the FMP on 13 April 2026, Baboolall as Leader of the Opposition since 6 August 2026, the 7–13 October 2026 riots and curfew, and the November 2026 rate rise. Not confirmed: current seat totals by party after the 2026 defections, so the detail gives the 2024 result. Sydney Pierre's move to the FMP is also unconfirmed and has been kept from the previous record. One source says the Rodrigues People's Organisation and Alliance Liberation joined the government. This could not be confirmed, so they are not listed as governing parties. The 2029 date for the next general election comes from the five-year term, not from an official announcement."
   },
   {
     "iso3": "MOZ",
@@ -698,7 +709,7 @@
         "name": "Municipal elections",
         "date": "2028-10",
         "status": "upcoming",
-        "note": "Scheduled for October 2028. The National Elections Commission is studying whether to hold municipal, legislative and presidential elections on a single day."
+        "note": "Due in 2028. The National Elections Commission (CNE) plans to start preparations in 2027 and is studying whether to hold municipal, legislative and presidential elections on a single day."
       },
       {
         "name": "General election (presidential, legislative and provincial)",
@@ -707,22 +718,23 @@
         "note": "Due by October 2029."
       }
     ],
-    "synopsis": "Mozambique has been governed by Frelimo since independence in 1975. President Daniel Chapo took office in January 2025 after a disputed election and a wave of deadly protests. His government is running an inclusive national dialogue with opposition parties that includes possible constitutional revision, while fighting an Islamic State-linked insurgency in Cabo Delgado and trying to revive the economy.",
+    "synopsis": "Mozambique has been governed by Frelimo since independence in 1975. President Daniel Chapo took office in January 2025 after a disputed election and a wave of deadly protests. His government is running an inclusive national dialogue with opposition parties that may lead to constitutional revision or a new constitution, while fighting an Islamic State-linked insurgency in Cabo Delgado and trying to revive the economy.",
     "policies": [
       "An inclusive national dialogue, set by a 2025 law, on constitutional revision, presidential powers and electoral reform, due to conclude by early 2027",
       "Investment of about US$7.5 billion to upgrade the Maputo, Beira and Nacala logistics corridors and ports",
-      "Raising agricultural and fisheries production to cut import dependence and the cost of living",
+      "Raising agricultural, livestock and fisheries production (including through the PROSPERA project) to cut import dependence and the cost of living",
       "Developing liquefied natural gas projects in Cabo Delgado alongside security operations",
-      "Pressing for international climate finance for vulnerable countries"
+      "Pressing for international climate finance for vulnerable countries and more African funding for development"
     ],
     "challenges": [
-      "Islamic State-linked insurgency in Cabo Delgado, with continued attacks, kidnappings and displacement",
-      "Political tension after the disputed 2024 election, including attacks on members of Venâncio Mondlane's opposition party ANAMOLA",
-      "High public debt, cost-of-living pressures and youth unemployment",
+      "Islamic State-linked insurgency in Cabo Delgado, with continued attacks, kidnappings for ransom and displacement",
+      "Political tension after the disputed 2024 election, including reported attacks on officials of Venâncio Mondlane's opposition party ANAMOLA",
+      "High public debt, foreign-exchange pressures, cost of living and youth unemployment",
       "Vulnerability to cyclones and other climate shocks",
       "Concerns over civil liberties, including internet restrictions and accountability for security forces"
     ],
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed as of late November 2026: Chapo is President, Levy is Prime Minister, municipal elections are due in 2028 and general elections in 2029, the Cabo Delgado insurgency and attacks on ANAMOLA officials are continuing (Crisis Group, October 2026), and Mondlane was elected ANAMOLA president in June 2026. Not re-confirmed this cycle because the search limit was reached, so existing values are kept: current Assembly seat counts, including any defections; that Lúcia da Luz Ribeiro still heads the Constitutional Council and its July 2026 telecoms ruling; the early-2027 end date for the national dialogue; the US$7.5 billion corridor figure; and the exact month of the 2028 municipal elections. A source reported a Frelimo Central Committee decision about Chapo on 17 October 2026 that could not be checked in full. It does not change who holds state power."
   },
   {
     "iso3": "RWA",
@@ -759,10 +771,10 @@
       {
         "name": "Senate",
         "control": "Non-partisan: senators are indirectly elected by local councils or appointed by the President and the National Consultative Forum for Political Organisations",
-        "detail": "26 senators serving five-year terms; the latest Senate elections were held in September 2024. Speaker: François-Xavier Kalinda."
+        "detail": "26 senators serving five-year terms; the latest Senate elections were held in September 2024. President of the Senate: François-Xavier Kalinda."
       }
     ],
-    "judiciary": "The Supreme Court is the highest court in the land and is led by Chief Justice Domitilla Mukantaganzwa; below it are ordinary and specialised courts under the 2003 constitution, revised in 2023. Rights groups have questioned how independent the courts are from the executive, especially in politically sensitive cases.",
+    "judiciary": "The Supreme Court is the highest court in the land and is led by Chief Justice Domitilla Mukantaganzwa, who also chairs the High Council of the Judiciary; below it are ordinary and specialised courts under the 2003 constitution, revised in 2023. Rights groups have questioned how independent the courts are from the executive, especially in politically sensitive cases.",
     "elections": [
       {
         "name": "Presidential and Chamber of Deputies elections",
@@ -783,23 +795,23 @@
         "note": "Due by law at the end of the five-year terms that began in 2024."
       }
     ],
-    "synopsis": "Paul Kagame and the Rwandan Patriotic Front (RPF) have dominated Rwandan politics since the end of the 1994 genocide against the Tutsi. Kagame won a fourth term in July 2024 and in July 2025 appointed banker Justin Nsengiyumva as Prime Minister in place of Édouard Ngirente. Rwanda's relations with the Democratic Republic of the Congo remain the main foreign-policy issue as the two countries try to carry out the US-brokered Washington Accords.",
+    "synopsis": "Paul Kagame and the Rwandan Patriotic Front (RPF) have dominated Rwandan politics since the end of the 1994 genocide against the Tutsi. Kagame won a fourth term in July 2024 and in July 2025 appointed economist and former central bank deputy governor Justin Nsengiyumva as Prime Minister in place of Édouard Ngirente. Relations with the Democratic Republic of the Congo remain the main foreign-policy issue: carrying out the US-brokered Washington Accords has stalled, and the two sides resumed talks in Geneva in November 2026.",
     "policies": [
       "State-led development under Vision 2050, aiming to make Rwanda a services, investment and conference hub",
-      "Implementing the Washington Accords with the DRC, signed in December 2025, which provide for the withdrawal of Rwandan troops and for action against the FDLR militia",
-      "Building diplomatic and trade ties beyond the region, including through the Commonwealth and partnerships in the Caribbean and Asia",
+      "Implementing the US-brokered Washington Accords with the DRC, which provide for the withdrawal of Rwandan troops and for action against the FDLR militia; talks on implementation continued in Geneva in 2026",
+      "Building diplomatic and trade ties beyond the region, including through the Commonwealth, the Francophonie, Gulf states and partners in Asia",
       "Contributing troops to UN peacekeeping and to bilateral security deployments in other African countries",
-      "Periodic cabinet reshuffles to bring in technocrats; the latest was in June 2026"
+      "Periodic cabinet reshuffles to bring in technocrats; the latest was a smaller reshuffle in June 2026"
     ],
     "challenges": [
-      "Continued fighting in eastern DRC between Congolese forces and M23 rebels, whom the UN and others say Rwanda backs, despite the Washington and Doha peace frameworks",
+      "Continued fighting in eastern DRC between Congolese forces and M23 rebels, whom the UN and others say Rwanda backs, with the Washington and Doha peace frameworks stalled",
       "Criticism from Western partners and rights groups, and the risk of sanctions or aid cuts, over Rwanda's role in eastern DRC",
       "Little room for political opposition, and concerns over media freedom",
       "Creating jobs for a young, fast-growing population and reducing dependence on aid and debt",
-      "Risks to health and the economy in the region from the Ebola outbreak in neighbouring DRC"
+      "Health and economic risks from the 2026 Bundibugyo Ebola outbreak in the neighbouring DRC and Uganda, which led Rwanda to bring in border controls and quarantine for travellers"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Could not confirm: whether Prime Minister Justin Nsengiyumva belongs to a party, and which smaller parties beyond the RPF hold cabinet posts."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed as of late November 2026: Kagame is President, Nsengiyumva is Prime Minister, Kalinda is President of the Senate, Kazarwa is Speaker and Mukantaganzwa is Chief Justice. No change to executive.leader. Still unconfirmed (search limit reached): whether PM Nsengiyumva belongs to a party, which smaller parties hold cabinet posts after the June 2026 reshuffle, and whether any new sanctions have been imposed over eastern DRC."
   },
   {
     "iso3": "SYC",
@@ -835,7 +847,7 @@
         "detail": "34 seats after the 27 September 2025 election (26 constituency seats and 8 proportional compensatory seats): United Seychelles 19 (15 constituency, 4 proportional), Linyon Demokratik Seselwa 15. Speaker Azarel Ernesta (United Seychelles), elected 28 October 2025 as the first woman in the post."
       }
     ],
-    "judiciary": "The Court of Appeal is the highest court, above the Supreme Court, which also sits as the Constitutional Court; judges are appointed by the President on the proposal of the Constitutional Appointments Authority. Chief Justice Rony Govinden resigned in November 2026 and was appointed a Justice of Appeal, and Supreme Court judge Mohan Burhan was named Acting Chief Justice on 12 November 2026, until 13 January 2027.",
+    "judiciary": "The Court of Appeal is the highest court, above the Supreme Court, which also sits as the Constitutional Court; judges are appointed by the President on the proposal of the Constitutional Appointments Authority. Former Chief Justice Rony Govinden was sworn in as a Justice of Appeal on 9 November 2026, and Supreme Court judge Mohan Burhan was named Acting Chief Justice on 12 November 2026, until 13 January 2027.",
     "elections": [
       {
         "name": "Presidential election (runoff)",
@@ -853,7 +865,7 @@
         "name": "Presidential and National Assembly elections",
         "date": "2030",
         "status": "upcoming",
-        "note": "Due by law at the end of the five-year terms; no date has been set."
+        "note": "Due by law at the end of the five-year terms; the National Assembly election is not due before 30 September 2030. No date has been set."
       }
     ],
     "synopsis": "Seychelles is a presidential republic in which the elected president is both head of state and head of government. Patrick Herminie of United Seychelles, the party that ruled from 1977 to 2020, defeated President Wavel Ramkalawan in an October 2025 runoff, and his party also regained a majority in the National Assembly. Ramkalawan's Linyon Demokratik Seselwa is now the opposition.",
@@ -871,7 +883,8 @@
       "Foreign-policy controversy, including the April 2026 withdrawal of overflight permission for Taiwanese President Lai Ching-te's aircraft, which the opposition condemned",
       "Vulnerability of a tourism-dependent small-island economy to external shocks"
     ],
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed on 2026-12-01: Herminie is still President, Ernesta is still Speaker, Govinden was sworn in to the Court of Appeal on 9 November 2026, and Burhan was named Acting Chief Justice on 12 November 2026. Not rechecked this cycle because of the search limit, so kept as they were: the 13 January 2027 end date of the acting appointment, and the details of the policy and challenge items (Travizory, AI strategy, India coast guard base, Taiwan overflight)."
   },
   {
     "iso3": "SOM",
@@ -906,7 +919,7 @@
         "control": "No party majority; members were chosen in 2021-22 by the federal member states' assemblies. The Supreme Court ruled that its mandate expired on 14 April 2026; the government says it runs to April 2027"
       }
     ],
-    "judiciary": "The Supreme Court is the highest court, and its Constitutional Division has been ruling on constitutional disputes. On 5 November 2026 it ruled that the president's and parliament's terms had expired and ordered elections within 90 days. It also voided the president's dismissal, a day earlier, of Chief Justice Baashe Yusuf Ahmed, whom the president had replaced with former Chief Justice Ibrahim Idle Suleiman. There were reports that government troops were deployed around the court.",
+    "judiciary": "The Supreme Court is the highest court, and its Constitutional Division has been ruling on constitutional disputes. On 5 November 2026 it ruled that the president's and parliament's terms had expired, declared actions taken after they expired void, and ordered elections within 90 days. It also voided the president's dismissal, a day earlier, of Chief Justice Baashe Yusuf Ahmed, whom the president had replaced with former Chief Justice Ibrahim Idle Suleiman. There were reports that government troops were deployed around the court.",
     "elections": [
       {
         "name": "Presidential election (indirect, by parliament)",
@@ -918,31 +931,31 @@
         "name": "Parliamentary elections (House of the People and Upper House)",
         "date": "2027-04-15",
         "status": "upcoming",
-        "note": "Set by the National Independent Electoral and Boundaries Commission's timetable announced in October 2026, with registration of political organisations and voters from 1 to 22 November 2026; the opposition rejects it as unilateral. The Supreme Court's 5 November 2026 ruling ordered elections within 90 days."
+        "note": "Set by the National Independent Electoral and Boundaries Commission's timetable announced in October 2026. Registration of political organisations and voters ran from 1 to 22 November 2026, and on 23 November the commission gave political organisations eight more days, to 30 November, to file registration documents. The opposition rejects the timetable as unilateral. The Supreme Court's 5 November 2026 ruling ordered elections within 90 days."
       },
       {
         "name": "Presidential election",
         "date": "2027-05-15",
         "status": "upcoming",
-        "note": "Scheduled under the government's timetable to follow the inauguration of the newly elected parliament; disputed by the opposition and affected by the Supreme Court's ruling."
+        "note": "Scheduled under the government's timetable for 30 days after the parliamentary vote; disputed by the opposition and affected by the Supreme Court's ruling."
       }
     ],
-    "synopsis": "Somalia's federal government is in a constitutional crisis over the mandates of the president and parliament. In March 2026 parliament passed amendments extending terms from four to five years, and the president says he stays in office until May 2027. On 5 November 2026 the Supreme Court ruled that the mandates had expired in April and May 2026 and ordered elections within 90 days. No electoral framework has been agreed: the main opposition alliance, the Somali Future Council, refused to attend the national forum the government had called for 14–18 November 2026, which did not open as planned, and asks for international mediation, while fighting al-Shabaab continues.",
+    "synopsis": "Somalia's federal government is in a constitutional crisis over the mandates of the president and parliament. In March 2026 parliament passed amendments extending terms from four to five years, and the president says he stays in office until May 2027; on 5 November 2026 the Supreme Court ruled that the mandates had expired in April and May 2026 and ordered elections within 90 days. No electoral framework has been agreed: the national forum the government called for 14–18 November 2026 was postponed after the main opposition alliance, the Somali Future Council, refused to attend at Villa Somalia, while the government goes ahead with its own timetable and fighting with al-Shabaab continues.",
     "policies": [
-      "Moving from indirect clan-based selection to direct one-person-one-vote elections",
-      "Putting into effect the revised constitution adopted in March 2026",
-      "Military campaign against al-Shabaab with African Union support",
+      "Moving from indirect clan-based selection to direct one-person-one-vote elections, with voting planned for April and May 2027",
+      "Amending the electoral laws (the cabinet approved amendments in late November 2026) and putting the revised constitution of March 2026 into effect",
+      "Military campaign against al-Shabaab with support from the African Union mission (AUSSOM)",
       "Judicial reform, which the presidency cited when it dismissed the chief justice"
     ],
     "challenges": [
       "Disputed legitimacy of the president and parliament after the Supreme Court ruling",
       "Open confrontation between the presidency and the Supreme Court",
-      "Lack of consensus with opposition leaders and some federal member states on the electoral model and timetable",
-      "Al-Shabaab insurgency and reports of political and clan pressure splitting the national army",
+      "No agreement with the opposition and with the Puntland and Jubaland states on the electoral model, timetable and venue for talks",
+      "Al-Shabaab insurgency, with UN logistical support for AUSSOM due to expire at the end of 2026",
       "Armed clashes in Mogadishu linked to the election dispute"
     ],
-    "lastVerified": "2026-11-25",
-    "reviewNote": "In flux: the Supreme Court ruled on 5 November 2026 that the president's term expired on 15 May 2026 and parliament's on 14 April 2026, and ordered elections within 90 days. The president rejects this, holds that his term runs to 15 May 2027 under the March 2026 amendments, and remains in office; the Attorney General's office has rejected the ruling. The government had called a National Consultative Forum in Mogadishu for 14–18 November 2026; the main opposition alliance, the Somali Future Council, said it would not attend sessions at Villa Somalia and asked for talks facilitated by the international quartet (the US, the UK, the EU and Türkiye) with guarantees. On 14 November the presidency said only that the forum would open soon, and it did not open as planned (Dawan Africa, 14 Nov; Horn Review, 16 Nov). On 23 November 2026, after meeting President Hassan Sheikh Mohamud at Entebbe, Ugandan President Yoweri Museveni accepted an invitation to visit Mogadishu on dates still to be agreed; the presidency denies reports that Uganda will mediate (Garowe Online, 23 Nov; Caasimada Online, 24 Nov). Not confirmed: the parties of the president and prime minister, which party or parties govern, current seat counts of both chambers, and the vote totals of the 2022 presidential election. An online claim that Aden Madobe has been acting president since 15 May 2026 is not supported: one outlet reports that the House of the People elected Abdulkadir Mohamed Nur as its Speaker on 10 August 2026."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "In flux: confirmed that the Supreme Court ruled on 5 November 2026 that parliament's mandate expired on 14 April 2026 and the president's on 15 May 2026, and ordered elections; the president remains in office. The National Consultative Forum called for 14–18 November 2026 was postponed after the Somali Future Council (the Puntland and Jubaland governments plus the Somali Salvation Forum) told the international Quartet it would not attend a meeting at Villa Somalia (Kaab TV, 14 Nov; Horseed Media, mid-Nov). The NIEBC timetable sets the parliamentary vote for 15 April 2027 and the presidential vote for 15 May 2027 (allAfrica, Oct 2026), and on 23 November the commission extended the deadline for political organisations to file documents to 30 November (Hiiraan Online). The cabinet reportedly approved electoral law amendments around 25 November 2026; this comes from a single secondary source and has not been checked against an official release. On 23 November at Entebbe, Ugandan President Museveni accepted an invitation to visit Mogadishu (Dawan Africa); opposition leaders and former President Farmaajo welcomed the planned visit (Nile Post; Ethio Monitor, 25 Nov). Not confirmed, so existing values were kept: that Hamza Abdi Barre is still prime minister (the Office of the Prime Minister website lists him as serving since June 2022 but the page is undated), the parties of the president and prime minister, which party or parties govern, current seat counts of both chambers, the 2022 presidential vote totals, and the reported 10 August 2026 election of Abdulkadir Mohamed Nur as Speaker. The search limit was reached before these could be checked."
   },
   {
     "iso3": "SSD",
@@ -983,38 +996,38 @@
         "detail": "100 seats"
       }
     ],
-    "judiciary": "The Supreme Court is headed by Chief Justice Benjamin Baak Deng, sworn in in June 2025 after President Kiir dismissed Chan Reec Madut, who had served since 2011; the new appointments were not approved by the legislature as the constitution requires. Riek Machar is being tried for treason and other charges before a Special Court in Juba, and his SPLM-IO faction says election disputes cannot be fairly contested before the current judiciary.",
+    "judiciary": "The Supreme Court is headed by Chief Justice Benjamin Baak Deng, sworn in in June 2025 after President Kiir dismissed Chan Reec Madut, who had served since 2011; the new appointments were not approved by the legislature as the constitution requires. Riek Machar and seven co-accused are being tried on murder, treason and crimes-against-humanity charges before a Special Court in Juba, which ruled in September 2025 that it had jurisdiction. The trial had passed its 120th session by late October 2026, and no date for a verdict had been set. A petition asking the Supreme Court to overturn the postponement of the election was filed on 23 November 2026.",
     "elections": [
       {
         "name": "Southern Sudan independence referendum",
         "date": "2011-01",
         "status": "held",
-        "note": "Voters chose independence from Sudan; South Sudan has held no national election since independence in July 2011."
+        "note": "Voters chose independence from Sudan. South Sudan has held no national election since it became independent in July 2011."
       },
       {
-        "name": "General election (presidential and legislative)",
+        "name": "General election (presidential, National Legislative Assembly and Council of States)",
         "date": "2027-02-11",
         "status": "upcoming",
-        "note": "First election since independence. On 14 November 2026 the National Elections Commission (NEC) moved the vote from 22 December 2026 to 11 February 2027, citing its power under the National Elections Act 2012, as amended, to adjust the timetable; it is at least the third postponement since 2022. Voter registration runs from 14 to 28 November 2026 at 3,161 centres. President Kiir registered in Juba on 20 November 2026 and is expected to be the SPLM candidate. On 23 November 2026 the National Alliance of Political Parties, chaired by Kornelio Kon Ngu, asked the Supreme Court to declare the postponement unconstitutional and confirm 22 December; no ruling had been reported by 24 November. The Machar-led SPLM-IO is not a registered party; a breakaway faction led by Stephen Par Kuol registered as the IO Party."
+        "note": "This will be the first election since independence. On 14 November 2026 the National Elections Commission (NEC) issued a revised timetable that moved the vote from 22 December 2026 to 11 February 2027. It was another delay after the postponements of 2022 and 2024. Candidate nominations are scheduled for 14 to 20 December 2026. Voter registration began on 14 November 2026 at 3,161 centres and was due to end on 28 November. The NEC's website says it has been extended by seven days to 5 December 2026. President Kiir registered in Juba on 20 November 2026 and is expected to be the SPLM candidate. On 23 November 2026 the National Alliance of Political Parties, chaired by Kornelio Kon Ngu, asked the Supreme Court to declare the postponement unconstitutional and confirm 22 December. No ruling had been reported. The Machar-led SPLM-IO is not a registered party. A breakaway faction led by Stephen Par Kuol registered as the IO Party."
       }
     ],
-    "synopsis": "Salva Kiir has led South Sudan since independence in 2011. A power-sharing unity government formed under the 2018 peace agreement lasted until September 2026, when Kiir dissolved it, removed all vice-presidents and dissolved the national and state legislatures. He now leads a caretaker administration ahead of the country's first general election, which the National Elections Commission moved in November 2026 from 22 December 2026 to 11 February 2027. Former First Vice President and SPLM-IO leader Riek Machar has been detained since March 2025 and is on trial on treason and other charges.",
+    "synopsis": "Salva Kiir has led South Sudan since independence in 2011. A power-sharing unity government formed under the 2018 peace agreement lasted until September 2026, when Kiir dissolved it, removed all five vice-presidents and dissolved the national and state legislatures. He now leads a caretaker administration ahead of the country's first general election, which the National Elections Commission moved in November 2026 to 11 February 2027, while former First Vice President and SPLM-IO leader Riek Machar remains on trial.",
     "policies": [
-      "Holding the general election on 11 February 2027, after the National Elections Commission moved it from 22 December 2026",
-      "Amendments to the National Elections Act keeping the president in office during the election period",
-      "Caretaker ministers running key ministries until an elected government takes office",
+      "Holding the general election on 11 February 2027 after the National Elections Commission moved it from 22 December 2026, with voter registration extended to 5 December 2026",
+      "Amendments to the National Elections Act that keep the president in office during the election period",
+      "Caretaker ministers running government until an elected government takes office",
       "Prosecution of Riek Machar and seven co-accused over the March 2025 Nasir attack",
-      "Electricity consumption limits introduced in March 2026 because of an international energy crisis"
+      "Limits on electricity consumption, introduced in March 2026 because of an international energy crisis"
     ],
     "challenges": [
-      "Shortfalls in election funding and logistics; the AU envoy says the government cannot pay for the vote alone",
+      "Shortfalls in election funding and logistics, with the AU envoy saying the government cannot pay for the vote alone",
       "Armed clashes, including in Upper Nile, where more than 35,000 people have been displaced",
       "Severe food insecurity, with about 2.5 million people facing emergency-level hunger",
-      "Split in the SPLM-IO, and the Machar-loyal faction left out of the electoral process",
-      "Concerns from the UN and others that the conditions for credible elections are not yet in place"
+      "A split in the SPLM-IO, with the faction loyal to Machar left out of the electoral process",
+      "Concerns from the UN and others that the conditions for credible elections are not yet in place, and a court challenge to the postponement"
     ],
-    "lastVerified": "2026-11-25",
-    "reviewNote": "In flux: the transitional unity government and national legislature were dissolved by presidential order announced on 22 September 2026 (some sources give 21 September), and a caretaker administration governs until the general election, moved on 14 November 2026 to 11 February 2027 and challenged in the Supreme Court (Al Jazeera/AFP, 14 Nov; Radio Tamazuj, 20 and 24 Nov; Sudans Post, 23 Nov). Voter registration began on 14 November 2026 and runs to 28 November. Not confirmed: the party make-up of the caretaker cabinet (SPLM is listed as governing) and the seat breakdown of the 100-member Council of States."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Still in flux: the transitional unity government and national legislature were dissolved by presidential order announced on Tuesday 22 September 2026 (AP), and a caretaker administration governs until the general election. The NEC moved the election to 11 February 2027 on 14 November 2026 (Reuters, Anadolu), and candidate nominations are set for 14 to 20 December 2026. The extension of voter registration to 5 December 2026 comes only from the NEC's registration-centres page; I could not find it in news reports. No Supreme Court ruling on the 23 November petition was found as of 1 December. Sources disagree on when final results will be announced (15/16 February in Anadolu, 17 February in Gulf Times), so it is left out. Not re-confirmed because the search limit was reached: Kiir's registration on 20 November, the Upper Nile displacement figure, the food-insecurity figure, the AU envoy's funding statement, the IO Party registration, the party make-up of the caretaker cabinet (SPLM is listed as governing) and the seat breakdown of the 100-member Council of States. Existing values are kept for these."
   },
   {
     "iso3": "TZA",
@@ -1050,13 +1063,13 @@
         "detail": "403 seats. In the 29 October 2025 election CCM won 270 of the 272 directly elected seats and ACT-Wazalendo won 2. The other members fill seats reserved for women, presidential appointees and members chosen by Zanzibar's House of Representatives. Speaker: Mussa Zungu (CCM), since 11 November 2025."
       }
     ],
-    "judiciary": "The Court of Appeal is the highest court, and the High Court sits below it. Chief Justice George Masaju was appointed by President Samia Suluhu Hassan in June 2025. On 6 November 2026 the High Court acquitted Chadema leader Tundu Lissu of treason but convicted him of incitement and sentenced him to four years in prison. Many observers have criticised the prosecution as politically motivated.",
+    "judiciary": "The Court of Appeal is the highest court, and the High Court sits below it. Chief Justice George Masaju was appointed by President Samia Suluhu Hassan in June 2025. On 6 November 2026 the High Court found that the prosecution had not proved the treason charge against Chadema chairperson Tundu Lissu, but convicted him of incitement and sentenced him to four years in prison. Many observers have criticised the prosecution as politically motivated.",
     "elections": [
       {
         "name": "General election (presidential and National Assembly)",
         "date": "2025-10-29",
         "status": "held",
-        "note": "The electoral commission (INEC) declared President Samia Suluhu Hassan (CCM) re-elected with 97.66% of the vote. CCM won 270 of the 272 directly elected seats. The main opposition party, Chadema, was barred from the election, and its leader Tundu Lissu was on trial for treason. Protests and unrest followed the vote. A government commission reported at least 518 deaths, a figure the opposition rejected. In Zanzibar, Hussein Ali Mwinyi (CCM) was re-elected with about 74% of the vote."
+        "note": "The electoral commission (INEC) declared President Samia Suluhu Hassan (CCM) re-elected with 97.66% of the vote. CCM won 270 of the 272 directly elected seats. The main opposition party, Chadema, was barred from the election, and its leader Tundu Lissu was on trial for treason. Protests and unrest followed the vote. A presidential commission of inquiry led by Mohamed Chande Othman reported 518 deaths in April 2026: 502 civilians and 16 security personnel. Opposition parties rejected the report, said the true toll was far higher and called for an international inquiry. In Zanzibar, Hussein Ali Mwinyi (CCM) was re-elected with about 74% of the vote."
       },
       {
         "name": "General election (presidential and National Assembly)",
@@ -1065,21 +1078,23 @@
         "note": "Due by law in 2030."
       }
     ],
-    "synopsis": "Tanzania is a presidential republic. Chama Cha Mapinduzi (CCM) and its predecessors have governed since independence. President Samia Suluhu Hassan, in office since 2021, was declared re-elected with 97.66% of the vote in the October 2025 election. Chadema was barred from that election, and the vote was followed by deadly unrest. In August 2026 Vice President Emmanuel Nchimbi resigned. Deogratius Ndejembi replaced him, and Prime Minister Mwigulu Nchemba continues to lead the government.",
+    "synopsis": "Tanzania is a presidential republic that Chama Cha Mapinduzi (CCM) and its predecessors have governed since independence. President Samia Suluhu Hassan, in office since 2021, was declared re-elected with 97.66% of the vote in the October 2025 election, from which the main opposition party Chadema was barred; deadly unrest followed the vote. Vice President Emmanuel Nchimbi resigned in August 2026 and was replaced by Deogratius Ndejembi, while Prime Minister Mwigulu Nchemba continues to lead the government.",
     "policies": [
       "Telling ministries and public institutions to favour locally made products in public purchasing",
       "Keeping fuel subsidies while adjusting price caps",
       "Promoting investment, infrastructure and economic growth under the national development plan",
+      "Following up the election-violence inquiry with a special investigative team for criminal referrals and a national reconciliation process",
       "Fighting corruption and negligence in the public service, which the prime minister has made a stated priority"
     ],
     "challenges": [
-      "Fallout from the violence after the October 2025 election, which a government commission said killed at least 518 people; the opposition rejected the report and called for an international inquiry",
-      "Political restrictions and the conviction of opposition leader Tundu Lissu, which have drawn international criticism",
+      "Fallout from the violence after the October 2025 election, which a government commission said killed 518 people; the opposition rejected the report and called for an international inquiry",
+      "Political restrictions, including bans on political rallies and mass arrests in 2026, and the incitement conviction of opposition leader Tundu Lissu, which have drawn international criticism",
       "Concerns over media freedom, including the suspension of a newspaper that reported divisions within the government",
       "Reports of divisions within the government, highlighted by the vice president's resignation in August 2026",
       "Pressure on public spending and living costs"
     ],
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed in this review: Lissu was sentenced on 6 Nov 2026 to four years for incitement and the treason charge was not proved; Nchimbi resigned (announced 25 Aug 2026, effective 4 Sep 2026); Ndejembi was sworn in as Vice President on 29 Aug 2026; the commission's April 2026 report gave 518 deaths. Not rechecked because the search limit was reached: Mwigulu Nchemba is still Prime Minister, Mussa Zungu is still Speaker, the seat breakdown, and the policy items on local procurement and fuel subsidies. These keep their existing values. No change to executive.leader."
   },
   {
     "iso3": "UGA",
@@ -1112,10 +1127,10 @@
       {
         "name": "Parliament",
         "control": "National Resistance Movement (two-thirds majority)",
-        "detail": "529 seats (12th Parliament, elected 15 January 2026). Seats: National Resistance Movement 371 and National Unity Platform 50 (IPU Parline); other sources give 372 and 49. Other parties each won fewer than 10 seats, and the army holds 10 seats. Speaker: Jacob Oboth-Oboth (NRM), since 25 May 2026. Leader of the Opposition: Joel Ssenyonyi (NUP)."
+        "detail": "529 elected and army seats (12th Parliament, elected 15 January 2026). Parliament's own list of members gives 553 as of 29 September 2026, which appears to include ex officio members. Seats: National Resistance Movement 372 and National Unity Platform 49 (Daily Monitor); IPU Parline gives 371 and 50. Independents hold about 68 seats, other parties each have fewer than 10, and the army holds 10. Speaker: Jacob Oboth-Oboth (NRM), since 25 May 2026. Leader of the Opposition: Joel Ssenyonyi (NUP)."
       }
     ],
-    "judiciary": "The Supreme Court is the highest court and hears presidential election petitions. It is led by Chief Justice Flavian Zeija, in office since January 2026. Before Museveni's inauguration the court heard a petition by former candidate Robert Kasibante against the 2026 presidential result. Opposition leader Kizza Besigye's treason trial in the High Court has drawn concern about fair-trial guarantees.",
+    "judiciary": "The Supreme Court is the highest court and hears presidential election petitions. It is led by Chief Justice Flavian Zeija, who took over in January 2026 after Alfonse Owiny-Dollo retired. Before Museveni's inauguration the court heard a petition by former candidate Robert Kasibante against the 2026 presidential result. Opposition figure Kizza Besigye has been held for two years. His treason trial in the High Court before Justice Emmanuel Baguma is still at the prosecution-evidence stage and has been adjourned to 3 December 2026. The trial has drawn concern about fair-trial guarantees.",
     "elections": [
       {
         "name": "General election (presidential and parliamentary)",
@@ -1130,23 +1145,23 @@
         "note": "Due by law at the end of the five-year term."
       }
     ],
-    "synopsis": "Yoweri Museveni, president since 1986, won a seventh term in the January 2026 election and was sworn in on 12 May 2026; the opposition rejected the result. His National Resistance Movement holds a two-thirds majority in the 12th Parliament, and Robinah Nabbanja was reappointed prime minister for 2026-2031. The National Unity Platform, led by Bobi Wine, is the main opposition party.",
+    "synopsis": "Yoweri Museveni, president since 1986, won a seventh term in the January 2026 election and was sworn in on 12 May 2026; the opposition rejected the result. His National Resistance Movement holds a two-thirds majority in the 12th Parliament, and Robinah Nabbanja was reappointed prime minister for 2026-2031 in a heavily reshuffled 81-member cabinet. The main opposition party is the National Unity Platform, whose leader, Bobi Wine, has been in exile in the United States since March 2026.",
     "policies": [
       "Growth strategy aiming for a US$500 billion economy",
-      "Industrialisation and expanding manufacturing",
+      "Industrialisation, expanding manufacturing and bringing informal businesses into the formal economy",
       "Preparing for commercial oil production in the Albertine (Bunyoro) region",
-      "Agricultural modernisation, including solar-powered support for farmers",
-      "East African regional integration"
+      "Agricultural modernisation and commercial farming",
+      "Regional security operations in eastern DR Congo, with a planned handover of Lubero (North Kivu) to Congolese forces"
     ],
     "challenges": [
       "Disputed 2026 election, with opposition claims of rigging and reports of intimidation and abductions",
-      "Treason trial of opposition leader Kizza Besigye",
-      "Pressure on the opposition: Bobi Wine went into hiding after the election and later left the country",
+      "Long detention and treason trial of opposition figure Kizza Besigye",
+      "Pressure on the opposition: NUP leader Bobi Wine has been in exile in the United States since March 2026",
       "Unanswered questions about long-term succession after four decades of Museveni's rule",
-      "Unemployment and job creation"
+      "Tensions with DR Congo over Ugandan troop deployments and army chief Muhoozi Kainerugaba's statements"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Sources give slightly different seat counts for the 2026 Parliament: IPU Parline says NRM 371 and NUP 50, while Wikipedia and an EISA journal say NRM 372 and NUP 49."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Sources still disagree on the 2026 seat counts: the Daily Monitor gives NRM 372 and NUP 49, while IPU Parline gives 371 and 50. Search limits meant several existing facts could not be re-checked this cycle, so their earlier values are kept: the speaker (Oboth-Oboth) and Leader of the Opposition (Ssenyonyi), the exact 2026 vote shares and turnout, the outcome of the Kasibante petition, and the oil-production timeline."
   },
   {
     "iso3": "ZMB",
@@ -1179,25 +1194,25 @@
       {
         "name": "National Assembly",
         "control": "United Party for National Development (UPND) majority",
-        "detail": "Expanded chamber of up to 280 members (226 constituency seats, 40 reserved proportional seats for women, youth and persons with disabilities, presidential nominees and ex-officio members), first elected under this system on 13 August 2026. Of 224 constituency seats announced after the election: UPND 137, National Reconciliation Party for Unity and Prosperity (NRPUP) 59, independents 20, Resolute Party 5, Citizens First 2, Zambia Must Prosper 1. UPND won Lumezi North unopposed on 8 October 2026 after the opposition withdrew from the by-election. Speaker Nelly Mutti (UPND) was re-elected on 2 October 2026; NRPUP's Ezra Tembo leads the opposition."
+        "detail": "Expanded chamber of up to 280 members: 226 constituency seats, 40 proportional seats reserved for women (20), youth (15) and persons with disabilities (5), up to 11 presidential nominees and 3 ex-officio members. It was first elected under this system on 13 August 2026. The Electoral Commission allocated the proportional seats by presidential vote share, and only the UPND and NRPUP qualified. Of 224 constituency seats announced after the election: UPND 137, National Reconciliation Party for Unity and Prosperity (NRPUP) 59, independents 20, Resolute Party 5, Citizens First 2, Zambia Must Prosper 1. The UPND won Lumezi North unopposed on 8 October 2026 after the opposition withdrew from the by-election. Speaker Nelly Mutti (UPND) was re-elected on 2 October 2026. On 20 October 2026 the Speaker recognised NRPUP's Ezra Tembo (Dag Hammarskjöld constituency) as Leader of the Opposition."
       }
     ],
-    "judiciary": "The Supreme Court, headed by Chief Justice Mumba Malila, is the final court of appeal, and the Constitutional Court, under President Margaret Munalula, hears constitutional and presidential election disputes. Courts in Lusaka and other cities closed for 'security reasons' on 24 August 2026, the last day for filing a presidential election petition. The Law Association of Zambia and the opposition criticised the closure, and the losing candidate filed no petition.",
+    "judiciary": "The Supreme Court, headed by Chief Justice Mumba Malila, is the final court of appeal. The Constitutional Court, under President Margaret Munalula, hears constitutional and presidential election disputes. Courts in Lusaka and other cities closed for 'security reasons' on 24 August 2026, the last day for filing a presidential election petition. The Law Association of Zambia and the opposition criticised the closure, and the losing candidate filed no petition. On 23 November 2026 a magistrate referred the treason case against opposition leader Brian Mundubile and his co-accused to the High Court for trial.",
     "elections": [
       {
         "name": "General election (president, National Assembly, local councils)",
         "date": "2026-08-13",
         "status": "held",
-        "note": "Incumbent Hakainde Hichilema (UPND) was re-elected in the first round with about 61.5% of the vote, according to the Electoral Commission of Zambia. Brian Mundubile (NRPUP) took about 38.5%. The UPND won a majority of constituency seats. Mundubile rejected the result. International observers called the vote transparent but criticised misuse of state resources and restrictions on the opposition. Hichilema and Vice President Mutale Nalumango were sworn in on 1 September 2026."
+        "note": "Incumbent Hakainde Hichilema (UPND) was re-elected in the first round with about 60.5% of the vote, according to results declared by the Electoral Commission of Zambia on 18 August 2026. Brian Mundubile (NRPUP) took about 38%. The UPND won a majority of constituency seats. Mundubile rejected the result and alleged irregularities. International observers called the vote transparent but criticised misuse of state resources and restrictions on the opposition. Hichilema and Vice President Mutale Nalumango were sworn in on 1 September 2026."
       },
       {
         "name": "General election (president, National Assembly, local councils)",
         "date": "2031-08",
         "status": "upcoming",
-        "note": "Due by law at the end of the five-year term. Hichilema is not eligible to run again under the two-term limit."
+        "note": "Due by law at the end of the five-year term. Hichilema cannot run again under the current two-term limit. Some have called for the term limits to be removed."
       }
     ],
-    "synopsis": "Zambia is a presidential republic in which the directly elected president is both head of state and head of government. President Hakainde Hichilema of the UPND, in office since 2021, won a second and final five-year term in the disputed August 2026 general election. The election was the first held for an enlarged National Assembly, in which the UPND has a majority. After the vote, runner-up Brian Mundubile and his running mate were detained and charged with treason.",
+    "synopsis": "Zambia is a presidential republic in which the directly elected president is both head of state and head of government. President Hakainde Hichilema of the UPND, in office since 2021, won a second five-year term in the disputed August 2026 general election, the first held for an enlarged National Assembly, in which the UPND has a majority. After the vote, runner-up Brian Mundubile and his running mate Makebi Zulu were detained and charged with treason. They were formally indicted in November 2026.",
     "policies": [
       "Grow Zambia Agenda: moving from economic stabilisation to growth, job creation and wealth creation",
       "Expanding mining output, especially copper, and attracting foreign investment",
@@ -1206,14 +1221,14 @@
       "Anti-corruption measures and institutional reform"
     ],
     "challenges": [
-      "Post-election tensions: the treason, sedition and terrorism case against opposition leaders Brian Mundubile and Makebi Zulu and 16 others, held since August 2026",
-      "Human rights groups' allegations of repression and of restrictions on political space after the election",
+      "Post-election tensions: opposition leader Brian Mundubile, his running mate Makebi Zulu and others, held since August 2026, were indicted for treason on 23 November 2026 and committed to the High Court for trial",
+      "Concerns about political freedoms, including human rights groups' allegations of repression and the ban on a 25 November 2026 civil-society protest against calls to remove presidential term limits",
       "High public debt and cost-of-living pressures",
       "Dependence on copper exports and vulnerability to commodity prices",
       "Regional political divisions, with the opposition strong in urban Copperbelt and Lusaka constituencies"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Final seat totals for the National Assembly could not be confirmed. Sources disagree on how the 40 reserved proportional seats were allocated and on overall party totals including nominated members, so only the constituency figures reported by the Zambia Daily Mail are given. Those figures were reported with 224 of 226 constituencies announced. The Speaker recognised NRPUP's Ezra Tembo as Leader of the Opposition on 20 October 2026, after a dispute in which some NRPUP MPs had chosen Stephen Kampyongo; whether that dispute is settled is not confirmed."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Final National Assembly seat totals are not confirmed. Sources disagree on how the 40 proportional seats were split between the UPND and NRPUP, for example women's seats are given as 17–3 in one source and 12–8 in another. So only the constituency figures for 224 of 226 seats are kept. Reports of Hichilema's vote share vary: about 60.5% (Wikipedia), roughly 60% (Reuters) and roughly 61% (Al Jazeera). It was revised from 61.5% to about 60.5%. Reports also differ on the number of people in the treason case: 18 people charged in total (The Africa Report), and Mundubile, Zulu and 12 others in the November 2026 indictment (AFP). So no exact number is given. Whether the NRPUP dispute over the Leader of the Opposition post (Ezra Tembo vs Stephen Kampyongo) is settled is not confirmed. Tembo remains the recognised Leader of the Opposition."
   },
   {
     "iso3": "ZWE",
@@ -1221,7 +1236,7 @@
     "numeric": "716",
     "name": "Zimbabwe",
     "region": "Africa",
-    "system": "Presidential republic with an executive president who is both head of state and head of government; under the 2026 Constitution Amendment No. 3 the president is to be elected by a joint sitting of Parliament",
+    "system": "Presidential republic with an executive president who is both head of state and head of government; under Constitution of Zimbabwe Amendment (No. 3) Act, 2026 (signed 7 July 2026) future presidents are to be elected by Parliament rather than by direct popular vote",
     "systemType": "presidential",
     "status": "stable",
     "executive": {
@@ -1251,10 +1266,10 @@
       {
         "name": "Senate",
         "control": "ZANU-PF",
-        "detail": "Before the 2026 amendment, 80 seats in total. In 2023 the 60 proportionally elected seats went ZANU-PF 33 and CCC 27; the other seats are held by traditional chiefs and representatives of people with disabilities. Constitution Amendment No. 3 (2026) enlarges the Senate and lets the President appoint ten more senators."
+        "detail": "Constitution Amendment No. 3 (2026) enlarged the Senate from 80 to 90 seats by letting the President appoint ten more senators, chosen for professional skills. In August 2026 Mnangagwa appointed the ten, including ZANU-PF Central Committee member Kudakwashe Tagwirei. In 2023 the 60 proportionally elected seats went ZANU-PF 33 and CCC 27; the other seats are held by traditional chiefs and representatives of people with disabilities."
       }
     ],
-    "judiciary": "The Constitutional Court is the highest court on constitutional matters and the Supreme Court is the final court of appeal on other matters. The Constitutional Court is hearing challenges to the 2026 term-extension amendment, which critics say needed a referendum. Hearings were postponed to 18 November 2026 amid a dispute over how the bench is made up.",
+    "judiciary": "The Constitutional Court is the highest court on constitutional matters and the Supreme Court is the final court of appeal on other matters. In June 2026 the Constitutional Court dismissed early challenges to the amendment bill, saying they did not meet the threshold for direct access or had been brought too early. On 18 November 2026 it heard two challenges to the enacted Amendment No. 3, including the argument that provisions were added that were not in the gazetted bill and the argument that the amendment removes citizens' right to elect the president. It reserved judgment, and no ruling had been reported by late November 2026.",
     "elections": [
       {
         "name": "General (harmonised) election",
@@ -1266,24 +1281,24 @@
         "name": "General (harmonised) election",
         "date": "2030",
         "status": "upcoming",
-        "note": "Originally due in 2028. Constitution Amendment No. 3 (2026) extends presidential, parliamentary and local terms from five to seven years, moving the next harmonised election to 2030, when Parliament rather than voters will elect the president. Court challenges to the amendment are pending."
+        "note": "Originally due in 2028. Constitution Amendment No. 3 (2026) extends presidential, parliamentary and local terms from five to seven years, moving the next harmonised election to 2030, when Parliament rather than voters will elect the president. Constitutional Court judgment on challenges to the amendment is pending."
       }
     ],
-    "synopsis": "ZANU-PF has governed Zimbabwe since independence in 1980. Emmerson Mnangagwa took power after Robert Mugabe was removed in 2017 and was re-elected in 2018 and in the disputed 2023 election. In July 2026 he signed Constitution Amendment No. 3, which extends his term to 2030 and has Parliament elect future presidents; the amendment is being challenged in court and is a source of tension inside ZANU-PF.",
+    "synopsis": "ZANU-PF has governed Zimbabwe since independence in 1980. Emmerson Mnangagwa took power after Robert Mugabe was removed in 2017 and was re-elected in 2018 and in the disputed 2023 election. In July 2026 he signed Constitution Amendment No. 3, which extends his term to 2030, has Parliament elect future presidents and enlarges the Senate; the Constitutional Court has reserved judgment on challenges to it, and it remains a source of tension inside ZANU-PF.",
     "policies": [
       "Vision 2030 development agenda aimed at upper-middle-income status",
-      "Constitution Amendment No. 3: seven-year terms, president elected by Parliament, a larger Senate and changes to how elections are run",
+      "Carrying out Constitution Amendment No. 3: seven-year terms, president elected by Parliament, a 90-seat Senate with ten presidential appointees, and changes to how elections are run",
       "De-dollarisation and promotion of the local currency, with a goal of ending use of the US dollar by 2030",
       "Mining-led growth and closer ties with BRICS countries, including preparing an application to join"
     ],
     "challenges": [
-      "Legal and political disputes over the 2026 term-extension amendment and the lack of a referendum",
+      "Legal and political disputes over the 2026 term-extension amendment, including the lack of a referendum and the end of direct presidential elections",
       "Factional rivalry within ZANU-PF between supporters of Mnangagwa and of Vice-President Constantino Chiwenga",
       "Economic instability, including inflation and currency volatility",
       "Strained relations with Western governments, including US sanctions imposed on Mnangagwa in 2024",
       "Weak and divided opposition, and concerns about political freedoms"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Not confirmed: the current Senate composition, including whether the ten extra presidential appointees under Amendment No. 3 have been named; the current National Assembly party breakdown after any by-elections since February 2024; and the exact date in 2030 of the next election."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: the Senate was enlarged to 90 seats and Mnangagwa appointed the ten extra senators in August 2026; the Constitutional Court reserved judgment on 18 November 2026; the Mnangagwa–Chiwenga rift was still visible in October 2026. Not confirmed, so existing values are kept: the current National Assembly party breakdown after any by-elections since February 2024; the exact date in 2030 of the next election (one source mentions 5 August 2030, which could not be checked); the current state of the de-dollarisation and BRICS policies. A New Zimbabwe report of 29 November 2026 describes two challenges as 'postponed', so it is unclear whether a separate later hearing is scheduled. Executive leader is unchanged: Mnangagwa still directs the government."
   }
 ]

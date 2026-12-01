@@ -58,7 +58,7 @@
         "name": "Local elections (communal and provincial people's assemblies)",
         "date": "2026-11-28",
         "status": "held",
-        "note": "Held on 28 November 2026 for councils in 1,541 municipalities and 69 provinces, with 162,864 candidates and 24,236,959 registered voters, according to the Independent National Authority for Elections (ANIE). ANIE's preliminary turnout at noon was 9.16% for the communal assemblies and 8.76% for the provincial assemblies; the later turnout figures and the results had not been published, and no date for results had been announced. Opposition parties including the FFS and the RCD fielded candidates."
+        "note": "Held for councils in 1,541 municipalities and 69 provinces. Preliminary results announced by ANIE head Saad Arous on 29 November: turnout 34.98% for the communal assemblies (APC) and 33.37% for the provincial assemblies (APW). Communal seats: FLN 7,981 of 26,575 (30.03%), RND 6,100, El-Moustakbel Front 4,399, El-Binaa 1,902, MSP 1,579, independent lists 1,275. Provincial seats: FLN 756 of 2,855 (26.48%), RND 566, El-Moustakbel Front 424. The ranking of parties was broadly the same as in the July 2026 legislative elections."
       },
       {
         "name": "Presidential election",
@@ -67,10 +67,10 @@
         "note": "Due at the end of Tebboune's second and constitutionally final term."
       }
     ],
-    "synopsis": "Algeria is governed by President Abdelmadjid Tebboune, re-elected in 2024, who sets policy, chairs the Council of Ministers and holds the defence portfolio; the military high command remains an influential actor. Prime Minister Sifi Ghrieb, a technocrat, has led the government since September 2025. The FLN stayed the largest party in the July 2026 legislative elections, which had record-low turnout, and the government relies on a pro-government majority in Parliament.",
+    "synopsis": "Algeria is governed by President Abdelmadjid Tebboune, re-elected in 2024, who sets policy, chairs the Council of Ministers and holds the defence portfolio; the military high command remains an influential actor. Prime Minister Sifi Ghrieb, a technocrat, has led the government since September 2025. The FLN was the largest party in both the July 2026 legislative elections, which had record-low turnout, and the November 2026 local elections, and the government relies on a pro-government majority in Parliament.",
     "policies": [
       "Diversifying the economy beyond oil and gas, with emphasis on industry, mining and pharmaceutical production",
-      "Expanding natural gas exports and energy partnerships with European countries, notably Italy and Germany",
+      "Expanding natural gas exports and energy partnerships with European countries, notably Italy and Germany, including the SoutH2 hydrogen corridor",
       "Maintaining extensive social spending, including subsidies, housing programmes and an unemployment allowance",
       "Supporting the Polisario Front and Sahrawi self-determination in the Western Sahara dispute",
       "\"Technical\" constitutional and electoral law amendments adopted in 2026"
@@ -80,10 +80,10 @@
       "Heavy dependence on hydrocarbon revenues and exposure to energy price swings",
       "Strained relations with Morocco and France and instability along the Sahel border, including tensions with Mali",
       "Criticism by rights groups of restrictions on the press, opposition parties and civil society, including opposition complaints that candidate lists were rejected for the 2026 local elections",
-      "Youth unemployment and pressure on purchasing power"
+      "Youth unemployment, pressure on purchasing power and large-scale drug trafficking"
     ],
-    "lastVerified": "2026-11-28",
-    "reviewNote": "The parties in the Ghrieb cabinet are not confirmed; governingParties lists the three parties that the IPU calls the pro-government majority. No formal reappointment of Ghrieb after the July 2026 legislative elections was found, but official and press reports up to 5 November 2026 name him as Prime Minister. Party seat totals for the Council of the Nation could not be confirmed."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "The local election figures are ANIE's preliminary results from 29 November 2026; final results could not be confirmed. The French foreign ministry (updated 21 October 2026) still names Sifi Ghrieb as Prime Minister, and no reappointment after the July 2026 elections was found. The parties in the Ghrieb cabinet are not confirmed, so governingParties lists the three parties of the pro-government parliamentary majority. Council of the Nation party seat totals and Azouz Nasri's continued presidency were not re-verified. A headline reports that Tebboune said Algeria would not reverse a decision to cut ties with the UAE, but the search limit was reached before it could be checked, so it has not been added."
   },
   {
     "iso3": "EGY",
@@ -112,7 +112,7 @@
       {
         "name": "House of Representatives (Majlis al-Nuwab)",
         "control": "Pro-government parties of the National Unified List for Egypt, led by the Nation's Future Party",
-        "detail": "596 seats: 568 elected in 2025, 28 appointed by the president. Final results announced on 10 January 2026: Nation's Future 227, Homeland Defenders 87, National Front 65, Republican People's Party 25, and the rest held by smaller parties and independents. Speaker Hisham Badawi, a presidential appointee, was elected on 12 January 2026 with 521 of 570 votes."
+        "detail": "596 seats: 568 elected in 2025 and 28 appointed by the president. The National Elections Authority announced the final results on 10 January 2026: Nation's Future 227, Homeland Defenders 87, National Front 65, Republican People's Party 25, with the rest held by smaller parties and independents. Speaker Hisham Badawi, a presidential appointee, was elected on 12 January 2026 with 521 of 570 votes. In October 2026 the House voted by a two-thirds majority to authorise the president to send military support to Saudi Arabia."
       },
       {
         "name": "Senate (Majlis al-Shuyukh)",
@@ -126,19 +126,19 @@
         "name": "Senate election",
         "date": "2025-08",
         "status": "held",
-        "note": "Held 4-5 August 2025, with runoffs for 5 seats later in August. The pro-government National List for Egypt won all list seats, led by the Nation's Future Party. Turnout was 17.1%."
+        "note": "Held 4-5 August 2025, with runoffs for 5 seats later in August. The pro-government National List for Egypt, led by the Nation's Future Party, won all list seats. Turnout was 17.1%."
       },
       {
         "name": "House of Representatives election",
         "date": "2025-11",
         "status": "held",
-        "note": "Held in two phases in November 2025. The National Elections Authority and the courts annulled results in 47 constituencies, which voted again in December 2025 and January 2026. Final results announced on 10 January 2026: Nation's Future 227 of 568 elected seats, Homeland Defenders 87, National Front 65, Republican People's Party 25. Turnout was 32.4%."
+        "note": "Held in two phases in November 2025. The National Elections Authority and the courts annulled results in 47 constituencies, which voted again in December 2025 and January 2026. The National Elections Authority announced the final results on 10 January 2026: Nation's Future 227 of 568 elected seats, Homeland Defenders 87, National Front 65, Republican People's Party 25. Turnout was 32.41%."
       },
       {
         "name": "Presidential election",
         "date": "2030",
         "status": "upcoming",
-        "note": "Due before President Sisi's current six-year term ends in April 2030. In October 2026 Sisi said his term would end in 2030 and that the constitution would not be amended."
+        "note": "Due before President Sisi's current six-year term ends in April 2030. On 17 October 2026 Sisi said this term would be his last, that the matter was settled and that the constitution would not be amended."
       },
       {
         "name": "Senate election",
@@ -153,23 +153,23 @@
         "note": "Due at the end of the five-year term that began in January 2026."
       }
     ],
-    "synopsis": "Egypt is governed by President Abdel Fattah el-Sisi, a former army chief who has led the country since 2014 and is serving a third term that ends in 2030. Prime Minister Mostafa Madbouly heads a largely technocratic cabinet, which was reshuffled with parliamentary approval in February 2026. Parties loyal to the president, led by the Nation's Future Party, dominate both chambers of parliament.",
+    "synopsis": "Egypt is governed by President Abdel Fattah el-Sisi, a former army chief who has led the country since 2014 and in October 2026 said his current term, ending in 2030, would be his last. Prime Minister Mostafa Madbouly heads a largely technocratic cabinet, which was reshuffled with parliamentary approval in February 2026. Parties loyal to the president, led by the Nation's Future Party, dominate both chambers of parliament.",
     "policies": [
-      "Economic reform and fiscal consolidation under an IMF-supported programme, including more private-sector involvement and tax incentives",
+      "Economic reform under an IMF-supported programme, including a state asset divestment programme and efforts to draw private and foreign investment",
+      "Economic planning for FY2026/27, which targets 5.4% growth, and a proposed National Economic Transformation Programme for 2027-2030",
       "Large state infrastructure projects, including the New Administrative Capital, where the presidency and parliament now sit",
-      "Mediation and humanitarian diplomacy over the war in Gaza",
-      "Security cooperation with Gulf partners, including a pledge to support Saudi Arabia's security if asked",
-      "A February 2026 cabinet reshuffle, approved by parliament with 22 nominees, that named a new defence minister and merged several ministries"
+      "Mediation and humanitarian diplomacy over the war in Gaza and other regional crises",
+      "Security cooperation with Gulf partners: in October 2026 parliament authorised military support to help defend Saudi Arabia from Houthi attacks"
     ],
     "challenges": [
       "High public debt, inflation and pressure on living costs",
-      "Lost Suez Canal revenue and economic strain linked to regional conflicts",
+      "Lost Suez Canal revenue and economic strain linked to regional conflicts, including the Houthi attacks in the Red Sea",
       "Criticism from human rights groups over political prisoners, pre-trial detention and limits on free expression",
       "Low turnout and allegations of irregularities and vote-buying in the 2025 parliamentary elections",
-      "Debate over succession and over calls to amend the constitution so Sisi can stay beyond 2030"
+      "Succession ahead of 2030: Sisi has ruled out amending the constitution, though some supporters are calling for him to stay"
     ],
-    "lastVerified": "2026-11-06",
-    "reviewNote": "The exact date of the next presidential election has not been set. Voting may take place in late 2029 or early 2030, before the current term ends in April 2030. Nation's Future's 227 House seats, the 32.4% turnout and the order of the next parties are confirmed, but the other parties' House seat figures were not checked against the National Elections Authority's own announcement: sources differ on the Homeland Defenders Party's seats (the official SIS report says 87, other tallies say 86)."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Sisi is president and Madbouly is prime minister (active as of late November 2026); the February 2026 reshuffle; the House results (Homeland Defenders 87 seats, according to the State Information Service and International IDEA) and 32.41% turnout; Sisi's statement of 17 October 2026 that his term ends in 2030 with no constitutional change; and parliament's October 2026 vote authorising military support to Saudi Arabia. Kept but not re-checked in this review because of search limits: the Senate seat figures and Speaker, House Speaker Badawi's election details, the court annulments, and the current state of Suez Canal revenue and the IMF programme. The exact date of the next presidential election has not been set; it may take place in late 2029 or early 2030, before the term ends in April 2030."
   },
   {
     "iso3": "LBY",
@@ -218,7 +218,7 @@
         "name": "Presidential and parliamentary elections",
         "date": "2027-02",
         "status": "upcoming",
-        "note": "On 18 June 2026 the heads of the House of Representatives, the High Council of State and the Presidential Council agreed to hold simultaneous elections by 17 February 2027. The UN-backed 4+4 agreement signed in Tripoli on 30 August 2026 instead plans elections under a unified executive within 24 months, so the date is uncertain."
+        "note": "On 18 June 2026 the heads of the House of Representatives, the High Council of State and the Presidential Council agreed to hold simultaneous elections by 17 February 2027. The UN-backed 4+4 agreement signed in Tripoli on 30 August 2026 instead plans elections under a unified executive within 24 months, so the date is uncertain. In November 2026 UNSMIL officials were still consulting local groups on elections."
       }
     ],
     "synopsis": "Libya remains divided between the internationally recognised Government of National Unity in Tripoli, led by Prime Minister Abdul Hamid Dbeibah, and a rival eastern Government of National Stability backed by the House of Representatives and Field Marshal Khalifa Haftar's Libyan National Army. In June 2026 the heads of the House of Representatives, the High Council of State and the Presidential Council agreed to hold presidential and parliamentary elections by 17 February 2027, and in August the UN-backed 4+4 agreement set a timetable for elections under a unified executive within 24 months. Talks under US mediation on a unified government and military command have not yet been completed.",
@@ -226,18 +226,18 @@
       "UN-backed 4+4 roadmap toward a unified executive and presidential and parliamentary elections",
       "US-mediated talks on sharing power between the Dbeibah and Haftar camps and on a unified military command",
       "Expansion of oil and gas output through new exploration licences and foreign investment deals",
-      "Work toward a unified national budget and development spending",
+      "Work toward a unified national budget, salary scale and development spending",
       "Proposals to replace fuel subsidies with direct cash transfers"
     ],
     "challenges": [
       "Rival governments, parliaments and armed forces in the east and west",
-      "Dispute over leadership of the Central Bank of Libya after the House of Representatives accepted Governor Naji Issa's resignation in October 2026 and voted in Fowzi Abukhzam to replace him",
+      "Central bank leadership: the House of Representatives accepted Governor Naji Issa's resignation in October 2026 and voted in Fowzi Abukhzam, who was acting as interim governor in November 2026",
       "Drone strikes in August 2026 on the Zawiya refinery and power station and on fuel storage near Tripoli",
-      "Currency weakness, a parallel exchange-rate market and fiscal strain",
-      "Migrant smuggling and deaths at sea in the Mediterranean, and armed groups in the south"
+      "Continued depreciation of the dinar on the parallel market, and fiscal strain",
+      "Migrant smuggling and deaths at sea in the Mediterranean, armed groups in the south, and restrictions on international NGOs in the east"
     ],
-    "lastVerified": "2026-11-06",
-    "reviewNote": "In flux: control of the state is contested by the Tripoli-based Government of National Unity and the eastern-based Government of National Stability and Libyan National Army; a unified executive under the June 2026 election roadmap and the August 2026 4+4 agreement has not yet been formed. Not confirmed: who heads the eastern Government of National Stability now (Osama Hammad in earlier sources, not re-checked in recent reporting); whether the 17 February 2027 election target still stands after the 4+4 agreement's 24-month timeline; whether the Tripoli authorities accept the House of Representatives' choice of central bank governor. The description of the rival Benghazi constitutional court was not re-checked in recent sources."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Only partly checked on 2026-12-01. One search ran before the search tool's usage limit stopped further searches, and it returned just one secondary source: a Libya news digest dated 19 November 2026. That digest says Fowzi Abukhzam was serving as interim Central Bank governor and working with the finance ministry on a unified budget. It also reports more dinar weakness on the parallel market, the suspension of 16 international NGOs by the Benghazi-based Civil Society Commission, and ongoing UNSMIL election talks. These points have been added. Everything else has been kept as it was because it could not be re-checked against official sources or Reuters, AP or BBC. Not confirmed: whether al-Menfi, Dbeibah, al-Obeidi (House speaker) and Takala (High Council of State) are all still in office; who heads the eastern Government of National Stability now (Osama Hammad in earlier sources); whether the 17 February 2027 election target still stands after the 4+4 agreement's 24-month timeline; whether the Tripoli authorities formally accept Abukhzam; any progress in the US-mediated talks on a unified government; and the description of the rival Benghazi constitutional court. Status stays in-flux because control of the state is still split between the Tripoli and eastern authorities and no unified executive has been formed."
   },
   {
     "iso3": "MAR",
@@ -271,8 +271,8 @@
     "legislature": [
       {
         "name": "House of Representatives",
-        "control": "Governing coalition of PAM, Istiqlal, USFP and PPS (207 of 395 seats); Speaker Ahmed Touizi (PAM), elected 2026-10-13",
-        "detail": "2026-09-23 election: PAM 97, RNI 66, Istiqlal 65, PJD 54, Popular Movement 29, USFP 26, PPS 19, Constitutional Union 17, Democratic and Social Movement 8, Left Alliance 8, Front of Democratic Forces 2, Party of Equity 2, Party of New Democrats 1, Party of Unity and Democracy 1. The government won its investiture vote on 2026-10-22 by 204 votes to 127."
+        "control": "Governing coalition of PAM, Istiqlal, USFP and PPS (207 of 395 seats); Speaker Ahmed Touizi (PAM), elected 2026-10-13 with 220 of 369 votes cast",
+        "detail": "Final results of the 2026-09-23 election as confirmed by the Interior Ministry: PAM 97, RNI 66, Istiqlal 65, PJD 54, Popular Movement 29, USFP 26, PPS 19, Constitutional Union 17, Democratic and Social Movement 8, Left Alliance 8, Front of Democratic Forces 2, Party of Equity 2, Party of New Democrats 1, Party of Unity and Democracy 1. The government won its investiture vote on 2026-10-22 by 204 votes to 127. Seat totals may change after the Constitutional Court rules on the election challenges."
       },
       {
         "name": "House of Councillors",
@@ -280,13 +280,13 @@
         "detail": "120 seats, last elected 2021-10-05: RNI 27, PAM 19, Istiqlal 17, with the rest split among other parties, trade unions and the employers' confederation (CGEM)"
       }
     ],
-    "judiciary": "The Constitutional Court reviews the constitutionality of laws and rules on election disputes; by mid-October 2026 it had received at least 38 challenges to the September 2026 parliamentary results. The Court of Cassation is the highest ordinary court, and the Supreme Council of Judicial Power, presided over by the King, oversees judges.",
+    "judiciary": "The Constitutional Court reviews the constitutionality of laws and rules on election disputes. In November 2026 it began examining more than 170 appeals against the results of the September 2026 parliamentary election. The Court of Cassation is the highest ordinary court, and the Supreme Council of Judicial Power, presided over by the King, oversees judges.",
     "elections": [
       {
         "name": "House of Representatives election",
         "date": "2026-09-23",
         "status": "held",
-        "note": "PAM came first with 97 of 395 seats, ahead of RNI 66, Istiqlal 65 and PJD 54; turnout 38.02%. The King appointed PAM's Fatima Ezzahra El Mansouri head of government, and she formed a four-party coalition with Istiqlal, USFP and PPS. The RNI, which led the outgoing government, went into opposition."
+        "note": "PAM came first with 97 of 395 seats, ahead of RNI 66, Istiqlal 65 and PJD 54; turnout 38.02% (provisional figure). The King appointed PAM's Fatima Ezzahra El Mansouri head of government, and she formed a four-party coalition with Istiqlal, USFP and PPS. The King appointed her 32-member cabinet in October 2026. The RNI, which led the outgoing government, went into opposition. More than 170 challenges to the results are before the Constitutional Court."
       },
       {
         "name": "House of Councillors election",
@@ -301,7 +301,7 @@
         "note": "Due by law at the end of the five-year term; no date announced"
       }
     ],
-    "synopsis": "Morocco is a constitutional monarchy in which King Mohammed VI keeps decisive powers over foreign policy, defence and religious affairs, while an elected government runs day-to-day policy. After the Authenticity and Modernity Party (PAM) came first in the September 2026 election, the King appointed Fatima Ezzahra El Mansouri as the country's first woman head of government. Her four-party coalition won parliament's confidence in October 2026.",
+    "synopsis": "Morocco is a constitutional monarchy in which King Mohammed VI keeps decisive powers over foreign policy, defence and religious affairs, while an elected government runs day-to-day policy. After the Authenticity and Modernity Party (PAM) came first in the September 2026 election, the King appointed Fatima Ezzahra El Mansouri as the country's first woman head of government. Her four-party coalition with Istiqlal, the USFP and the PPS won parliament's confidence in October 2026.",
     "policies": [
       "A government programme focused on social policy, youth employment and public services",
       "Preparations to co-host the 2030 FIFA World Cup",
@@ -310,13 +310,14 @@
       "Reform of the Family Code and rural housing initiatives"
     ],
     "challenges": [
-      "Youth unemployment, the cost of living and regional inequality",
-      "Low trust in politics and falling turnout (38% in 2026)",
+      "Youth unemployment, the cost of living, corruption concerns and regional inequality",
+      "Low trust in politics and falling turnout (about 38% in 2026)",
       "The aftermath of the 2025 GenZ 212 protests and the prosecutions that followed",
-      "The unresolved Western Sahara dispute with the Polisario Front and tension with Algeria; on 2026-10-30 the UN Security Council failed to adopt drafts renewing the MINURSO mandate",
-      "Challenges to the 2026 election results pending before the Constitutional Court"
+      "The unresolved Western Sahara dispute with the Polisario Front and tension with Algeria; the UN Security Council failed to adopt two draft resolutions renewing the MINURSO mandate, which was due to expire on 2026-10-31",
+      "More than 170 challenges to the 2026 election results pending before the Constitutional Court"
     ],
-    "lastVerified": "2026-11-06"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: El Mansouri's appointment, her 32-member cabinet and the 2026-09-29 start date; the four-party coalition; the final seat count for the top parties (PAM 97, RNI 66); Touizi's election as speaker on 2026-10-13; the more than 170 election appeals, which the court began reviewing around 2026-11-13; and the Security Council's failure to adopt the MINURSO drafts. My search limit was reached before I could check the following, so they keep their existing values: the 204–127 investiture vote, the seat totals of the smaller parties, the House of Councillors speaker and its composition, and whether MINURSO's mandate was renewed or ended after 2026-10-31. One Wikipedia excerpt said PAM had 102 seats, which differs from the Interior Ministry's final count of 97. This could reflect later court rulings and should be checked. Wikipedia gives turnout as 38.08%, while the provisional figure reported was 38.02%. systemType is still absolute-monarchy, following the schema's rule for Morocco, and the leader is unchanged because power has not moved."
   },
   {
     "iso3": "SDN",
@@ -363,22 +364,23 @@
         "note": "No date has been set. The February 2025 amendment to the Transitional Constitutional Document extended the transitional period by 39 months, so it would end around 2028. Holding elections depends on the course of the war."
       }
     ],
-    "synopsis": "Since a 2021 coup Sudan has been ruled by the Sudanese Armed Forces (SAF) under General Abdel Fattah al-Burhan, who chairs the Transitional Sovereignty Council. Burhan appointed the civilian technocrat Kamil Idris as prime minister in May 2025, and the government returned to Khartoum from Port Sudan in January 2026. The civil war with the paramilitary Rapid Support Forces (RSF) that began in April 2023 continues: an RSF-led coalition called Tasis runs a rival, unrecognised Government of Peace and Unity from Nyala in Darfur, chaired by RSF commander Mohamed Hamdan Dagalo (Hemedti), with Mohamed Hassan al-Ta'aishi as prime minister.",
+    "synopsis": "Since a 2021 coup Sudan has been ruled by the Sudanese Armed Forces (SAF) under General Abdel Fattah al-Burhan, who chairs the Transitional Sovereignty Council; he appointed the civilian technocrat Kamil Idris as prime minister in May 2025, and the government returned to Khartoum from Port Sudan in January 2026. The civil war with the paramilitary Rapid Support Forces (RSF) that began in April 2023 continues, and in late 2026 RSF forces were advancing on Ed Damazin in Blue Nile state. An RSF-led coalition called Tasis runs a rival, unrecognised Government of Peace and Unity from Nyala in Darfur, chaired by RSF commander Mohamed Hamdan Dagalo (Hemedti).",
     "policies": [
       "Continue the military campaign against the RSF, rejecting talks unless it disarms and ruling out any role for it after the war",
-      "Rejected the Quad (United States, Egypt, Saudi Arabia, United Arab Emirates) truce proposal in November 2025, citing the UAE's role; Burhan says he supports US efforts but wants the UN to monitor any ceasefire and RSF forces withdrawn from civilian areas",
+      "Rejected the Quad (United States, Egypt, Saudi Arabia, United Arab Emirates) truce proposal in November 2025, citing the UAE's role; Idris presented a government peace plan with a UN-monitored ceasefire to the UN Security Council in December 2025",
       "Pursue a national dialogue among Sudanese political forces, with legal guarantees offered by Burhan to participants, while excluding the RSF",
-      "Rebuild state institutions and services, including moving the government back to Khartoum, under Idris's non-partisan technocratic 'Hope Government'"
+      "Rebuild state institutions and services, including moving the government back to Khartoum, under Idris's non-partisan technocratic 'Hope Government'",
+      "Seek diplomatic support from regional partners such as Turkey, and accuse neighbouring states of enabling RSF attacks"
     ],
     "challenges": [
-      "The civil war with the RSF goes on, with fighting in Darfur, Kordofan and Blue Nile and expanding drone strikes on infrastructure and the power grid",
-      "The country is effectively divided, with a rival RSF-led Tasis government administering parts of western Sudan",
+      "The civil war with the RSF goes on, with fighting in Darfur, Kordofan and Blue Nile, where the RSF was closing in on Ed Damazin in November 2026, and drone strikes on infrastructure",
+      "The country is effectively divided, with a rival RSF-led Tasis government administering parts of western Sudan and setting up parallel institutions such as its own central bank",
       "One of the world's largest humanitarian crises, with mass displacement, food insecurity and attacks on civilians and UN sites",
-      "There is no elected executive or legislature, and the promised transition to civilian rule has stalled",
-      "International sanctions and pressure over human rights abuses by both warring sides"
+      "Regional tensions: in November 2026 Burhan accused Ethiopia, Chad, Libya and South Sudan of letting the RSF launch attacks from their territory",
+      "There is no elected executive or legislature, and the promised transition to civilian rule has stalled"
     ],
-    "lastVerified": "2026-11-06",
-    "reviewNote": "In flux: control of the state is contested by an ongoing civil war, and the RSF-led Tasis coalition runs a rival, unrecognised government in western Sudan. Kamil Idris was appointed on 19 May 2025 and sworn in on 31 May 2025. Not confirmed: whether a Transitional Legislative Council has been formed since the February 2026 consultations. The 39-month extension runs from the amendment's publication in the official gazette on 23 February 2025, to about May 2028, unless elections are held or a national consensus is reached first. The cabinet is described as technocratic, but whether armed movements allied to the army hold ministries was not checked, so governingParties is left empty."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "In flux: control of the state is contested by an ongoing civil war, and the RSF-led Tasis coalition runs a rival, unrecognised government in western Sudan. Confirmed: Burhan was still Sovereignty Council chairman and army chief in late November 2026. Not confirmed again, because the search limit was reached: (1) that Kamil Idris remains prime minister as of November 2026, with his last confirmed public role in January 2026, so the value is kept; (2) whether a Transitional Legislative Council has been formed since the February 2026 consultations; (3) whether Mohamed Hassan al-Ta'aishi is still the Tasis prime minister, so that name was removed from the synopsis; (4) the status of the Quad's February 2026 90-day ceasefire proposal and the Quintet's November 2026 consultations with Tasis in Addis Ababa. The 39-month extension runs from the amendment's publication in the official gazette on 23 February 2025 to about May 2028, unless elections are held or a national consensus is reached first. Whether armed movements allied to the army hold ministries was not checked, so governingParties is left empty."
   },
   {
     "iso3": "TUN",
@@ -457,6 +459,7 @@
       "Concerns about separation of powers and judicial independence, with the Constitutional Court still not established",
       "Low voter turnout and an opposition that largely boycotts elections"
     ],
-    "lastVerified": "2026-11-06"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Only partly verified on 2026-12-01: the search tool hit its usage limit after one query. Confirmed: Sarra Zaafrani Zenzri was appointed prime minister on 21 March 2025, replacing Kamel Madouri, and was still listed as the incumbent serving under President Kais Saied. Not checked again, so kept from the 2026-11-06 record: the September 2026 decree-laws; the October 2026 UGTT march and the clashes in Tunis and Sfax; attendance at the Russia-Africa summit; the ISIE's proposed 2027 municipal and parliamentary election dates; the legislature and judiciary details. No elections fell due between 2026-11-06 and 2026-12-01, and I found no evidence that power has moved, so leader stays headOfState and status stays stable. These items should be checked again when searching is available."
   }
 ]

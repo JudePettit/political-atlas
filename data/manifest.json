@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-06",
+  "lastUpdated": "2026-12-01",
   "updateMethod": "Automated refresh with claude-opus-5-5 + web search",
   "files": [
     "countries/major-powers.json",

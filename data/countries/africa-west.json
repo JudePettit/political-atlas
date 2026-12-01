@@ -34,10 +34,10 @@
       {
         "name": "Senate",
         "control": "Non-partisan: ex officio members (former heads of state and of institutions) and appointed members, none elected; presided over by former president Patrice Talon",
-        "detail": "25 members (11 statutory, 14 appointed), installed on 30 July 2026; Patrice Talon was elected Senate president on 6 August 2026 with 24 of 25 votes."
+        "detail": "25 members (11 statutory, 14 appointed), installed on 30 July 2026; Patrice Talon was elected the first Senate president on 6 August 2026 with 24 of 25 votes (one blank ballot)."
       }
     ],
-    "judiciary": "The Constitutional Court (seven justices, presided over by Dorothé Sossa) rules on constitutionality and certifies election results, and the Supreme Court (presided over by Victor Dassi Adossou, reappointed for a second term in March 2026) heads the ordinary courts. Opposition groups and observers have criticised court and electoral-body decisions that limited which opposition candidates could stand in the 2026 elections.",
+    "judiciary": "The Constitutional Court (seven justices, presided over by Dorothé Sossa) rules on constitutionality, certifies election results and swore in President Wadagni. The Supreme Court (presided over by Victor Dassi Adossou, reappointed for a second term in March 2026) heads the ordinary courts. Opposition groups and observers have criticised court and electoral-body decisions that limited which opposition candidates could stand in the 2026 elections.",
     "elections": [
       {
         "name": "Parliamentary and communal elections",
@@ -49,7 +49,7 @@
         "name": "Presidential election",
         "date": "2026-04-12",
         "status": "held",
-        "note": "Romuald Wadagni, the UPR-BR candidate, won 94.27% of the vote against Paul Hounkpe of the Cowry Forces for an Emerging Benin (FCBE), who conceded. The Constitutional Court confirmed the result. Final turnout was about 63.6%; provisional turnout had been reported at 58.8%."
+        "note": "Romuald Wadagni, the UPR-BR candidate, won 94.27% of the vote against Paul Hounkpe of the Cowry Forces for an Emerging Benin (FCBE), who conceded. The Constitutional Court confirmed the result. Final turnout was about 63.6%; provisional turnout had been reported at 58.8%. Wadagni was sworn in on 24 May 2026."
       },
       {
         "name": "General elections (presidential, legislative and communal)",
@@ -60,18 +60,20 @@
     ],
     "synopsis": "Romuald Wadagni, finance minister under Patrice Talon from 2016 and the ruling coalition's candidate, won the April 2026 presidential election with about 94% of the vote after the main opposition party, The Democrats, was kept out of the race. He succeeded Talon on 24 May 2026, and the UPR and BR hold all 109 National Assembly seats. A November 2025 constitutional reform extended terms to seven years and created a Senate, which Talon has led since August 2026.",
     "policies": [
-      "Continuing Talon-era economic reforms and infrastructure investment, after growth of about 7.5% in 2025",
-      "Pledges to expand social development and make sure citizens share in economic growth",
-      "Reorganising the security forces, including replacing the whole military high command in November 2026",
+      "Government Action Programme (PAG) 2026-2033, 'Le Bénin plus loin, ensemble', adopted by the Council of Ministers on 4 November 2026",
+      "Continuing Talon-era economic reforms and infrastructure investment, with IMF engagement, including a 2026 Article IV mission",
+      "Pledges to expand social development, youth jobs and entrepreneurship, and access to finance and social protection for women",
+      "Reorganising the security forces: on 4 November 2026 the whole military high command was replaced, and General Abou Issa succeeded General Fructueux Gbaguidi as chief of the general staff",
       "Putting the 2025 constitutional reform into effect, including the new Senate and seven-year terms"
     ],
     "challenges": [
-      "Jihadist incursions and insecurity in the north",
+      "Attacks in the north by JNIM, an al-Qaeda affiliate, including an attack in March 2026 that killed 15 soldiers",
       "Limited political competition, with the main opposition party shut out of parliament and the presidential race",
       "Poverty rate estimated at more than 30% and a large wealth gap",
-      "Civil-military relations less than a year after the December 2025 coup attempt"
+      "Civil-military relations about a year after the December 2025 coup attempt"
     ],
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed on 2026-12-01: Wadagni has been president since 24 May 2026; Talon was elected Senate president on 6 August 2026 (24 of 25 votes); the military high command was overhauled on 4 November 2026 (Abou Issa replaced Gbaguidi); PAG 2026-2033 was adopted on 4 November 2026; the IMF Article IV mission ran from October 27 to November 6, 2026; the March 2026 JNIM attack killed 15 soldiers. The search limit was reached before the following could be checked again, so their existing values are kept: National Assembly seat split and speaker (Djogbenou), Constitutional Court president (Sossa), Supreme Court president (Dassi Adossou), the January 2026 vote and turnout figures, the final presidential turnout, the Senate's 11/14 member split, the 2025 growth figure of about 7.5% (removed from policies until checked against the IMF's November 2026 release) and the poverty estimate. No sign was found of a change in government or a political crisis, so status stays 'stable'. Leader unchanged: the president is both head of state and head of government."
   },
   {
     "iso3": "BFA",
@@ -99,8 +101,8 @@
     "legislature": [
       {
         "name": "People's Legislative Assembly (Assemblée législative du peuple)",
-        "control": "Appointed transitional body with no political party representation. Members are designated by the head of state, regional stakeholders, the defence and security forces and civil society. Ousmane Bougouma presides.",
-        "detail": "71 seats. The Revolution Charter, adopted on 27 March 2026 by 70 votes to none, renamed the Transitional Legislative Assembly, which had sat since 2022, and gave the seats formerly held by political parties to the assembly's other components."
+        "control": "Appointed transitional body with no political party representation. Members are designated by the head of state, the regions, the defence and security forces and civil society. Ousmane Bougouma presides.",
+        "detail": "71 seats: 24 designated by the head of state, 17 representing the regions, 16 for the defence and security forces and 14 for civil society organisations. The Revolution Charter, adopted unanimously on 27 March 2026, renamed the Transitional Legislative Assembly, which had sat since 2022. Its revised Article 15 gave the seats formerly held by political parties to the assembly's other components."
       }
     ],
     "judiciary": "The top courts are the Constitutional Council, the Court of Cassation (headed by First President Pascal Bamouni since November 2024) and the Council of State. They work within the military authorities' transitional framework, which rights groups say has sharply narrowed checks on the executive.",
@@ -112,13 +114,13 @@
         "note": "This was the last national election. President Roch Marc Christian Kaboré was re-elected in the first round, and his People's Movement for Progress (MPP) won the most seats in the National Assembly. Kaboré was overthrown in the January 2022 coup. No national election is scheduled. The Revolution Charter of March 2026 makes Traoré eligible to run in future elections that are meant to end the 'revolution', but it sets no date for them."
       }
     ],
-    "synopsis": "Captain Ibrahim Traoré has led Burkina Faso since the coup of 30 September 2022. Prime Minister Rimtalba Jean Emmanuel Ouédraogo heads a government appointed by the president. In January 2026 the military authorities dissolved all political parties. In March 2026 a 'Revolution Charter' replaced the transition charter, renamed the appointed parliament the People's Legislative Assembly, and left no date for elections.",
+    "synopsis": "Captain Ibrahim Traoré has led Burkina Faso since the coup of 30 September 2022, with Prime Minister Rimtalba Jean Emmanuel Ouédraogo heading a government the president appoints. In early 2026 the military authorities dissolved all political parties. In March 2026 they adopted a 'Revolution Charter' that replaced the transition charter, renamed the appointed parliament the People's Legislative Assembly and set no date for elections.",
     "policies": [
       "Declared a 'Progressive and Popular Revolution' and adopted the Revolution Charter (March 2026), replacing the 2022 Transition Charter",
-      "Dissolved all political parties and repealed the laws governing them, transferring party assets to the state (January 2026)",
-      "Reinstated the death penalty for terrorism, treason and espionage in a revised penal code adopted unanimously by parliament (October 2026)",
+      "Dissolved all political parties and repealed the laws governing them, transferring party assets to the state (early 2026)",
+      "Brought back the death penalty for terrorism, treason and espionage in a new penal code that all 71 assembly members voted for (20 October 2026)",
       "Put the war against jihadist armed groups first, and set aside elections in favour of security",
-      "Anti-neocolonial foreign policy, moving away from France and the West"
+      "Anti-neocolonial foreign policy and resource nationalism, moving away from France and the West"
     ],
     "challenges": [
       "Insurgency by Jama'at Nusrat al-Islam wal-Muslimin (JNIM) and Islamic State Sahel Province, with large-scale attacks on civilians and security forces",
@@ -126,8 +128,8 @@
       "Criticism from rights groups over the closing of political space, the dissolution of parties and limits on dissent",
       "No timetable for a return to elected civilian government"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Not confirmed from two sources: how many of the People's Legislative Assembly's 71 seats each component designates under the revised Article 15 of the Revolution Charter (one account gives 24 for the head of state, 17 for the regions, 16 for the defence and security forces and 14 for civil society)."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Not re-checked in this round because the search limit was reached: that Pascal Bamouni is still First President of the Court of Cassation. The existing value is kept. The assembly seat split comes from the IPU Parline record (17 regions, 16 defence and security forces, 14 civil society, 71 in total, which leaves 24 for the head of state). Traoré is confirmed as president and Ouédraogo as prime minister as of November 2026."
   },
   {
     "iso3": "CPV",
@@ -169,13 +171,13 @@
         "name": "Parliamentary election",
         "date": "2026-05-17",
         "status": "held",
-        "note": "The PAICV won 37 of 72 seats and about 48% of the vote. The MpD won 33 seats (44.75%) and the UCID 2. This ended ten years of MpD government under Ulisses Correia e Silva. Abstention was about 53.5%. The National Electoral Commission announced the final results on 29 May 2026."
+        "note": "The PAICV won 37 of 72 seats with 48.04% of the valid vote. The MpD won 33 seats (about 44.75%) and the UCID 2. This ended ten years of MpD government under Ulisses Correia e Silva. Abstention was about 53.5%. The National Electoral Commission announced the final results on 29 May 2026."
       },
       {
         "name": "Presidential election",
         "date": "2026-11-15",
         "status": "held",
-        "note": "President José Maria Neves, backed by the PAICV, was re-elected in the first round with about 64% of the vote, on provisional results from the National Electoral Commission. Former justice minister Joana Rosa, backed by the MpD, took about 31%. Abstention was about 68%. No runoff is needed; the final results are still to be announced."
+        "note": "President José Maria Neves, backed by the PAICV, was re-elected in the first round with 63.96% (82,621 votes). The National Electoral Commission announced the final results on 21 November 2026. Former justice minister Joana Rosa, backed by the MpD, took 31.40% (40,568 votes). Four independent candidates each took under 1.5%. Abstention was 68.33%, a record for a presidential election. Neves is due to be sworn in for his second five-year term on 8 December 2026."
       },
       {
         "name": "Presidential election",
@@ -183,7 +185,7 @@
         "status": "upcoming"
       }
     ],
-    "synopsis": "Cabo Verde is an island republic off West Africa with a long record of peaceful transfers of power between its two main parties, the PAICV and the MpD. The PAICV won a narrow absolute majority in the May 2026 parliamentary election, ending a decade of MpD government. Its leader, Francisco Carvalho, became prime minister in June 2026. President José Maria Neves of the PAICV won a second term in the first round on 15 November 2026, with about 64% of the vote on provisional results.",
+    "synopsis": "Cabo Verde is an island republic off West Africa with a long record of peaceful transfers of power between its two main parties, the PAICV and the MpD. The PAICV won a narrow absolute majority in the May 2026 parliamentary election, ending a decade of MpD government, and its leader Francisco Carvalho became prime minister in June 2026. President José Maria Neves of the PAICV was re-elected in the first round on 15 November 2026 with 63.96% of the vote, amid record abstention, and is due to begin his second term on 8 December 2026.",
     "policies": [
       "Free access to health care, public university and vocational training",
       "Creating jobs and opportunities for young people to reduce emigration",
@@ -193,13 +195,13 @@
     ],
     "challenges": [
       "High public debt and heavy reliance on tourism",
-      "Emigration of young people and unemployment",
+      "Emigration of young people, unemployment and income inequality",
       "Vulnerability to climate change, drought and water scarcity",
-      "Low voter turnout, with abstention above 50% in 2026",
+      "Low voter turnout, with record presidential abstention of 68.33% in November 2026",
       "Governing with a one-seat parliamentary majority"
     ],
-    "lastVerified": "2026-11-16",
-    "reviewNote": "Presidential election of 15 Nov 2026: Neves re-elected in the first round on provisional results (reports give 63.8% to 64%; Joana Rosa 31.4%; abstention about 68%). Not yet confirmed: the National Electoral Commission's final figures and the date of the inauguration."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed this round: the final presidential results (National Electoral Commission, 21 Nov 2026), Neves's swearing-in date of 8 Dec 2026, Carvalho as prime minister since 19 Jun 2026, and the PAICV's 37 seats and 48.04% in May 2026. Not checked again because the search limit was reached: the MpD/UCID seat split (33/2), the MpD vote share, the Speaker (Janira Hopffer Almada) and the judiciary note. These are kept from the previous verification."
   },
   {
     "iso3": "CIV",
@@ -232,7 +234,7 @@
       {
         "name": "National Assembly",
         "control": "Rally of Houphouëtists for Democracy and Peace (RHDP), absolute majority",
-        "detail": "255 seats; provisional results of the 27 December 2025 election: RHDP 197, PDCI-RDA 32, independents 23, FPI 1, UNPR 1, Le Buffle 1. Turnout 35.04%. Results in two constituencies were cancelled by the Constitutional Council and re-run. Patrick Achi (RHDP) elected Speaker on 17 January 2026."
+        "detail": "255 seats. Results of the 27 December 2025 election announced by the electoral commission (CEI) on 29 December 2025: RHDP 197, PDCI-RDA 32, independents 23, others 3 (FPI 1, UNPR 1, Le Buffle 1). Turnout 35.04%. The Constitutional Council cancelled the results in Toumodi and Dualla-Massala, and the vote was re-run there on 21 February 2026. Patrick Achi (RHDP) was elected Speaker on 17 January 2026."
       },
       {
         "name": "Senate",
@@ -240,7 +242,7 @@
         "detail": "99 seats, of which 33 are appointed by the President. In the 16 September 2023 indirect election, 64 seats were contested: RHDP 56, PDCI-RDA 6, independents 2. President of the Senate: Kandia Camara."
       }
     ],
-    "judiciary": "The Constitutional Council, presided over by Chantal Nanaba Camara, rules on elections and constitutionality; the Court of Cassation, the Council of State and the Court of Auditors head the ordinary, administrative and financial courts. The opposition criticised the Council's 2025 decisions excluding leading opposition figures, including Laurent Gbagbo, Tidjane Thiam and Pascal Affi N'Guessan, from the presidential race.",
+    "judiciary": "The Constitutional Council, presided over by Chantal Nanaba Camara, rules on elections and constitutionality. The Court of Cassation, the Council of State and the Court of Auditors head the ordinary, administrative and financial courts. The opposition criticised the Council's 2025 decisions excluding leading opposition figures, including Laurent Gbagbo, Tidjane Thiam and Pascal Affi N'Guessan, from the presidential race. In early 2026 the Council cancelled the legislative results in two constituencies.",
     "elections": [
       {
         "name": "Presidential election",
@@ -252,7 +254,7 @@
         "name": "Legislative election",
         "date": "2025-12-27",
         "status": "held",
-        "note": "The RHDP won 197 of 255 seats (provisional results), the PDCI-RDA 32 and independents 23. Turnout was 35.04%."
+        "note": "The RHDP won 197 of 255 seats, the PDCI-RDA 32, independents 23 and other parties 3. Turnout was 35.04%. Results in Toumodi and Dualla-Massala were cancelled by the Constitutional Council and re-run on 21 February 2026."
       },
       {
         "name": "Legislative election",
@@ -267,23 +269,23 @@
         "note": "Next election due at the end of the five-year term"
       }
     ],
-    "synopsis": "President Alassane Ouattara, in power since 2011, began a fourth term in December 2025 after winning about 90% of the vote in an election from which the main opposition leaders were excluded. His RHDP party won an absolute majority in the December 2025 legislative elections. Robert Beugré Mambé was reappointed prime minister in January 2026, with the President's brother Téné Birahima Ouattara as vice prime minister.",
+    "synopsis": "President Alassane Ouattara, in power since 2011, began a fourth term in December 2025 after winning about 90% of the vote in an election from which the main opposition leaders were excluded. His RHDP won about three-quarters of the seats in the December 2025 legislative elections. Ouattara reappointed Robert Beugré Mambé as prime minister in January 2026, and Mambé formed a 34-member, RHDP-led government on 23 January 2026, with the President's brother Téné Birahima Ouattara as vice prime minister and defence minister and Tiémoko Meyliet Koné staying on as vice-president.",
     "policies": [
-      "Industrialisation, with a goal of raising industry's share of GDP to 25% by 2030",
-      "Large-scale infrastructure investment and state-led economic development plans",
-      "Regulating the cocoa sector as the world's largest cocoa producer",
-      "Legislation on sponsorship requirements for presidential candidates",
-      "Digitalisation of public administration and parliamentary procedures"
+      "Carrying out the National Development Plan (PND) 2026-2030, including infrastructure investment in roads, railways, energy and water",
+      "Industrialisation and support for national business champions, with a goal of raising industry's share of GDP to 25% by 2030",
+      "Raising domestic financing through the new Strategic Sovereign Fund for the Development of Côte d'Ivoire (FSD-CI)",
+      "Proposed electoral reform that would give election logistics, vote counting and oversight to separate bodies",
+      "Regulating the cocoa and cashew sectors, including joint cashew price-setting with Ghana"
     ],
     "challenges": [
-      "Exclusion of leading opposition figures from elections and a fragmented opposition",
-      "Succession questions around an 84-year-old president serving a fourth term",
+      "Exclusion of leading opposition figures from elections, a fragmented opposition and low voter turnout",
+      "Open succession question around an 84-year-old president serving a fourth term",
+      "Urban flooding and controversy over evictions in risk zones",
       "Weak and erratic rains threatening cocoa output and export revenue",
-      "Low voter turnout and opposition criticism of the electoral commission",
       "Security risks on the northern border with the Sahel"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Final National Assembly seat counts after the Constitutional Council's dispute rulings and the re-run in two constituencies could not be confirmed; the detail shows the provisional CEI results of 29 December 2025. The current Senate party breakdown including presidential appointees, and whether parties other than the RHDP sit in the January 2026 government, were not confirmed."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Ouattara is still president and chairs the Council of Ministers (latest meeting 25 November 2026). Mambé was reappointed PM, and his second government, formed on 23 January 2026, is RHDP-only. Téné Birahima Ouattara is vice prime minister and defence minister, and Tiémoko Meyliet Koné was still acting as vice-president in November 2026. Several facts could not be checked because the search limit was reached; existing values were kept for these: the results of the 21 February 2026 re-runs and the final National Assembly seat counts; the Senate party breakdown including presidential appointees, and Kandia Camara as Senate President; Chantal Nanaba Camara as Constitutional Council President; and Patrick Achi's election as Speaker. Whether the proposed electoral reform has been adopted was not confirmed either."
   },
   {
     "iso3": "GMB",
@@ -321,7 +323,7 @@
         "detail": "58 seats: 53 elected and 5 appointed by the president. 2022 result: NPP 18, UDP 15, NRP 4, APRC 2, PDOIS 2, independents 12. The NPP-NRP-APRC coalition formed after the election gave the government 29 seats."
       }
     ],
-    "judiciary": "The Supreme Court is the highest court, led by the Chief Justice. Above it, the Court of Appeal and the High Court sit at the top of the court system. In mid-2026 President Barrow swore in Edi Faal as Chief Justice even though the Gambia Bar Association had challenged the appointment at the Supreme Court.",
+    "judiciary": "The Supreme Court is the highest court, led by the Chief Justice. Below it are the Court of Appeal and the High Court. In mid-2026 President Barrow appointed Edi M. O. Faal as Chief Justice. On 31 July 2026 the Gambia Bar Association filed a constitutional suit at the Supreme Court, arguing that he does not meet the constitutional requirements for the post. In late November 2026 the Bar Association asked the court to hear the case urgently.",
     "elections": [
       {
         "name": "Presidential election",
@@ -333,7 +335,7 @@
         "name": "Presidential election",
         "date": "2026-12-05",
         "status": "upcoming",
-        "note": "When nominations closed on 14 November 2026, the Independent Electoral Commission accepted nine candidates and rejected seven. Ansu Sanneh (National Builders Party) later withdrew to join the UNITE-led Coalition 2026, and Modou Lamin Sima (Alliance of Progressive Citizens) withdrew on 24 November 2026; the Commission accepted his withdrawal under section 50(2)(a) of the Elections Act 2025 and published a notice on 25 November. On 26 November 2026 the APC signed a memorandum of understanding at Jarra Soma to join the UDP-led Gambia First Coalition, which backs Ousainou Darboe. The withdrawal period closed on 26 November (an older IEC calendar gives 27 November) with no further withdrawal. The seven candidates the Commission lists are: incumbent Adama Barrow (NPP), who is seeking a third term; Ousainou Darboe (UDP); Talib Ahmed Bensouda (UNITE/Coalition 2026); Isatou Touray (independent); Lamin J. Darbo (independent, flagbearer of the Team Gambia Grand Coalition 2026, which Halifa Sallah helps coordinate); Almameh Gibba (independent); and Ebrima Tabora Manneh (People's Alliance Party). Campaigning runs from 16 November to 3 December 2026."
+        "note": "When nominations closed, the Independent Electoral Commission accepted nine candidates and rejected seven. Ansu Sanneh (National Builders Party) later withdrew to join the UNITE-led Coalition 2026. Modou Lamin Sima (Alliance of Progressive Citizens) withdrew on 24 November, and the Commission announced this on 25 November; the APC then joined the UDP-led Gambia First Coalition. Seven candidates remain: incumbent Adama Barrow (NPP), who is seeking a third term; Ousainou Darboe (UDP, Gambia First Coalition); Talib Ahmed Bensouda (UNITE/Coalition 2026); Isatou Touray (independent); Lamin J. Darbo (independent, flagbearer of the Team Gambia Grand Coalition 2026); Almameh Gibba (independent); and Ebrima Tabora Manneh (People's Alliance Party). Campaigning runs from 16 November to 3 December 2026. In mid-November the candidates signed a pact committing to peaceful and credible elections. A Commonwealth Observer Group began observing on 30 November."
       },
       {
         "name": "National Assembly election",
@@ -341,21 +343,21 @@
         "status": "upcoming"
       }
     ],
-    "synopsis": "President Adama Barrow has led Gambia since 2017, after he defeated Yahya Jammeh and ended Jammeh's 22-year rule. He is seeking a third term on 5 December 2026 as head of an NPP-led alliance, and the 1997 Constitution sets no term limit. The bid has drawn criticism because efforts to adopt a new constitution with term limits have stalled.",
+    "synopsis": "President Adama Barrow has led Gambia since 2017, after he defeated Yahya Jammeh and ended Jammeh's 22-year rule. On 5 December 2026 he is seeking a third term as head of an NPP-led alliance; the 1997 Constitution sets no term limit. His main opponents are Ousainou Darboe and Talib Ahmed Bensouda. Barrow had at first promised to serve only three years, and the bid has drawn criticism because efforts to adopt a new constitution with term limits have stalled.",
     "policies": [
       "Running for a third term at the head of an NPP-led alliance of parties",
-      "Constitutional reform: a revised draft constitution was rejected by the National Assembly in July 2025",
+      "Constitutional reform: the National Assembly rejected a revised draft constitution in July 2025",
       "Transitional justice and accountability for abuses committed under the Jammeh government",
       "Programmes on youth employment and agrifood development"
     ],
     "challenges": [
       "Dispute over presidential term limits and the stalled new constitution",
-      "Preparing for an orderly presidential election in December 2026, with regional efforts to prevent electoral tension",
-      "Disagreement between the executive and the Bar Association over the appointment of the Chief Justice",
-      "Youth unemployment and economic pressure"
+      "Holding a peaceful and credible presidential election on 5 December 2026, with international observers present",
+      "Supreme Court challenge by the Bar Association to the Chief Justice's appointment",
+      "Youth unemployment and rising living costs"
     ],
-    "lastVerified": "2026-11-28",
-    "reviewNote": "Candidate list as shown on the IEC's own site on 28 Nov 2026, after its notices of Sanneh's withdrawal (19 Nov; also Askanwi, 21 Nov) and of Sima's withdrawal (25 Nov). The 24 November date and the section 50(2)(a) provision for Sima's withdrawal come from The Gambia Journal and Afreeque (both 25 Nov); Voice of Nigeria and Voice Gambia (26 Nov) also report it. The APC's memorandum of understanding with the UDP-led Gambia First Coalition (26 Nov, Jarra Soma) is reported by The Voice and The Gambia Journal (Gambiaj places it at the UDP bureau in Soma); The Point and Foroyaa (27 Nov) also report it, and The Standard (27 Nov) reports Sima joining the UDP. The IEC events page gives the withdrawal deadline as 26 November, 10:00 to 17:00; an older IEC calendar page (posted October 2025) gives 27 November, and a Foroyaa report of the IEC calendar (11 Sep 2026) gave 24 November. All three dates have passed: on 28 Nov the IEC still listed seven candidates and had published no notice after Sima's of 25 November, and Foroyaa and The Standard reported no other withdrawal. Lamin J. Darbo, listed by the IEC as an independent, is described as the flagbearer or candidate of the Team Gambia Grand Coalition 2026 by The Point (26 and 27 Nov) and Foroyaa (27 Nov); Foroyaa (27 Nov) and Rio Times (21 Sep) name Halifa Sallah as a coordinator. The coalition's member parties were not confirmed."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "The seven-candidate field is confirmed by IEC notices and by reports of 30 Nov 2026 (TRT Afrika and Kuwait Times both say Barrow faces six challengers). The Al Jazeera report of 25 Nov, which counts eight candidates, appears to predate the publication of Sima's withdrawal. Kerr Fatou (30 Nov) reports the Bar Association's suit, filed on 31 July 2026, and its request for an urgent hearing; no ruling was found. The Commonwealth Observer Group's deployment comes from a Commonwealth release of 30 Nov. Status stays 'stable' because voting has not begun; it should change to 'in-flux' once polling and the count start on 5 Dec. Not re-verified this cycle because the search limit was reached, so existing values are kept: the National Assembly seat counts and the NPP-NRP-APRC coalition, the Speaker, the member parties of the Team Gambia Grand Coalition 2026, and the April 2027 National Assembly election date."
   },
   {
     "iso3": "GHA",
@@ -425,7 +427,8 @@
       "Concerns about judicial independence after the removal of the Chief Justice",
       "Concerns about checks and balances given the ruling party's two-thirds parliamentary majority"
     ],
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Only part of this record could be checked on 2026-12-01 because the search tool hit its usage limit after one query. Confirmed: John Mahama is still President and is acting in office (MyJoyOnline, 1 December 2026). Not confirmed, so the existing values are kept: Parliament's seat counts (NDC 185, NPP 87, independents 4), any by-elections since October 2026, Chief Justice Baffoe-Bonnie, the 2026 rulings on Torkornoo's challenges, the plan and timing for the 2027 constitutional referendum, the 2028 election date, and the November 2026 banknote launch. These should be checked again when searching is available. Status stays 'stable' because nothing found points to a government formation, caretaker period or election under way."
   },
   {
     "iso3": "GIN",
@@ -457,12 +460,12 @@
       {
         "name": "National Assembly",
         "control": "Generation for Modernity and Development (GMD) and allied parties backing President Doumbouya",
-        "detail": "147 seats (98 constituency, 49 national proportional). On provisional results of the 31 May 2026 election, the GMD and its allies won at least 100 seats; the Supreme Court proclaimed the final results on 19 June 2026. The main opposition parties had been dissolved and did not take part. Speaker Dansa Kourouma was elected on 17 July 2026."
+        "detail": "147 seats (98 constituency, 49 national proportional). On provisional results of the 31 May 2026 election, the GMD alone won about 93 seats (over 90 according to the IPU), and the GMD and its allies won at least 100 seats. The Supreme Court proclaimed the final results on 19 June 2026. The main opposition parties had been dissolved and did not take part. Speaker Dansa Kourouma was elected on 17 July 2026."
       },
       {
         "name": "Senate",
-        "control": "Not yet set up. This new upper chamber was created by the 2025 constitution. Two-thirds of its members are to be elected indirectly on 20 December 2026 and the rest appointed by the president.",
-        "detail": "87 seats planned"
+        "control": "Not yet set up. This new upper chamber was created by the 2025 constitution. 58 of its members are to be elected indirectly on 20 December 2026 by an electoral college of local and regional councillors, and the president is to appoint the other 29.",
+        "detail": "87 seats planned (58 indirectly elected, 29 appointed); six-year term"
       }
     ],
     "judiciary": "The Supreme Court, headed by First President Fodé Bangoura, validated the December 2025 presidential result and the final 2026 legislative results. Opposition groups have contested those results, and the courts have not ruled against the executive in any notable case.",
@@ -477,13 +480,19 @@
         "name": "Parliamentary election (National Assembly)",
         "date": "2026-05-31",
         "status": "held",
-        "note": "This was the first legislative election since the 2021 coup. It followed the dissolution of 40 political parties in March 2026, including the RPG, the UFDG and the UFR. On provisional results the pro-Doumbouya GMD and its allies won at least 100 of 147 seats, and the Supreme Court proclaimed the final results on 19 June 2026. Turnout was 52.87%."
+        "note": "This was the first legislative election since the 2021 coup. It followed the dissolution of 40 political parties in March 2026, including the RPG, the UFDG and the UFR. The opposition boycotted. On provisional results the GMD won about 93 of 147 seats, and with its allies at least 100. The Supreme Court proclaimed the final results on 19 June 2026. Provisional turnout was 52.87%."
       },
       {
-        "name": "Senate election (indirect, two-thirds of seats)",
+        "name": "Regional council elections (indirect)",
+        "date": "2026-11-29",
+        "status": "held",
+        "note": "These were Guinea's first regional elections. 8,753 commune councillors elected 424 regional councillors for the seven administrative regions and the special zone of Conakry. Voting was reported as broadly calm, with some administrative problems. Final results were still pending. The new regional councillors form part of the electoral college for the Senate."
+      },
+      {
+        "name": "Senate election (indirect, 58 of 87 seats)",
         "date": "2026-12-20",
         "status": "upcoming",
-        "note": "First election to the new Senate. Regional council elections come first, on 29 November 2026."
+        "note": "First election to the new Senate, set by presidential decree. Commune and regional councillors will elect 58 senators, and the president will appoint the other 29."
       },
       {
         "name": "Parliamentary election (National Assembly)",
@@ -498,21 +507,21 @@
         "note": "Due by law at the end of the seven-year term."
       }
     ],
-    "synopsis": "General Mamadi Doumbouya took power in a September 2021 coup that removed President Alpha Condé. He won the December 2025 presidential election and was sworn in as civilian president on 17 January 2026. The 2025 constitution set up the institutions now in place: parties backing Doumbouya won a large majority in the May 2026 National Assembly election, and a new Senate is to be chosen in December 2026.",
+    "synopsis": "General Mamadi Doumbouya took power in a September 2021 coup that removed President Alpha Condé. He won the December 2025 presidential election and was sworn in as civilian president on 17 January 2026. Under the 2025 constitution, parties backing Doumbouya won a large majority in the May 2026 National Assembly election, the first regional councils were elected on 29 November 2026, and a new Senate is to be chosen on 20 December 2026.",
     "policies": [
-      "Finishing the post-coup transition by setting up the institutions of the 2025 constitution, including the new Senate and regional councils",
+      "Finishing the post-coup transition by setting up the institutions of the 2025 constitution, including the new regional councils and Senate",
       "Growing the mining sector, especially bauxite and iron ore, as the main source of revenue",
       "Reconnecting with the region: the African Union and ECOWAS lifted their sanctions in January 2026",
       "Reorganising political life, including dissolving parties found not to meet legal obligations"
     ],
     "challenges": [
-      "Opposition parties dissolved, opposition leaders in exile, and an opposition boycott of the 2025 presidential election",
+      "Opposition parties dissolved, opposition leaders in exile, and opposition boycotts of the 2025 presidential and 2026 legislative elections",
       "Criticism of how open politics is and of election conduct, including the low legislative turnout",
       "Security incidents, including heavy gunfire near a Conakry prison in February 2026, and a border dispute with Sierra Leone",
       "Poverty and weak infrastructure despite mineral wealth, and disasters such as the 2026 landfill landslide in Conakry"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "The final per-party seat counts for the National Assembly, proclaimed by the Supreme Court on 19 June 2026, could not be confirmed; the detail gives the provisional figure for the GMD and its allies (at least 100 of 147). A figure of 93 seats for the GMD alone was not confirmed by two sources. The Senate's exact split between elected and appointed seats also differs between sources."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "The final per-party seat counts proclaimed by the Supreme Court on 19 June 2026 could not be confirmed. The 93 seats for the GMD come from provisional figures (Wikipedia gives 93 and the IPU says 'over 90'). The 'at least 100' figure for the GMD and its allies is also provisional. Turnout is given as the provisional 52.87%; Wikipedia's infobox shows 53.85%, but this could not be confirmed. The Supreme Court head, the speaker and the security and disaster items were not re-checked in this review and keep their previous values."
   },
   {
     "iso3": "GNB",
@@ -584,8 +593,8 @@
       "Questions over the independence of the courts and the removal of senior legal officials",
       "Heavy reliance on cashew exports and widespread poverty"
     ],
-    "lastVerified": "2026-11-27",
-    "reviewNote": "Could not confirm the final certified referendum figures (the record gives the provisional ones announced on 1 September 2026). Decree No. 35/2026, which set the general elections for 26 November 2028, was made public on 26 November 2026 in the Presidency's information note and reported by the press (AP, Público, O Democrata GB, RTÉ); no source gives the date it was signed, and its publication in the Boletim Oficial was not checked. No date has been set for the first municipal elections. The prime minister's party affiliation is left out because no reliable source confirmed it."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Only partly checked on 2026-12-01. The search tool hit its usage limit after one query. That query confirmed that on 26 November 2026 the junta issued a decree moving the general elections to November 2028, citing a lack of technical, material and financial conditions, and that Horta Inta-A Na Man and Ilídio Vieira Té still hold their posts. That source was a Wikipedia summary, not a primary source. Nothing that happened between 27 November and 1 December 2026 (for example ECOWAS or AU reactions) could be checked, so all other fields keep the values verified on 2026-11-27. Still unconfirmed: the final certified referendum figures (the record gives the provisional ones from 1 September 2026), the date Decree No. 35/2026 was signed and whether it appeared in the Boletim Oficial, and any date for the first municipal elections. The prime minister's party is left out. A Wikipedia infobox lists him as PRS, but no reliable source confirmed this."
   },
   {
     "iso3": "LBR",
@@ -650,7 +659,7 @@
     "synopsis": "Liberia is a presidential republic. Joseph Boakai of the Unity Party has been president since January 2024, after narrowly defeating incumbent George Weah in a peaceful handover of power. A Unity Party-aligned majority bloc has led the House of Representatives since a 2024 leadership dispute, and the opposition Coalition for Democratic Change is preparing for the 2029 general election.",
     "policies": [
       "Anti-corruption drive, including prosecution of former officials",
-      "Attracting investment in mining, energy and infrastructure",
+      "Attracting investment in mining, energy and infrastructure, including a planned national mining company and gold refinery",
       "Digital transformation, including joining the Smart Africa Alliance",
       "Proposed war crimes and anti-corruption courts, under consultation in the Senate",
       "Judicial reform aimed at court corruption and jury tampering"
@@ -662,8 +671,8 @@
       "Rising tension between the Unity Party and the CDC ahead of 2029",
       "Accountability for crimes from the civil-war era"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "The exact current seat totals in both chambers after post-2023 realignments could not be confirmed from official sources."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Search was limited in this review. The presidency's official site (emansion.gov.lr) confirms Joseph Boakai is still President as of early November 2026. In late October 2026 he announced a move to set up a national mining company and gold refinery. The search tool limit was reached before the other facts could be checked again, so their existing values are kept unconfirmed. These are: the House Speaker (Koon), the Senate President pro tempore (Karnga-Lawrence), the Chief Justice (Gbeisay), whether any by-elections were held, and the NEC's 2029 preparations. The exact seat totals in both chambers after the post-2023 realignments also remain unconfirmed by official sources."
   },
   {
     "iso3": "MLI",
@@ -683,7 +692,7 @@
       },
       "headOfGovernment": {
         "name": "Abdoulaye Maïga",
-        "title": "Prime Minister, Head of Government",
+        "title": "Prime Minister, Head of Government (interim)",
         "since": "2024-11-21"
       },
       "governingParties": []
@@ -704,7 +713,7 @@
         "note": "New constitution approved with about 97% in favour on roughly 38% turnout; it expanded presidential powers. This is the most recent national vote. Promised presidential and legislative elections were postponed indefinitely. A July 2025 law gave Goïta a five-year presidential mandate, renewable without election until the country is pacified, so no national election is scheduled."
       }
     ],
-    "synopsis": "Mali has been ruled by a military junta led by General Assimi Goïta since the coups of 2020 and 2021. In 2025 the junta dissolved all political parties and gave Goïta a renewable five-year mandate without elections. Since April 2026 the government has faced coordinated offensives by the Azawad Liberation Front and the al-Qaeda-linked JNIM, in which Defence Minister Sadio Camara was killed. The army, backed by Russia's Africa Corps, retook Kidal in October 2026.",
+    "synopsis": "Mali has been ruled by a military junta led by General Assimi Goïta since the coups of 2020 and 2021. In 2025 the junta dissolved all political parties and gave Goïta a renewable five-year mandate without elections. Since April 2026 it has faced coordinated offensives by the Azawad Liberation Front and the al-Qaeda-linked JNIM, which killed Defence Minister Sadio Camara; the army, backed by Russia's Africa Corps, retook Kidal in October 2026.",
     "policies": [
       "Security partnership with Russia, including the Africa Corps, after ending military ties with France and the departure of the UN mission",
       "Confederation of the Alliance of Sahel States (AES) with Burkina Faso and Niger, after leaving ECOWAS",
@@ -716,10 +725,11 @@
       "Jihadist insurgency by JNIM and Islamic State Sahel Province, including attacks near Bamako and Kati",
       "Separatist rebellion by the Azawad Liberation Front in the north",
       "Indefinite postponement of elections, ban on political parties and restrictions on civic space",
-      "Economic strain and supply disruption from the conflict and insurgent blockades",
+      "Economic strain and supply disruption from the conflict and JNIM blockades of roads and fuel routes to Bamako",
       "Diplomatic isolation from ECOWAS and Western partners"
     ],
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Goïta remains head of state and took the defence portfolio in May 2026 after Sadio Camara was killed in the attacks of 25 April 2026; Abdoulaye Maïga remains (interim) Prime Minister and visited Algiers on 24 August 2026; the army retook Kidal in early October 2026 with Africa Corps support; JNIM imposed a blockade on Bamako after the April attacks; fighting continued into late November 2026. Not re-checked in this pass because the search limit was reached: the CNT's membership (147) and president (Malick Diaw), the status of the parties' challenge at the Constitutional Court, and whether any election timetable or cabinet reshuffle was announced in November 2026. The existing values are kept."
   },
   {
     "iso3": "MRT",
@@ -781,13 +791,13 @@
         "name": "Presidential election",
         "date": "2029",
         "status": "upcoming",
-        "note": "Due by June 2029. The constitution limits presidents to two five-year terms, and Ghazouani is serving his second."
+        "note": "Due by mid-2029; Ghazouani's second term ends in August 2029. The constitution limits presidents to two five-year terms, and Ghazouani said in July 2026 that he would not back any step contrary to the constitution."
       }
     ],
-    "synopsis": "Mauritania is a presidential republic led by President Mohamed Ould Cheikh El Ghazouani, a former army general first elected in 2019 and re-elected in 2024, whose El Insaf party holds a large parliamentary majority. Prime Minister Mokhtar Ould Djay resigned on 9 October 2026, a day after the president received an inquiry report on fires at Nouakchott power facilities; he was reappointed the same day and formed a 29-member government on 10 October. A national dialogue between the ruling majority and the opposition is being prepared, alongside a debate over calls for a third presidential term.",
+    "synopsis": "Mauritania is a presidential republic led by President Mohamed Ould Cheikh El Ghazouani, a former army general first elected in 2019 and re-elected in 2024, whose El Insaf party holds a large parliamentary majority. Prime Minister Mokhtar Ould Djay resigned on 9 October 2026 after an inquiry into fires at Nouakchott power facilities, was reappointed the same day and formed a 29-member government on 10 October. A national dialogue between the majority and the opposition is still being prepared, with its supervisory commission awaiting opposition nominees in late November 2026, amid debate over calls for a third presidential term.",
     "policies": [
       "Developing offshore gas, including the Greater Tortue Ahmeyim LNG project shared with Senegal, as well as mining, green hydrogen and the digital economy",
-      "A national political dialogue with the opposition that the president wants concluded before the end of 2026",
+      "A national political dialogue with the opposition, coordinated by Moussa Fall; the majority has named its members of the supervisory commission and the opposition is due to follow",
       "Security cooperation with Western and regional partners, including NATO and France, while keeping the border with the Sahel stable",
       "Overhauling the energy sector after the August 2026 power-plant fires and blackouts, with new heads for the national power utility and the state gas company"
     ],
@@ -798,8 +808,8 @@
       "Complaints about restrictions on political freedoms, including the prosecution of two opposition deputies who lost their seats",
       "Rising cost of living, and migration toward Europe through Mauritanian territory"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Not confirmed: whether the National Democratic Alliance (AND) and El Islah kept their ministerial posts in the government formed on 10 October 2026. Their inclusion is based on the composition of the Ould Djay government before the reshuffle. The 2028 date for the next parliamentary election is the date due by law, not an officially announced date."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Not confirmed: whether the National Democratic Alliance (AND) and El Islah kept their ministerial posts in the government formed on 10 October 2026. Their inclusion is based on the composition of the Ould Djay government before the reshuffle. Legislative seat counts and 2024 presidential results were not re-verified in this pass and are retained. The 2028 date for the next parliamentary election is the date due by law, not an officially announced date."
   },
   {
     "iso3": "NER",
@@ -855,8 +865,8 @@
       "Worsening relations with Chad, which Niger accused of a drone strike in Agadez in October 2026",
       "A deepening humanitarian crisis, with large numbers of refugees, including tens of thousands who arrived from northern Nigeria in 2026"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Not confirmed in this research: the current structure and names of the top courts after the 2023 reorganisation; Bazoum's exact 2021 runoff share (about 56%); and the detail behind the refugee figure, as the UN report seen confirms only the nearly 64,000 arrivals from Nigeria in 2026. Tiani's 'since' date is when he took office as CNSP president; he was sworn in as President of the Republic on 2025-03-26."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "This review (2026-12-01) could not be completed: the web search tool hit its usage limit after one query, so no fact could be checked against current sources. The one result returned, a France 24 topic page, confirms only older facts: Tiani has led the junta since the July 2023 coup and was sworn in as president for a five-year transition in March 2025. All other values are kept from the 2026-11-13 version and still need checking. These include: whether Ali Mahamane Lamine Zeine is still Prime Minister after the post-August 2026 cabinet reshuffle; the details of the 28–29 August 2026 coup attempt and Russia's role in it; the Algerian parliament's October 2026 approval of troops; the Chad drone-strike accusation over Agadez; the CCR's membership and chair; the October 2026 judicial-year speech; and whether there is any new election timetable. Earlier open points also remain unconfirmed: the current structure and names of the top courts after the 2023 reorganisation; Bazoum's exact 2021 runoff share (about 56%); and the detail behind the refugee figure, as the UN report seen earlier confirms only the nearly 64,000 arrivals from Nigeria in 2026. Tiani's 'since' date is when he took office as CNSP president; he was sworn in as President of the Republic on 2025-03-26. Status is kept as 'stable' because no evidence of government formation, caretaker rule or an election under way was found, but this was not checked against current sources."
   },
   {
     "iso3": "NGA",
@@ -888,13 +898,13 @@
     "legislature": [
       {
         "name": "Senate",
-        "control": "All Progressives Congress (APC) majority; Senate President Godswill Akpabio (APC)",
-        "detail": "109 seats. 2023 election: APC 59, PDP 36, Labour Party 8, others 6. After opposition senators defected, the APC was reported in March 2026 to hold about 87 seats and the ADC 9."
+        "control": "All Progressives Congress (APC) majority of more than two-thirds; Senate President Godswill Akpabio (APC)",
+        "detail": "109 seats. 2023 election: APC 59, PDP 36, Labour Party 8, others 6. After opposition senators defected, Senate President Akpabio said in April 2026 that the APC held 87 seats. Some other reports that month gave 89. Three seats were declared vacant in March 2026 after their holders died."
       },
       {
         "name": "House of Representatives",
-        "control": "All Progressives Congress (APC) majority; Speaker Tajudeen Abbas (APC)",
-        "detail": "360 seats. 2023 election: APC 176, PDP about 118, then Labour Party, NNPP and smaller parties. After defections, the APC was reported in March 2026 to hold 261 seats and the ADC 6. Members have kept changing parties since then."
+        "control": "All Progressives Congress (APC) majority of more than two-thirds; Speaker Tajudeen Abbas (APC); Minority Leader Agbedi Yeitiemone Frederick",
+        "detail": "360 seats. 2023 election: APC 176, PDP about 118, then Labour Party, NNPP and smaller parties. After defections, the Minority Leader said in late November 2026 that the APC held about 282 seats. The opposition is split among the PDP, ADC, NNPP, APGA, LP, SDP, PRP and others. Some APC members have also left for opposition parties."
       }
     ],
     "judiciary": "The Supreme Court, led by Chief Justice Kudirat Kekere-Ekun since 2024, is the highest court, with the Court of Appeal and the Federal High Court below it. The courts regularly settle election petitions and party leadership and registration disputes before national votes.",
@@ -909,7 +919,7 @@
         "name": "Presidential and National Assembly elections",
         "date": "2027-01-16",
         "status": "upcoming",
-        "note": "INEC moved the date forward from February 2027 after the Electoral Act 2026 took effect. INEC's final list, published on 12 September 2026, has 18 presidential candidates, including Bola Tinubu (APC), Atiku Abubakar (ADC) and Peter Obi (NDC). Campaigning began in August 2026."
+        "note": "INEC moved the date forward from 20 February 2027 after the Electoral Act 2026 was signed on 18 February 2026. INEC's final list, published on 12 September 2026, has 18 presidential candidates, including Bola Tinubu (APC, running mate Kashim Shettima), Atiku Abubakar (ADC, running mate Rotimi Amaechi) and Peter Obi (NDC, running mate Rabiu Kwankwaso). Campaigning is under way."
       },
       {
         "name": "Governorship and State Houses of Assembly elections",
@@ -917,23 +927,23 @@
         "status": "upcoming"
       }
     ],
-    "synopsis": "Nigeria is a federal presidential republic of 36 states. President Bola Tinubu of the All Progressives Congress has governed since May 2023, and opposition lawmakers moving to the APC have given it large majorities in both chambers of the National Assembly. The country is campaigning for general elections on 16 January 2027, in which Tinubu is seeking a second term against candidates including Atiku Abubakar and Peter Obi.",
+    "synopsis": "Nigeria is a federal presidential republic of 36 states and the Federal Capital Territory. President Bola Tinubu of the All Progressives Congress has governed since May 2023, and opposition lawmakers moving to the APC have given it majorities of more than two-thirds in both chambers of the National Assembly. The country is campaigning for general elections on 16 January 2027, in which Tinubu is seeking a second and final term against 17 other candidates, including Atiku Abubakar and Peter Obi.",
     "policies": [
       "Market-oriented economic reforms begun in 2023, including ending the fuel subsidy and unifying the exchange rate",
       "Overhaul and harmonisation of the tax system under new tax laws",
-      "Counter-insurgency and counter-banditry operations, including security cooperation with the United States in the north",
+      "Counter-insurgency and counter-banditry operations, including US intelligence and satellite support",
       "Electoral Act 2026, which reshaped the 2027 election timetable",
-      "Infrastructure and investment drive, including seaport and road projects"
+      "Infrastructure and transport investment, including rail, road and CNG mass-transit projects"
     ],
     "challenges": [
       "Jihadist insurgency by Boko Haram and ISWAP in the northeast, and mass kidnappings by armed gangs in the northwest",
       "High cost of living and inflation after the subsidy and currency reforms",
-      "Opposition parties weakened by splits and defections ahead of the 2027 vote",
+      "Opposition parties weakened by splits, factional court cases and defections ahead of the 2027 vote",
       "Intercommunal and farmer-herder violence in the Middle Belt",
-      "Poverty, unemployment and pressure on public finances"
+      "Low public confidence in elections, along with poverty, unemployment and weak electricity supply"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Current seat counts in both chambers are not confirmed. The latest firm figures (Senate about 87 APC, House 261 APC) date from March 2026, other reports from that time give the House APC about 280, and members have kept changing parties since."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "The Senate seat count is not confirmed after April 2026, when Akpabio said the APC held 87 (some reports said 89). The House figure of about 282 APC seats is an estimate given by the Minority Leader at an opposition summit, not an official count. A November 2026 news brief mentioned that Atiku Abubakar was fighting to stay on the ballot, but the details could not be checked. He remains on INEC's final list. The Chief Justice was not re-checked against a current source, so the existing value is kept."
   },
   {
     "iso3": "SEN",
@@ -965,10 +975,10 @@
       {
         "name": "National Assembly",
         "control": "PASTEF (led by Assembly President Ousmane Sonko), which has been in opposition to President Faye's government since June 2026",
-        "detail": "165 seats; PASTEF won 130 in the November 2024 snap election. Ousmane Sonko was elected Assembly president on 26 May 2026 with 132 of 133 votes cast. On 3 November 2026 the Assembly rejected the revised 2026 budget: 109 of the 132 deputies voting backed the rejection, 20 opposed it and 3 abstained (AFP later reported 126 for rejection once proxy votes were counted). On 18 November 2026 it rejected the first part of the 2027 budget bill, covering revenue, the spending ceiling and public debt, which ended the bill's examination. APS reported 128 votes against, 18 for and 3 abstentions; Dakaractu reported 126 against, 18 for and 3 abstentions on the revenue vote. On 19 November President Faye put the revised 2026 budget into force by Decree No. 2026-2416. On 25 November the Assembly adopted a PASTEF resolution by 128 votes to 9 with 2 abstentions (139 deputies voting, 21 of them by proxy). It demands the decree's withdrawal and a halt to carrying out the revised budget. The resolution states the Assembly's position but does not itself annul the decree."
+        "detail": "165 seats; PASTEF won 130 in the November 2024 snap election. Ousmane Sonko was elected Assembly president on 26 May 2026. On 3 November 2026 the Assembly rejected the revised 2026 budget. On 18 November 2026 it rejected the first part of the 2027 budget bill, covering revenue, the spending ceiling and public debt, which ended the bill's examination. On 19 November President Faye put the revised 2026 budget into force by Decree No. 2026-2416, citing Article 68 of the Constitution. On 25 November the Assembly adopted a resolution by 128 votes to 9 with 2 abstentions demanding that the decree be withdrawn. The resolution states the Assembly's position but does not itself annul the decree. On 26 November Sonko called on Faye to dissolve the Assembly from 2 December 2026 and hold early legislative elections in 2027, or else resign. 2 December is the date when the constitutional two-year bar on dissolution (Article 87) ends."
       }
     ],
-    "judiciary": "The Constitutional Council rules on constitutional and electoral disputes, and the Supreme Court is the highest court for ordinary and administrative cases. In 2026 the Constitutional Council struck down a constitutional revision, and Assembly President Ousmane Sonko publicly attacked the decision.",
+    "judiciary": "The Constitutional Council rules on constitutional and electoral disputes, and the Supreme Court is the highest court for ordinary and administrative cases. In 2026 the Constitutional Council struck down a constitutional revision, and Assembly President Ousmane Sonko publicly attacked the decision. On 29 November 2026 President Faye invited deputies who dispute his budget decree to take the matter to court.",
     "elections": [
       {
         "name": "Presidential election",
@@ -992,25 +1002,25 @@
         "name": "National Assembly election",
         "date": "2029",
         "status": "upcoming",
-        "note": "Due by law at the end of the five-year term elected in November 2024, unless the President dissolves the Assembly earlier. President Faye has said he does not rule out a dissolution."
+        "note": "Due by law at the end of the five-year term elected in November 2024. The President may dissolve the Assembly from 2 December 2026, when the two-year bar on dissolution ends. Faye has said he does not rule out a dissolution, and on 26 November 2026 Sonko called for one, with early elections in 2027."
       }
     ],
-    "synopsis": "President Bassirou Diomaye Faye and Ousmane Sonko came to power together in 2024 on an anti-establishment platform. Faye dismissed Sonko as prime minister on 22 May 2026, appointed the economist Ahmadou Al Aminou Lo in his place and launched his own party, Kiiraay, in July. Sonko now leads the National Assembly, where his party PASTEF holds the majority and opposes the government, while Senegal deals with a debt crisis and negotiates a new IMF programme. After the Assembly rejected the revised 2026 budget and the first part of the 2027 budget in November 2026, Faye put the revised budget into force by decree on 19 November. On 25 November the Assembly adopted a resolution demanding the decree's withdrawal; the same day Faye told the government to carry out the budget without delay.",
+    "synopsis": "President Bassirou Diomaye Faye and Ousmane Sonko came to power together in 2024 on an anti-establishment platform, but Faye dismissed Sonko as prime minister in May 2026 and appointed the economist Ahmadou Al Aminou Lo. Sonko now leads the National Assembly, where his party PASTEF holds the majority and opposes the government, while Senegal deals with a debt crisis and awaits IMF board approval of a new programme. After the Assembly rejected the revised 2026 budget and the first part of the 2027 budget, Faye put the revised budget into force by decree on 19 November 2026; the Assembly demanded the decree's withdrawal, and Sonko has called for a dissolution of the Assembly and early elections.",
     "policies": [
-      "Securing final approval of a $2.2 billion IMF programme, agreed at staff level in September 2026, to stabilise public finances after the debt crisis",
+      "Securing IMF Executive Board approval of a $2.2 billion programme, agreed at staff level on 1 September 2026; the IMF has said a completed budget framework is needed first",
       "Carrying out the revised 2026 budget, put into force by decree on 19 November 2026 after the Assembly rejected it, and a 2027 budget with a higher deficit target and spending cuts",
       "Not passing the 2026 rise in world oil prices on to consumers, at a high cost in fuel subsidies",
       "The long-term national development agenda Sénégal 2050"
     ],
     "challenges": [
-      "Standoff between the President and the PASTEF-controlled National Assembly, which rejected the revised 2026 budget and the first part of the 2027 budget, and on 25 November 2026 demanded the withdrawal of the decree that put the revised budget into force",
-      "High public debt and delays to the IMF programme",
-      "Threats by Assembly President Sonko to bring a censure motion against the Lo government",
+      "Standoff between the President and the PASTEF-controlled National Assembly over the 2026 and 2027 budgets and the decree that put the revised 2026 budget into force",
+      "Possible dissolution of the Assembly from 2 December 2026, which Sonko has demanded, and Sonko's earlier threats of a censure motion against the Lo government",
+      "High public debt, including misreported debt, and the lack of a date for IMF board approval",
       "Disagreement over renegotiating oil, gas and mining contracts, which was a central PASTEF pledge",
       "Higher fuel costs after the oil price rise linked to the 2026 war involving Iran"
     ],
-    "lastVerified": "2026-11-27",
-    "reviewNote": "Not confirmed: the party make-up of the Lo government. Sources disagree on whether any PASTEF members remain in it, and they do not say which parties besides President Faye's Kiiraay hold posts. Prime Minister Lo is described as independent. Also not confirmed: the current seat count of each group after the Faye–Sonko split; the 130 figure is the November 2024 result. Also not confirmed: the exact vote on the first part of the 2027 budget on 18 November 2026 (APS gives 128 against, Dakaractu 126 against), and the legal standing of Decree No. 2026-2416, which PASTEF deputies dispute."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Not confirmed: the party make-up of the Lo government. Sources disagree on whether any PASTEF members remain in it, and they do not say which parties besides President Faye's Kiiraay hold posts. Prime Minister Lo is described as independent. Also not confirmed: the current seat count of each group after the Faye–Sonko split; the 130 figure is the November 2024 result. Also not confirmed: the exact vote counts on the revised 2026 budget (3 November) and on the first part of the 2027 budget (18 November), where sources give different figures, so the counts have been left out. Also not confirmed: how the government will proceed on the 2027 budget after the 18 November rejection, whether any court challenge to Decree No. 2026-2416 has been filed, and whether Faye will dissolve the Assembly on or after 2 December 2026. The search budget ran out before these could be checked."
   },
   {
     "iso3": "SLE",
@@ -1046,7 +1056,7 @@
         "detail": "149 seats: 135 elected in June 2023 (Sierra Leone People's Party 81, All People's Congress 54) and 14 paramount chiefs"
       }
     ],
-    "judiciary": "The Supreme Court, led by Chief Justice Komba Kamanda since December 2024, is the highest court, above the Court of Appeal and the High Court. After Parliament passed the Constitution of Sierra Leone (Amendment) Bill, 2025 by a simple majority in August 2026, the Speaker referred the question of the required voting threshold to the Supreme Court. The opposition argues that a two-thirds majority is required. In September 2026 President Bio deferred his assent to the Act and asked the Supreme Court for an opinion on it.",
+    "judiciary": "The Supreme Court is the highest court, above the Court of Appeal and the High Court. Chief Justice Komba Kamanda has led it since December 2024. In August 2026 Parliament passed the Constitution of Sierra Leone (Amendment) Bill, 2025 by a simple majority, and the Speaker referred the question of the required voting threshold to the Supreme Court. The opposition argues that a two-thirds majority is required. In September 2026 President Bio deferred his assent and asked the Supreme Court for an opinion. On 7 October 2026 the Court began hearing the related cases, overruled an opposition objection and proceeded with three consolidated matters. No ruling on the merits had been reported by 1 December 2026.",
     "elections": [
       {
         "name": "General election (presidential, parliamentary and local)",
@@ -1061,22 +1071,22 @@
         "note": "The Electoral Commission for Sierra Leone says the election will be held in 2028, no later than 12 October 2028. Bio is limited to two terms and cannot run again. The government has said a constitutional referendum could be held before or alongside the election."
       }
     ],
-    "synopsis": "Sierra Leone is a presidential republic. President Julius Maada Bio of the Sierra Leone People's Party (SLPP) is both head of state and head of government; he was first elected in 2018 and re-elected in a disputed 2023 vote. Bio appointed David Moinina Sengeh as Chief Minister in July 2023 to coordinate government business. Politics is now focused on a contested constitutional amendment that changes the electoral system, and on the 2028 general election, in which Bio cannot stand.",
+    "synopsis": "Sierra Leone is a presidential republic. President Julius Maada Bio of the Sierra Leone People's Party (SLPP) is both head of state and head of government. He was first elected in 2018 and re-elected in a disputed vote in 2023, and Chief Minister David Moinina Sengeh coordinates government business. Politics is focused on a contested constitutional amendment that changes the electoral system, now before the Supreme Court, and on the 2028 general election, in which Bio cannot stand.",
     "policies": [
       "The 'Big Five Game Changers' agenda: food security (Feed Salone), human capital development, youth employment, public service reform, and technology and infrastructure",
       "Free Quality School Education and investment in human capital",
       "Constitutional and electoral reform through the Constitution of Sierra Leone (Amendment) Bill, 2025, which changes the presidential and parliamentary electoral systems",
-      "Regional diplomacy, including West African security and African cooperation"
+      "Regional and international diplomacy, including West African security, African cooperation and digital and AI partnerships"
     ],
     "challenges": [
-      "Dispute between the governing party and the opposition over whether the 2026 constitutional amendment passed lawfully",
+      "Dispute between the governing party and the opposition over whether the 2026 constitutional amendment passed lawfully, which the Supreme Court is now hearing",
       "Deep political polarisation since the disputed 2023 election, and building trust in electoral institutions before 2028",
       "Economic pressure from inflation, public debt and youth unemployment",
       "Security concerns after the November 2023 attacks in Freetown, which the government described as a failed coup attempt",
       "Drug abuse among young people, especially the synthetic drug kush"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "No Supreme Court ruling on the merits of the amendment dispute was found by 13 November 2026; one report says the Court affirmed on 20 October 2026 that it has jurisdiction over three consolidated challenges, which could not be confirmed from a second source. A date for any constitutional referendum has not been confirmed. The 2023 presidential vote shares were not confirmed from an official source and are left out."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Bio is still President, Sengeh is still Chief Minister, Kamanda is still Chief Justice, and the latest date for the 2028 election is still 12 October 2028. One report says the Supreme Court overruled an opposition objection on 7 October 2026 and went ahead with three consolidated cases. Only one source was found for this, and it may refer to the same step the earlier record dated 20 October. No Supreme Court ruling on the merits and no presidential assent were found by 1 December 2026. A date for any constitutional referendum has not been confirmed. The 2023 presidential vote shares were not confirmed from an official source and are left out."
   },
   {
     "iso3": "TGO",
@@ -1116,7 +1126,7 @@
         "detail": "61 seats: 41 indirectly elected by municipal and regional councillors on 15 February 2025 (UNIR 34 of 41) and 20 appointed"
       }
     ],
-    "judiciary": "The Constitutional Court rules on constitutional matters and confirms national election results, and the Supreme Court heads the ordinary courts and confirmed the 2025 municipal results. Opposition groups reject the 2024 constitution that moved Togo to a parliamentary system.",
+    "judiciary": "The Constitutional Court rules on constitutional matters and confirms national election results, and the Supreme Court heads the ordinary courts and confirmed the 2025 municipal results. Opposition groups reject the 2024 constitution that moved Togo to a parliamentary system, and in June 2026 the ECOWAS Court of Justice was reported to have called the reform an unconstitutional change of government.",
     "elections": [
       {
         "name": "Presidential election (by Parliament)",
@@ -1151,19 +1161,19 @@
     ],
     "synopsis": "Under its 2024 constitution Togo became a parliamentary republic. Faure Gnassingbé, who led the country as president from 2005, has run the government as President of the Council of Ministers since May 2025, and parliament elected the former opposition figure Jean-Lucien Savi de Tové to the largely ceremonial presidency. The ruling UNIR holds large majorities in both chambers and won about 75% of municipal council seats in July 2025.",
     "policies": [
-      "A government roadmap, moving into its operational phase in April 2026, that calls for joint work across ministries",
-      "A 2026 budget of CFA 2,740 billion, and a proposed 2027 budget of CFA 2,684.1 billion that Parliament has not yet voted on",
-      "Restructuring of the armed forces in response to the jihadist threat in the north",
+      "The 2026–2031 government roadmap of 15 programmes, which receives CFA 855.2 billion in the 2027 budget",
+      "A 2027 budget of CFA 2,684.1 billion, passed by the National Assembly on first reading on 26 November 2026 together with a 2026 supplementary budget, and now before the Senate",
+      "A security state of emergency in the northern Savanes region, extended for another 12 months in early 2026, alongside restructuring of the armed forces",
       "Diplomatic outreach, including Gnassingbé's visit to the Kremlin in November 2025"
     ],
     "challenges": [
-      "Jihadist attacks in the northern Savanes region",
-      "Opposition to the 2024 constitution, including the 'Front du Changement' launched at a rally in Lomé in May 2026",
-      "Four opposition groups have called a nationwide work stoppage for 20 November 2026, citing power cuts, prices and a demand for a political transition",
+      "Jihadist attacks in the northern Savanes region, where the WFP reports continuing food insecurity among refugees and displaced people",
+      "Opposition to the 2024 constitution, including the 'Front du Changement' launched in May 2026 and a reported June 2026 ECOWAS Court ruling against the reform",
+      "The opposition coalition 'Manifeste Génération Togo' called a nationwide stoppage of activities on 20 November 2026, citing power cuts, prices and a demand for a political transition",
       "Rights groups report arrests of protesters and critics and restrictions on civil society",
       "Regional instability, including the January 2026 expulsion of a former Burkina Faso leader after reports of a coup plot"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Not confirmed: President Savi de Tové's party affiliation, the seats held by parties other than UNIR in the Senate, and whether the Constitutional Court still has the same president in 2026. The call for a work stoppage on 20 November 2026 was found in only one source."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Not confirmed: President Savi de Tové's party affiliation, the seats held by parties other than UNIR in the Senate, and whether the Constitutional Court still has the same president in 2026. Several sources confirm the call for a work stoppage on 20 November 2026, but how widely it was observed is not confirmed. The ECOWAS Court ruling of June 2026 was seen only in one allAfrica headline. The Senate had not yet voted on the 2027 budget when this was checked."
   }
 ]

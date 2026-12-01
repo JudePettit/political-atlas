@@ -1,231 +1,769 @@
 [
   {
-    "iso3": "HRV", "iso2": "hr", "numeric": "191", "name": "Croatia", "region": "Europe",
-    "system": "Unitary parliamentary republic", "systemType": "parliamentary-republic", "status": "stable",
+    "iso3": "HRV",
+    "iso2": "hr",
+    "numeric": "191",
+    "name": "Croatia",
+    "region": "Europe",
+    "system": "Unitary parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Zoran Milanović", "title": "President", "party": "Independent (SDP-backed)", "since": "2020" },
-      "headOfGovernment": { "name": "Andrej Plenković", "title": "Prime Minister", "party": "HDZ", "since": "2016" },
-      "governingParties": ["HDZ", "Homeland Movement (DP)"]
-    },
-    "legislature": [{ "name": "Sabor (151)", "control": "HDZ–DP coalition" }],
-    "judiciary": "Constitutional Court and Supreme Court.",
-    "elections": [
-      { "name": "Parliamentary election", "date": "2024-04-17", "status": "held" },
-      { "name": "Presidential election", "date": "2025-01-12", "status": "held", "note": "Milanović re-elected." },
-      { "name": "Parliamentary election", "date": "2028", "status": "upcoming" }
-    ],
-    "synopsis": "Plenković's third government relies on the nationalist Homeland Movement, with frequent clashes with President Milanović over foreign policy.",
-    "policies": ["Reintroduction of military conscription", "Inflation control", "Eurozone and Schengen integration"],
-    "challenges": ["Inflation", "Labour emigration", "Cohabitation tensions"],
-    "lastVerified": "2026-10-25"
-  },
-  {
-    "iso3": "BIH", "iso2": "ba", "numeric": "070", "name": "Bosnia and Herzegovina", "region": "Europe",
-    "system": "Federal parliamentary republic with tripartite presidency (Dayton system, international High Representative)", "systemType": "parliamentary-republic", "status": "in-flux",
-    "executive": {
-      "leader": "headOfGovernment",
-      "headOfState": { "name": "Tripartite Presidency: Denis Bećirović (Bosniak, SDP), Darijana Filipović (Croat, HDZ BiH), Željka Cvijanović (Serb, SNSD)", "title": "Presidency (sworn in on 16 Nov 2026; chaired by Cvijanović since then, the chair rotating every eight months)" },
-      "headOfGovernment": { "name": "Borjana Krišto", "title": "Chair of the Council of Ministers", "party": "HDZ BiH", "since": "2023-01" },
-      "governingParties": ["SNSD", "HDZ BiH", "'Troika' (SDP, NiP, Naša stranka)"]
+      "headOfState": {
+        "name": "Zoran Milanović",
+        "title": "President",
+        "party": "Independent (SDP-backed)",
+        "since": "2020"
+      },
+      "headOfGovernment": {
+        "name": "Andrej Plenković",
+        "title": "Prime Minister",
+        "party": "HDZ",
+        "since": "2016"
+      },
+      "governingParties": [
+        "HDZ",
+        "Homeland Movement (DP)"
+      ]
     },
     "legislature": [
-      { "name": "House of Representatives (42)", "control": "Fragmented; ethnic power-sharing", "detail": "4 Oct 2026 election, results confirmed by the Central Election Commission on 3 Nov 2026: SDA 9, SNSD 6, SDP BiH 5, HDZ BiH-led coalition 4, Party for BiH 3; 11 other lists share the remaining 15 seats. The new house has yet to be constituted." },
-      { "name": "House of Peoples (15)", "control": "Ethnic quotas", "detail": "Delegates are chosen indirectly by the entity parliaments after the 2026 election; not yet chosen." }
+      {
+        "name": "Sabor (151)",
+        "control": "HDZ–DP coalition",
+        "detail": "HDZ–DP majority, also supported by HSLS, HNS, HDS, HSU and several national-minority MPs. In the 2024 election HDZ won 61 seats and DP won 14."
+      }
     ],
-    "judiciary": "Constitutional Court (with international judges). The Office of the High Representative, which holds the 'Bonn powers', has been led by Acting High Representative Louis Crishock since 1 July 2026, after Christian Schmidt resigned in May; no permanent successor has been appointed.",
+    "judiciary": "Constitutional Court and Supreme Court.",
     "elections": [
-      { "name": "General election", "date": "2026-10-04", "status": "held", "note": "Results confirmed by the Central Election Commission on 3 November 2026. Denis Bećirović and Željka Cvijanović re-elected to the Presidency; Darijana Filipović (HDZ BiH) elected to the Croat seat, succeeding Željko Komšić. The new Presidency took office on 16 November 2026, with Cvijanović in the chair." },
-      { "name": "General election", "date": "2030-10", "status": "upcoming" }
+      {
+        "name": "Parliamentary election",
+        "date": "2024-04-17",
+        "status": "held",
+        "note": "The HDZ-led coalition came first with 61 seats, followed by the SDP-led Rivers of Justice coalition with 42 and the Homeland Movement with 14. Plenković's third government, an HDZ–DP coalition, was formed on 17 May 2024."
+      },
+      {
+        "name": "Presidential election",
+        "date": "2025-01-12",
+        "status": "held",
+        "note": "Milanović was re-elected in the run-off against HDZ-backed Dragan Primorac, winning about 75% of the vote. His second term began in February 2025."
+      },
+      {
+        "name": "Parliamentary election",
+        "date": "2028",
+        "status": "upcoming"
+      }
     ],
-    "synopsis": "The Central Election Commission confirmed the results of the 4 October 2026 general election on 3 November. Denis Bećirović (Bosniak) and Željka Cvijanović (Serb) were re-elected to the tripartite Presidency, and Darijana Filipović of HDZ BiH won the Croat seat held by Željko Komšić. The three were sworn in on 16 November, and Cvijanović took the chair, which rotates every eight months. SDA won the most seats (9 of 42) in the state House of Representatives. Borjana Krišto's Council of Ministers remains in office while the new state parliament is constituted and a new government is negotiated.",
-    "policies": ["EU accession reforms (talks opened conditionally in 2024)", "Entity-level disputes over state institutions"],
-    "challenges": ["Republika Srpska–state tensions (Dodik legacy)", "Government formation", "Corruption and emigration"],
-    "lastVerified": "2026-11-16",
-    "reviewNote": "The new Presidency (Bećirović, Filipović, Cvijanović) was sworn in at its constitutive session on 16 Nov 2026 and Cvijanović took the chair, as the rotation order from the previous term provides (reported live by Dnevni avaz the same day; the Presidency's own notice not yet read). Not yet confirmed: the House of Peoples delegates; the next Chair and parties of the Council of Ministers, which follow the constitution of the new state parliament."
+    "synopsis": "Andrej Plenković's third government, a coalition of the centre-right HDZ and the nationalist Homeland Movement, remains in office. It has had internal coalition disputes and a cabinet reshuffle in early 2026. President Zoran Milanović, re-elected in 2025, often clashes with the government over foreign and defence policy, especially support for Ukraine.",
+    "policies": [
+      "Compulsory basic military training, reintroduced in 2026",
+      "Support for Ukraine and a larger role in EU and NATO security",
+      "2027 state budget focused on social cohesion, investment and resilience",
+      "Setting conditions for EU enlargement in the Western Balkans, such as asking Montenegro to settle border issues"
+    ],
+    "challenges": [
+      "Inflation and cost of living",
+      "Labour emigration and demographic decline",
+      "Tensions within the coalition, with the Homeland Movement polling low",
+      "Disputes between the president and the government over foreign and defence policy",
+      "Environmental and waste-management problems, such as the Gospić landfill"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed as of late November 2026: Plenković is still Prime Minister, Milanović is still President, and the HDZ–DP cabinet is still in office (formed 17 May 2024, with a reshuffle in 2026). The current Sabor seat totals after defections or changes since 2024, the 2024 seat counts, the 2025 run-off percentage and the latest inflation figures could not be checked against current sources because the search limit was reached. The 2024 and 2025 results come from existing knowledge, and 'Inflation' was kept as a challenge from the earlier record. No firm date has been confirmed for the next parliamentary election, which is due by spring 2028."
   },
   {
-    "iso3": "SRB", "iso2": "rs", "numeric": "688", "name": "Serbia", "region": "Europe",
-    "system": "Unitary parliamentary republic", "systemType": "parliamentary-republic", "status": "in-flux",
+    "iso3": "BIH",
+    "iso2": "ba",
+    "numeric": "070",
+    "name": "Bosnia and Herzegovina",
+    "region": "Europe",
+    "system": "Federal parliamentary republic with tripartite presidency (Dayton system, international High Representative)",
+    "systemType": "parliamentary-republic",
+    "status": "in-flux",
+    "executive": {
+      "leader": "headOfGovernment",
+      "headOfState": {
+        "name": "Tripartite Presidency: Denis Bećirović (Bosniak, SDP), Darijana Filipović (Croat, HDZ BiH), Željka Cvijanović (Serb, SNSD)",
+        "title": "Presidency (sworn in on 16 Nov 2026; chaired by Cvijanović since then, the chair rotating every eight months)",
+        "since": "2026-11-16"
+      },
+      "headOfGovernment": {
+        "name": "Borjana Krišto",
+        "title": "Chair of the Council of Ministers",
+        "party": "HDZ BiH",
+        "since": "2023-01"
+      },
+      "governingParties": [
+        "SNSD",
+        "HDZ BiH",
+        "'Troika' (SDP, NiP, Naša stranka)"
+      ]
+    },
+    "legislature": [
+      {
+        "name": "House of Representatives (42)",
+        "control": "Fragmented; ethnic power-sharing",
+        "detail": "4 Oct 2026 election, results confirmed by the Central Election Commission on 3 Nov 2026: SDA 9, SNSD 6, SDP BiH 5, HDZ BiH-led coalition 4, Party for BiH 3; 11 other lists share the remaining 15 seats. The new house has yet to be constituted."
+      },
+      {
+        "name": "House of Peoples (15)",
+        "control": "Ethnic quotas",
+        "detail": "Delegates are chosen indirectly by the entity parliaments after the 2026 election; not yet chosen (the Federation House of Peoples, which supplies the Bosniak and Croat delegates, must be formed first)."
+      }
+    ],
+    "judiciary": "Constitutional Court (with international judges). The Office of the High Representative, which holds the 'Bonn powers', has been led by Acting High Representative Louis Crishock since 1 July 2026, after Christian Schmidt announced his resignation in May; the US and EU have not agreed on a permanent successor.",
+    "elections": [
+      {
+        "name": "General election",
+        "date": "2026-10-04",
+        "status": "held",
+        "note": "Turnout about 43%, the lowest on record. Results confirmed by the Central Election Commission on 3 November 2026. Denis Bećirović and Željka Cvijanović re-elected to the Presidency; Darijana Filipović (HDZ BiH) elected to the Croat seat, succeeding Željko Komšić. The new Presidency took office on 16 November 2026, with Cvijanović in the chair. SDA won the most seats in the state House of Representatives."
+      },
+      {
+        "name": "General election",
+        "date": "2030-10",
+        "status": "upcoming"
+      }
+    ],
+    "synopsis": "Bosnia and Herzegovina held general elections on 4 October 2026, with established nationalist parties again winning most of the vote and SDA winning the most seats in the state House of Representatives. Denis Bećirović, Darijana Filipović and Željka Cvijanović took office as the tripartite Presidency on 16 November 2026, with Cvijanović in the rotating chair. Borjana Krišto's Council of Ministers remains in office while the new parliaments are constituted and a new state government is negotiated.",
+    "policies": [
+      "EU accession reforms (negotiations opened conditionally in March 2024)",
+      "Election integrity measures, including biometric voter identification and ballot scanning first used in 2026",
+      "Foreign policy and EU integration led by the new Presidency",
+      "Disputes between entities over the powers of state institutions"
+    ],
+    "challenges": [
+      "Tensions between Republika Srpska and state institutions",
+      "Government formation at state and entity level after the 2026 election",
+      "Vacancy in the permanent post of High Representative",
+      "Corruption, emigration and low voter turnout"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: the new Presidency (Bećirović, Filipović, Cvijanović) took office on 16 Nov 2026, and Cvijanović took the rotating chair (Anadolu, BIRN, European Western Balkans). Also confirmed: Schmidt announced his resignation in May 2026 and left on 1 July. As of late October the permanent High Representative post was still unfilled because the US and EU had not agreed on a successor. Not re-confirmed in this round, because the search limit was reached, so existing values are kept: Louis Crishock's name as acting High Representative; the exact state House of Representatives seat counts; whether the House of Peoples delegates have been chosen; and any change to the Council of Ministers or its governing parties. The governing coalition list should be re-checked."
+  },
+  {
+    "iso3": "SRB",
+    "iso2": "rs",
+    "numeric": "688",
+    "name": "Serbia",
+    "region": "Europe",
+    "system": "Unitary parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "in-flux",
     "executive": {
       "leader": "headOfState",
-      "headOfState": { "name": "Aleksandar Čupić", "title": "Acting President (Speaker of the National Assembly since 19 Nov 2026; Vučić resigned 27 Sep 2026)", "party": "Student List", "since": "2026-11-19" },
-      "headOfGovernment": { "name": "Đuro Macut", "title": "Prime Minister (caretaker)", "party": "Independent (SNS-backed)", "since": "2025-04-16" },
-      "governingParties": ["SNS-led caretaker government", "Student List (majority in the new assembly) expected to form the next government"]
+      "headOfState": {
+        "name": "Aleksandar Čupić",
+        "title": "Acting President (Speaker of the National Assembly since 19 Nov 2026; Vučić resigned 27 Sep 2026)",
+        "party": "Student List",
+        "since": "2026-11-19"
+      },
+      "headOfGovernment": {
+        "name": "Đuro Macut",
+        "title": "Prime Minister (caretaker)",
+        "party": "Independent (SNS-backed)",
+        "since": "2025-04-16"
+      },
+      "governingParties": [
+        "SNS-led caretaker government",
+        "Student List (majority in the new assembly) expected to form the next government"
+      ]
     },
-    "legislature": [{ "name": "National Assembly (250)", "control": "Student List majority (140 of 250); Speaker Aleksandar Čupić (Student List) since 19 Nov 2026", "detail": "Final results adopted by the electoral commission (RIK) on 5 November 2026: Student List 140 (53.01%), Aleksandar Vučić – United Serbia 103 (38.98%), national-minority lists 7. The new assembly was constituted on 17 November 2026 and on 19 November elected Aleksandar Čupić Speaker by 140 votes to 97. A new government must be voted in within 90 days of the assembly's first session." }],
+    "legislature": [
+      {
+        "name": "National Assembly (250)",
+        "control": "Student List majority (140 of 250); Speaker Aleksandar Čupić (Student List) since 19 Nov 2026",
+        "detail": "Final results of the 25 October 2026 election: Student List 140 seats, Aleksandar Vučić – United Serbia 103, national-minority lists 7. The new assembly was constituted on 17 November 2026, elected Aleksandar Čupić Speaker on 19 November and closed its constitutive session on 25 November. A new government must be voted in within 90 days of the assembly's first session."
+      }
+    ],
     "judiciary": "Constitutional Court; judiciary under political pressure.",
     "elections": [
-      { "name": "Snap parliamentary election", "date": "2026-10-25", "status": "held", "note": "Student-led opposition list defeated Vučić's SNS, winning 140 of 250 seats with 53.01% of the vote to 38.98%; turnout 68.89%. Voting was repeated at 53 polling stations on 1 November and final results were adopted on 5 November. Vučić conceded." },
-      { "name": "Early presidential election (after Vučić's resignation of 27 September 2026; called by acting President Aleksandar Čupić on 26 November 2026)", "date": "2026-12-27", "status": "upcoming", "note": "If no candidate wins more than half of the votes cast, a run-off between the top two follows within 15 days. On 27 November 2026 the Student List put forward Radomir Saičić, a chemistry professor at the University of Belgrade and a full member of the Serbian Academy of Sciences and Arts, who stood on its list in October. The SNS had not named a candidate, and Vučić has said he will ignore the vote." }
+      {
+        "name": "Snap parliamentary election",
+        "date": "2026-10-25",
+        "status": "held",
+        "note": "The student-led Student List defeated Vučić's SNS-led list, winning 140 of 250 seats to 103 (about 53% of the vote to 39%). Voting was repeated at 53 polling stations on 1 November and final results were adopted on 5 November. Vučić conceded."
+      },
+      {
+        "name": "Early presidential election (after Vučić's resignation of 27 September 2026; called by acting President Aleksandar Čupić on 26 November 2026)",
+        "date": "2026-12-27",
+        "status": "upcoming",
+        "note": "Nominations close on 7 December. If no candidate wins more than half of the votes cast, a run-off between the top two follows within 15 days. The Student List has put forward Radomir Saičić, a University of Belgrade chemistry professor and member of the Serbian Academy of Sciences and Arts. Businessman Bogoljub Karić (Strength of Serbia Movement) announced his candidacy on 7 November. The SNS had not named a candidate, and Vučić has said he will ignore the vote."
+      }
     ],
-    "synopsis": "The student-led opposition movement that grew out of protests over the 2024 Novi Sad canopy collapse defeated Aleksandar Vučić's Serbian Progressive Party on 25 October 2026, after more than a decade of SNS-led government. Vučić, who resigned the presidency in September to run for prime minister, conceded on election night. Final results on 5 November gave the Student List 140 of 250 seats. The new National Assembly was constituted on 17 November and on 19 November elected Aleksandar Čupić of the Student List as Speaker, which also makes him acting President in place of Ana Brnabić. The assembly's first sitting closed on 25 November, and on 26 November Čupić called the early presidential election for 27 December. On 27 November the Student List named the chemist and academician Radomir Saičić as its candidate. Đuro Macut leads a caretaker government until the assembly elects a new one.",
-    "policies": ["(Incoming) Anti-corruption and rule-of-law reform", "(Incoming) Media freedom and independent institutions", "EU accession while managing ties with Russia and China"],
-    "challenges": ["Forming a government from a list of political newcomers", "A peaceful transfer of power and SNS-aligned institutions", "Acting presidency and early presidential election", "Kosovo dispute and NIS oil company sanctions"],
-    "lastVerified": "2026-11-27",
-    "reviewNote": "The new National Assembly was constituted on 17 Nov 2026 and elected Aleksandar Čupić (Student List) Speaker on 19 Nov by 140 votes to 97 (Government of Serbia, 19 Nov). As Speaker he is acting President from that day, in place of Ana Brnabić (Euronews, 19 Nov; IntelliNews, 20 Nov; Kurir and Mondo give Article 120 of the Constitution as the ground). On 26 Nov 2026 at 12:00 Čupić signed the Decision calling the presidential election for 27 Dec 2026, in the central hall of the National Assembly building, as the Assembly had announced on 25 Nov (National Assembly, 25 Nov; Kurir, RTS, RFE/RL and TE2, 26 Nov). The decision takes effect on publication in the Official Gazette (Kurir, TE2). The law sets the last day for proposing candidates to RIK at 20 days before polling day: Euronews and N1 (27 Nov) give 6 Dec, N1 saying until midnight, and TE2 gave 7 Dec, with at least 10,000 certified signatures each. On 27 Nov 2026 the Student List presented Radomir Saičić, professor at the Faculty of Chemistry of the University of Belgrade and a full member of SANU, as its presidential candidate (AP via PBS, N1, Euronews and Nova, 27 Nov). AP gives his age as 65 and says he was one of the Student List's 250 candidates on 25 Oct. The SNS had not named a candidate: Vučić said he would personally ignore the election (N1 and Euronews; AP says he has suggested an SNS boycott), and Ana Brnabić said the party would decide at its assembly on 13 Dec (N1, 27 Nov). Čupić has said the vote will be on 27 December (N1 interview as reported by TASS and APA, 23 Nov), which N1 gives as the legal deadline. The first sitting of the new assembly closed on 25 Nov (N1, 25 Nov). Map leader stays the acting President while the government is a caretaker one under Đuro Macut: he calls the presidential election and proposes the prime minister after consultations. Not yet confirmed: publication of the decision in the Official Gazette and RIK's election timetable (its site had nothing on the presidential election on 26 Nov); who the Student List will propose as prime minister (none named on 25 Nov); the electoral commission's own results page (the figures are from TE2 and Krug, 5 Nov)."
+    "synopsis": "The student-led movement that grew out of protests over the 2024 Novi Sad canopy collapse won a majority in the 25 October 2026 snap election, ending more than a decade of SNS-led government; Aleksandar Vučić, who had resigned the presidency in September to run for prime minister, conceded. The new National Assembly elected Aleksandar Čupić of the Student List as Speaker on 19 November, making him acting President, and he has called an early presidential election for 27 December. Đuro Macut leads a caretaker government until the Student List, which has not yet named a prime minister, forms a new one.",
+    "policies": [
+      "(Incoming) Anti-corruption and action against organised crime",
+      "(Incoming) Rule-of-law reform aligned with EU norms, media freedom and independent institutions",
+      "EU accession while managing ties with Russia and China"
+    ],
+    "challenges": [
+      "Forming a government from a list of political newcomers",
+      "A peaceful transfer of power and SNS-aligned institutions",
+      "Acting presidency and early presidential election",
+      "Kosovo dispute and NIS oil company sanctions"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed on 1 Dec 2026: Čupić has been acting President since he was elected Speaker on 19 Nov, and on 26 Nov he called the presidential election for 27 Dec (Government of Serbia, 26 Nov; Bloomberg, 26 Nov). The Student List holds 140 seats (Bloomberg). As of 23 Nov the Student List had no prime-ministerial candidate; Ilija Srdanović, who led its list, has been widely tipped. The nomination deadline is now given as 7 Dec, 20 days before polling day; earlier sources had said 6 or 7 Dec. Bogoljub Karić's candidacy comes from the Wikipedia election page and is not otherwise confirmed. Vote shares differ between sources: the record had 53.01% vs 38.98% (TE2/Krug), Wikipedia has 53.69%, and the UK House of Commons Library has 53.7%/39.5% with 141 seats. Exact percentages and turnout (68.89%) have been removed until they can be checked against RIK. My searches were cut off by a tool limit before I could check the following, so the existing values are kept: Saičić's nomination and RIK's acceptance of candidates; the SNS decision expected at its 13 Dec assembly; Official Gazette publication of the election decision; and any prime-ministerial nomination after 23 Nov. Map leader stays the acting President while the government is a caretaker one: he calls the presidential election and proposes the prime minister after consultations."
   },
   {
-    "iso3": "MNE", "iso2": "me", "numeric": "499", "name": "Montenegro", "region": "Europe",
-    "system": "Unitary parliamentary republic", "systemType": "parliamentary-republic", "status": "stable",
+    "iso3": "MNE",
+    "iso2": "me",
+    "numeric": "499",
+    "name": "Montenegro",
+    "region": "Europe",
+    "system": "Unitary parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Jakov Milatović", "title": "President", "party": "Independent (ex-PES)", "since": "2023-05-20" },
-      "headOfGovernment": { "name": "Milojko Spajić", "title": "Prime Minister", "party": "Europe Now! (PES)", "since": "2023-10-31" },
-      "governingParties": ["PES", "Democrats", "For the Future of Montenegro", "Bosniak Party", "others"]
+      "headOfState": {
+        "name": "Jakov Milatović",
+        "title": "President",
+        "party": "Independent (ex-PES)",
+        "since": "2023-05-20"
+      },
+      "headOfGovernment": {
+        "name": "Milojko Spajić",
+        "title": "Prime Minister",
+        "party": "Europe Now! (PES)",
+        "since": "2023-10-31"
+      },
+      "governingParties": [
+        "PES",
+        "Democrats",
+        "For the Future of Montenegro",
+        "Bosniak Party",
+        "others"
+      ]
     },
-    "legislature": [{ "name": "Parliament (81)", "control": "Broad PES-led coalition" }],
-    "judiciary": "Constitutional Court; judicial appointments were long blocked.",
-    "elections": [
-      { "name": "Parliamentary election", "date": "2023-06-11", "status": "held" },
-      { "name": "Parliamentary election", "date": "2027", "status": "upcoming" },
-      { "name": "Presidential election", "date": "2028", "status": "upcoming" }
+    "legislature": [
+      {
+        "name": "Parliament (81)",
+        "control": "Broad PES-led coalition",
+        "detail": "Unicameral, 81 seats; 41 needed for a majority. Speaker: Andrija Mandić (New Serbian Democracy, For the Future of Montenegro) since 30 October 2023. The Democratic Party of Socialists (DPS) leads the opposition. One party left the governing coalition in early 2026, but the government kept its majority."
+      }
     ],
-    "synopsis": "Montenegro is the front-runner for EU accession, aiming to close negotiations by 2026–27.",
-    "policies": ["Closing EU accession chapters", "Wage and pension increases", "Tax reform"],
-    "challenges": ["Coalition frictions", "Organised crime", "Serbian–Montenegrin identity politics"],
-    "lastVerified": "2026-10-25"
+    "judiciary": "Constitutional Court and Supreme Court; judicial appointments were long blocked. After a cross-party agreement in July 2026, Parliament passed by a large majority a first set of constitutional amendments to strengthen the independence of the Judicial and Prosecutorial Council.",
+    "elections": [
+      {
+        "name": "Parliamentary election",
+        "date": "2023-06-11",
+        "status": "held",
+        "note": "PES came first; the DPS-led coalition was second with 21 seats and For the Future of Montenegro won 13. Spajić formed a coalition government on 31 October 2023."
+      },
+      {
+        "name": "Parliamentary election",
+        "date": "2027",
+        "status": "upcoming",
+        "note": "Due by 30 June 2027 unless Parliament is dissolved earlier."
+      },
+      {
+        "name": "Presidential election",
+        "date": "2028",
+        "status": "upcoming"
+      }
+    ],
+    "synopsis": "Montenegro is the most advanced EU candidate in the Western Balkans. By 19 November 2026 it had provisionally closed 25 of 33 negotiating chapters and aimed to finish talks around the end of 2026, with membership possible by the end of 2027. Prime Minister Milojko Spajić's PES-led coalition has made EU accession its main goal and has stayed broadly stable despite one party leaving in early 2026.",
+    "policies": [
+      "Closing the remaining EU accession chapters (taxation and regional policy were closed in November 2026)",
+      "'Euro Model' plan for higher wages and lower taxes to slow emigration to the EU",
+      "Constitutional and judicial reforms to strengthen the Judicial and Prosecutorial Council",
+      "Wage and pension increases"
+    ],
+    "challenges": [
+      "Coalition frictions ahead of the 2027 parliamentary election",
+      "Organised crime and corruption",
+      "Emigration and labour shortages",
+      "Serbian–Montenegrin identity politics"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Spajić is still prime minister (on official visits in late November 2026), Milatović is still president and Mandić is still speaker. The 25 of 33 chapters closed and the 30 June 2027 election deadline were confirmed. The search tool hit its usage limit before I could find out which party left the coalition in early 2026, so governingParties is unchanged and should be checked. Milatović's current party affiliation could not be confirmed and the existing value was kept. Leader remains headOfGovernment because nothing changed."
   },
   {
-    "iso3": "XKX", "iso2": "xk", "numeric": null, "name": "Kosovo", "region": "Europe",
-    "system": "Unitary parliamentary republic (partially recognised)", "systemType": "parliamentary-republic", "status": "stable",
+    "iso3": "XKX",
+    "iso2": "xk",
+    "numeric": null,
+    "name": "Kosovo",
+    "region": "Europe",
+    "system": "Unitary parliamentary republic (partially recognised)",
+    "systemType": "parliamentary-republic",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Justina Shiroka Pula", "title": "President", "since": "2026-10-07" },
-      "headOfGovernment": { "name": "Albin Kurti", "title": "Prime Minister", "party": "Vetëvendosje (VV)", "since": "2021 (new government 2026-09-13)" },
-      "governingParties": ["Vetëvendosje", "minority-community partners"]
+      "headOfState": {
+        "name": "Justina Shiroka Pula",
+        "title": "President",
+        "since": "2026-10-07"
+      },
+      "headOfGovernment": {
+        "name": "Albin Kurti",
+        "title": "Prime Minister",
+        "party": "Vetëvendosje (VV)",
+        "since": "2021 (new government 2026-09-13)"
+      },
+      "governingParties": [
+        "Vetëvendosje",
+        "minority-community partners"
+      ]
     },
-    "legislature": [{ "name": "Assembly (120)", "control": "VV-led majority (62 votes for government)", "detail": "Elected Justina Shiroka Pula president on 7 October 2026 with 81 votes (80 needed), averting dissolution." }],
-    "judiciary": "Constitutional Court.",
-    "elections": [
-      { "name": "Snap parliamentary election", "date": "2026-06-07", "status": "held", "note": "Third election in 18 months; VV ~43%." },
-      { "name": "Presidential election (by the Assembly)", "date": "2026-10-07", "status": "held", "note": "Justina Shiroka Pula, proposed by Kurti and backed by Vetëvendosje and PDK, elected in the first round with 81 votes in a vote around the midnight constitutional deadline." },
-      { "name": "Parliamentary election", "date": "2030", "status": "upcoming" }
+    "legislature": [
+      {
+        "name": "Assembly (120)",
+        "control": "VV-led majority (62 votes for government)",
+        "detail": "Elected 7 June 2026: VV 53 seats, PDK 22, remainder split between LDK, AAK-led list and 20 reserved minority seats. Speaker Albulena Haxhiu (VV) since 9 September 2026. Elected Justina Shiroka Pula president on 7 October 2026 with 81 votes (80 needed), averting dissolution."
+      }
     ],
-    "synopsis": "Kurti formed a new government in September 2026 after a long deadlock, and on 7 October the Assembly elected Justina Shiroka Pula president at the constitutional deadline, averting another snap election. The vote followed an agreement between Vetëvendosje and the PDK, under which the Assembly first passed amendments limiting the powers of the Hague-based Kosovo Specialist Chambers.",
-    "policies": ["Integration of Serb-majority north", "EU visa liberalisation and membership bid", "Normalisation talks with Serbia"],
-    "challenges": ["Specialist Chambers law amendments (possible constitutional review)", "EU punitive measures (partially lifted)", "Tensions in the north"],
-    "lastVerified": "2026-11-06"
+    "judiciary": "Constitutional Court; the Hague-based Kosovo Specialist Chambers try KLA-era crimes. The European Commission's 2026 report flags concerns over judicial independence.",
+    "elections": [
+      {
+        "name": "Snap parliamentary election",
+        "date": "2026-06-07",
+        "status": "held",
+        "note": "Third election in 18 months. Final CEC results: VV 47.13% and 53 seats (short of the 61 needed for a majority); PDK 19.44% and 22 seats; LDK, joined by former president Vjosa Osmani, gained seats. Turnout about 41%."
+      },
+      {
+        "name": "Presidential election (by the Assembly)",
+        "date": "2026-10-07",
+        "status": "held",
+        "note": "Justina Shiroka Pula, proposed by Kurti and backed by Vetëvendosje and PDK, elected in the first round with 81 votes in a vote around the midnight constitutional deadline."
+      },
+      {
+        "name": "Parliamentary election",
+        "date": "2030",
+        "status": "upcoming",
+        "note": "Due on or before 7 July 2030."
+      }
+    ],
+    "synopsis": "Albin Kurti's Vetëvendosje won the June 2026 snap election without a majority and formed a new government on 13 September 2026 after three months of deadlock. On 7 October the Assembly elected Justina Shiroka Pula president at the constitutional deadline, averting another snap election. The vote followed an agreement between Vetëvendosje and the PDK, under which the Assembly first passed PDK-initiated amendments limiting the powers of the Hague-based Kosovo Specialist Chambers.",
+    "policies": [
+      "Integration of Serb-majority north",
+      "EU visa liberalisation and membership bid",
+      "Normalisation talks with Serbia",
+      "Re-engagement with the EU after all punitive measures were lifted in 2026"
+    ],
+    "challenges": [
+      "Specialist Chambers law amendments (presidential pardon powers; international concern and possible constitutional review)",
+      "Slow EU reform progress: 2026 Commission report cites political instability, judicial independence and corruption",
+      "Tensions in the north"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Verification on 2026-12-01 was partial because the search tool hit its usage limit. Confirmed: President Shiroka Pula (elected 7 Oct 2026 with VV and PDK backing); Kurti government approved 13 Sep 2026; June 2026 final results (VV 47.13%/53 seats, PDK 19.44%/22 seats); Speaker Haxhiu since 9 Sep 2026; next election by 7 Jul 2030; EU measures fully lifted (March 2026); KSC law amendments adopted 6 Oct 2026. Not re-confirmed and kept as before: the 62-vote count for the government, the 81-vote presidential tally, the exact governing coalition partners (the earlier Kurti cabinet included Guxo, PSD and minority parties), and whether the Constitutional Court has been asked to review the KSC amendments or has ruled on them."
   },
   {
-    "iso3": "ALB", "iso2": "al", "numeric": "008", "name": "Albania", "region": "Europe",
-    "system": "Unitary parliamentary republic", "systemType": "parliamentary-republic", "status": "stable",
+    "iso3": "ALB",
+    "iso2": "al",
+    "numeric": "008",
+    "name": "Albania",
+    "region": "Europe",
+    "system": "Unitary parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Bajram Begaj", "title": "President", "since": "2022-07-24" },
-      "headOfGovernment": { "name": "Edi Rama", "title": "Prime Minister", "party": "Socialist Party (PS)", "since": "2013" },
-      "governingParties": ["Socialist Party"]
+      "headOfState": {
+        "name": "Bajram Begaj",
+        "title": "President",
+        "since": "2022-07-24"
+      },
+      "headOfGovernment": {
+        "name": "Edi Rama",
+        "title": "Prime Minister",
+        "party": "Socialist Party (PS)",
+        "since": "2013-09-10"
+      },
+      "governingParties": [
+        "Socialist Party"
+      ]
     },
-    "legislature": [{ "name": "Parliament (140)", "control": "Socialist majority (83 seats)" }],
-    "judiciary": "Constitutional Court; Special Anti-Corruption Structure (SPAK).",
-    "elections": [
-      { "name": "Parliamentary election", "date": "2025-05-11", "status": "held", "note": "Rama's fourth consecutive term." },
-      { "name": "Parliamentary election", "date": "2029", "status": "upcoming" }
+    "legislature": [
+      {
+        "name": "Parliament (140)",
+        "control": "Socialist majority (83 seats)",
+        "detail": "Democratic Party-led opposition under Sali Berisha; opposition MPs disrupted a session with flares and smoke bombs on 29 October 2026."
+      }
     ],
-    "synopsis": "Rama aims to complete EU accession talks by 2027 and has appointed an AI 'minister' for procurement oversight.",
-    "policies": ["EU accession by 2030", "Tourism boom", "Migration deal with Italy"],
-    "challenges": ["Corruption cases (incl. former deputy PM)", "Emigration", "Polarised politics"],
-    "lastVerified": "2026-10-25"
+    "judiciary": "Constitutional Court; Special Anti-Corruption Structure (SPAK). In 2026 the Constitutional Court upheld the suspension of Deputy PM Belinda Balluku, and in November 2026 SPAK sent her corruption and money-laundering case to trial.",
+    "elections": [
+      {
+        "name": "Parliamentary election",
+        "date": "2025-05-11",
+        "status": "held",
+        "note": "Socialist Party won a majority (83 of 140 seats), giving Rama a fourth consecutive term."
+      },
+      {
+        "name": "Presidential election (indirect, by Parliament)",
+        "date": "2027",
+        "status": "upcoming",
+        "note": "President Begaj's five-year term, which began on 24 July 2022, ends in 2027."
+      },
+      {
+        "name": "Parliamentary election",
+        "date": "2029",
+        "status": "upcoming"
+      }
+    ],
+    "synopsis": "Edi Rama's Socialist Party governs with a parliamentary majority in a fourth consecutive term won in May 2025. Albania is in the final phase of EU accession talks and had provisionally closed four chapters by October 2026, with the government aiming to finish negotiations by 2027. Politics is polarised: SPAK corruption cases against senior officials, a major cabinet reshuffle in February 2026 and sustained anti-government protests.",
+    "policies": [
+      "Finish EU accession negotiations by 2027 and join by 2030",
+      "Territorial administrative reform",
+      "Tourism-led growth and infrastructure investment",
+      "Migration deal with Italy"
+    ],
+    "challenges": [
+      "Corruption cases, including the trial of former Deputy PM Belinda Balluku",
+      "Anti-government protests and opposition calls for Rama's resignation",
+      "Polarised politics and a disrupted parliament",
+      "Emigration"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Search limit reached before full verification. Not confirmed for late 2026: (1) the current seat count of 83 (kept from the May 2025 result); (2) the latest state of the 2026 protest movement ('Flamingo Revolution'); (3) whether the AI 'minister' Diella is still in office, so it was removed from the synopsis. The president's and prime minister's offices, the February 2026 reshuffle, the Balluku trial, EU chapter closures and the end of Begaj's term in 2027 were all confirmed. The leader field is unchanged."
   },
   {
-    "iso3": "MKD", "iso2": "mk", "numeric": "807", "name": "North Macedonia", "region": "Europe",
-    "system": "Unitary parliamentary republic", "systemType": "parliamentary-republic", "status": "stable",
+    "iso3": "MKD",
+    "iso2": "mk",
+    "numeric": "807",
+    "name": "North Macedonia",
+    "region": "Europe",
+    "system": "Unitary parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Gordana Siljanovska-Davkova", "title": "President", "party": "VMRO-DPMNE-backed", "since": "2024-05-12" },
-      "headOfGovernment": { "name": "Hristijan Mickoski", "title": "Prime Minister", "party": "VMRO-DPMNE", "since": "2024-06-23" },
-      "governingParties": ["VMRO-DPMNE", "VLEN", "ZNAM"]
+      "headOfState": {
+        "name": "Gordana Siljanovska-Davkova",
+        "title": "President",
+        "party": "VMRO-DPMNE-backed",
+        "since": "2024-05-12"
+      },
+      "headOfGovernment": {
+        "name": "Hristijan Mickoski",
+        "title": "Prime Minister",
+        "party": "VMRO-DPMNE",
+        "since": "2024-06-23"
+      },
+      "governingParties": [
+        "VMRO-DPMNE",
+        "VLEN",
+        "ZNAM"
+      ]
     },
-    "legislature": [{ "name": "Assembly (120)", "control": "VMRO-DPMNE-led coalition majority" }],
-    "judiciary": "Constitutional Court.",
-    "elections": [
-      { "name": "Parliamentary & presidential elections", "date": "2024-05-08", "status": "held" },
-      { "name": "Parliamentary election", "date": "2028", "status": "upcoming" }
+    "legislature": [
+      {
+        "name": "Assembly (120)",
+        "control": "VMRO-DPMNE-led coalition majority",
+        "detail": "At the 2024 election, the VMRO-DPMNE-led 'Your Macedonia' list won 58 seats, VLEN 14 and ZNAM 6, for 78 of 120. A mid-term reshuffle replacing eight ministers was approved on 14 July 2026."
+      }
     ],
-    "synopsis": "The nationalist government resists Bulgaria's demand for a constitutional change recognising a Bulgarian minority, stalling EU talks.",
-    "policies": ["Infrastructure (corridors 8 and 10)", "Anti-corruption pledges", "Revisiting EU negotiating framework"],
-    "challenges": ["EU accession blockage", "Kočani nightclub fire fallout", "Emigration"],
-    "lastVerified": "2026-10-25"
+    "judiciary": "Constitutional Court; the Judicial Council oversees the ordinary courts. The EU reports that judicial independence and the fight against corruption still need more progress.",
+    "elections": [
+      {
+        "name": "Parliamentary & presidential elections",
+        "date": "2024-05-08",
+        "status": "held",
+        "note": "In the parliamentary election, the VMRO-DPMNE-led 'Your Macedonia' list won 58 of 120 seats with 44.6% of the vote. VLEN won 14 and ZNAM 6, and the three formed a coalition under Hristijan Mickoski. In the presidential run-off, Gordana Siljanovska-Davkova won and became the country's first female president."
+      },
+      {
+        "name": "Parliamentary election",
+        "date": "2028",
+        "status": "upcoming"
+      },
+      {
+        "name": "Presidential election",
+        "date": "2029",
+        "status": "upcoming"
+      }
+    ],
+    "synopsis": "Since mid-2024, a coalition of the centre-right VMRO-DPMNE, the ethnic-Albanian VLEN and ZNAM has governed under Prime Minister Hristijan Mickoski. The coalition strengthened its hold after the 2025 local elections and made a limited cabinet reshuffle in July 2026. EU accession talks remain stalled because the government has not made the constitutional amendment recognising a Bulgarian minority that is required to open the first negotiating cluster.",
+    "policies": [
+      "Says it will amend the constitution only with guarantees that Bulgaria makes no further demands",
+      "Infrastructure investment, including Corridors 8 and 10",
+      "Anti-corruption and public-administration reform pledges",
+      "Local government reform",
+      "Mid-term cabinet reshuffle (July 2026), with VLEN taking the Justice Ministry"
+    ],
+    "challenges": [
+      "EU accession blocked by the constitutional dispute with Bulgaria",
+      "Rule of law, judicial independence and corruption",
+      "Kočani nightclub fire (March 2025) accountability and safety-inspection fallout",
+      "Emigration and population decline",
+      "Polarised relations between the government and the opposition"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "I confirmed that the President, the Prime Minister and the three-party coalition are unchanged as of November 2026. The European Commission's November 2026 report describes the coalition as stable, with minor reshuffles in December 2025 and June/July 2026. A poll-aggregator site reports that Mickoski raised the idea of snap elections, but I found no sign that an early election has been called. The 2028 parliamentary date is kept, and status stays 'stable'. Seat figures are from the 2024 results because I could not confirm the current seat count in the Assembly. The Kočani fire is kept as a challenge, but I could not confirm the current state of the trial. The 2029 presidential election is inferred from the five-year term."
   },
   {
-    "iso3": "TUR", "iso2": "tr", "numeric": "792", "name": "Turkey", "region": "Europe (transcontinental)",
-    "system": "Unitary presidential republic", "systemType": "presidential", "status": "stable",
+    "iso3": "TUR",
+    "iso2": "tr",
+    "numeric": "792",
+    "name": "Turkey",
+    "region": "Europe (transcontinental)",
+    "system": "Unitary presidential republic",
+    "systemType": "presidential",
+    "status": "stable",
     "executive": {
       "leader": "headOfState",
-      "headOfState": { "name": "Recep Tayyip Erdoğan", "title": "President", "party": "AKP", "since": "2014 (PM 2003–2014)" },
-      "headOfGovernment": { "name": "Recep Tayyip Erdoğan", "title": "President (VP: Cevdet Yılmaz)", "party": "AKP" },
-      "governingParties": ["AKP", "MHP (People's Alliance)"]
+      "headOfState": {
+        "name": "Recep Tayyip Erdoğan",
+        "title": "President",
+        "party": "AKP",
+        "since": "2014 (PM 2003–2014)"
+      },
+      "headOfGovernment": {
+        "name": "Recep Tayyip Erdoğan",
+        "title": "President (VP: Cevdet Yılmaz)",
+        "party": "AKP"
+      },
+      "governingParties": [
+        "AKP",
+        "MHP (People's Alliance)"
+      ]
     },
-    "legislature": [{ "name": "Grand National Assembly (600)", "control": "AKP–MHP majority", "detail": "CHP is the main opposition." }],
-    "judiciary": "Constitutional Court and Court of Cassation; judiciary widely seen as politicised.",
-    "elections": [
-      { "name": "Presidential & parliamentary elections", "date": "2023-05-28", "status": "held" },
-      { "name": "Presidential & parliamentary elections", "date": "2028-05", "status": "upcoming", "note": "Could be brought forward." }
+    "legislature": [
+      {
+        "name": "Grand National Assembly (600)",
+        "control": "AKP–MHP majority",
+        "detail": "Opposition in flux after a court removed CHP leader Özgür Özel in May 2026, which split the main opposition party. Polls now include a new opposition party (\"Yeni Parti\"). Current seat counts by party are not confirmed. The 2023 election result was AKP 268, CHP 169, DEM (then YSGP) 61, MHP 50, İYİ 43."
+      }
     ],
-    "synopsis": "Erdoğan's government faces a resurgent CHP opposition whose leading figure, Istanbul mayor Ekrem İmamoğlu, has been jailed since March 2025. A peace process with the PKK is under way.",
-    "policies": ["Disarmament process with the PKK", "Disinflation programme", "Active regional diplomacy (Syria, Ukraine, Gaza)"],
-    "challenges": ["High inflation", "Crackdown on opposition and protests", "Constitutional term limits for Erdoğan"],
-    "lastVerified": "2026-10-25"
+    "judiciary": "Constitutional Court and Court of Cassation; judiciary widely seen as politicised, including court rulings on the CHP's leadership and prosecutions of opposition mayors.",
+    "elections": [
+      {
+        "name": "Presidential & parliamentary elections",
+        "date": "2023-05-28",
+        "status": "held",
+        "note": "Erdoğan re-elected in the run-off against Kemal Kılıçdaroğlu. In the parliamentary election (14 May) the AKP–MHP People's Alliance kept its majority."
+      },
+      {
+        "name": "Presidential & parliamentary elections",
+        "date": "2028-05",
+        "status": "upcoming",
+        "note": "Scheduled for May 2028; could be brought forward by a parliamentary vote."
+      }
+    ],
+    "synopsis": "President Erdoğan and the AKP–MHP alliance govern while the opposition is under pressure. Istanbul mayor Ekrem İmamoğlu has been jailed since March 2025, and in 2026 a court removed CHP leader Özgür Özel, splitting the main opposition party. A peace process with the PKK continues: in August 2026 parliament passed a conditional pardon-like law for militants.",
+    "policies": [
+      "PKK disarmament and peace process, including the August 2026 conditional pardon law",
+      "Disinflation programme (annual inflation 29.77% in October 2026)",
+      "Active regional diplomacy (Syria, Ukraine, Gaza), including a hard line on Israel",
+      "Large infrastructure projects such as Kanal Istanbul"
+    ],
+    "challenges": [
+      "Inflation still near 30% and cost-of-living pressures",
+      "Prosecutions of opposition figures and protesters, and the court-driven crisis in the CHP",
+      "Constitutional term limits for Erdoğan and talk of early elections or a new constitution",
+      "Carrying out the PKK peace process and Kurdish integration in Syria"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Erdoğan remains president; parliament approved the conditional pardon-like bill for PKK militants on 10 August 2026 (AP/NPR); annual inflation was 29.77% in October 2026 (TurkStat via QNA and Daily Sabah); a court removed Özgür Özel as CHP leader in May 2026 and his faction sought an extraordinary convention (Hürriyet Daily News). Not confirmed because the search limit was reached: who leads the CHP now (Kılıçdaroğlu was reported back after the ruling); details of the new opposition party ('Yeni Parti'/YEP) that appears in polls; current seat counts by party; the status of İmamoğlu's trial; and whether Cevdet Yılmaz is still VP. Leader is unchanged as headOfState because power has not moved."
   },
   {
-    "iso3": "GEO", "iso2": "ge", "numeric": "268", "name": "Georgia", "region": "Europe (transcontinental)",
-    "system": "Unitary parliamentary republic", "systemType": "parliamentary-republic", "status": "stable",
+    "iso3": "GEO",
+    "iso2": "ge",
+    "numeric": "268",
+    "name": "Georgia",
+    "region": "Europe (transcontinental)",
+    "system": "Unitary parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Mikheil Kavelashvili", "title": "President (legitimacy disputed by opposition)", "party": "Georgian Dream", "since": "2024-12-29" },
-      "headOfGovernment": { "name": "Irakli Kobakhidze", "title": "Prime Minister", "party": "Georgian Dream", "since": "2024-02-08" },
-      "governingParties": ["Georgian Dream"]
+      "headOfState": {
+        "name": "Mikheil Kavelashvili",
+        "title": "President (legitimacy disputed by opposition)",
+        "party": "Georgian Dream",
+        "since": "2024-12-29"
+      },
+      "headOfGovernment": {
+        "name": "Irakli Kobakhidze",
+        "title": "Prime Minister",
+        "party": "Georgian Dream",
+        "since": "2024-02-08"
+      },
+      "governingParties": [
+        "Georgian Dream"
+      ]
     },
-    "legislature": [{ "name": "Parliament (150)", "control": "Georgian Dream majority", "detail": "Main opposition boycotting; several opposition parties face ban proceedings." }],
-    "judiciary": "Constitutional Court; judiciary considered captured by ruling party.",
-    "elections": [
-      { "name": "Parliamentary election", "date": "2024-10-26", "status": "held", "note": "Disputed; triggered mass protests." },
-      { "name": "Parliamentary election", "date": "2028-10", "status": "upcoming" }
+    "legislature": [
+      {
+        "name": "Parliament (150)",
+        "control": "Georgian Dream majority",
+        "detail": "Georgian Dream won 89 of 150 seats in 2024. Most opposition blocs boycott parliament, and For Georgia is the only opposition party still represented. In March 2026 nine opposition parties formed the Opposition Alliance, which refuses to recognise the government."
+      }
     ],
-    "synopsis": "Georgian Dream, founded by billionaire Bidzina Ivanishvili, has frozen EU accession and cracked down on protest and civil society.",
-    "policies": ["Suspension of EU accession talks", "Foreign agents and media laws", "Rapprochement with Russia and China"],
-    "challenges": ["Daily protests and arrests", "Western sanctions on officials", "Democratic backsliding"],
-    "lastVerified": "2026-10-25"
+    "judiciary": "Constitutional Court; critics regard the judiciary as captured by the ruling party. Since 21 October 2026 the Court has been hearing Georgian Dream's lawsuit to ban five opposition parties and alliances. Hearings resumed on 1 December 2026 and no ruling has been issued.",
+    "elections": [
+      {
+        "name": "Parliamentary election",
+        "date": "2024-10-26",
+        "status": "held",
+        "note": "Georgian Dream declared the winner with 89 of 150 seats. The opposition alleged fraud and the result triggered mass protests that are still going on. All four opposition blocs that passed the 5% threshold boycotted parliament."
+      },
+      {
+        "name": "Parliamentary election",
+        "date": "2028-10",
+        "status": "upcoming"
+      },
+      {
+        "name": "Presidential election (indirect, electoral college)",
+        "date": "2029",
+        "status": "upcoming",
+        "note": "Expected when the current five-year presidential term ends; date not yet set."
+      }
+    ],
+    "synopsis": "Georgian Dream, founded by billionaire Bidzina Ivanishvili, has governed since 2012. It kept power in the disputed 2024 election and then froze EU accession talks. Pro-European protests have gone on for more than two years, and the ruling party has asked the Constitutional Court to ban the main pro-Western opposition parties.",
+    "policies": [
+      "Suspension of EU accession talks until 2028",
+      "Foreign agents, media and NGO funding laws",
+      "Constitutional lawsuit to ban five opposition parties",
+      "Rapprochement with Russia and China"
+    ],
+    "challenges": [
+      "Ongoing protests and arrests of protesters and opposition figures",
+      "Western sanctions on officials, including Ivanishvili and Kobakhidze",
+      "Strained relations with the EU over democratic backsliding",
+      "Opposition boycott and contested legitimacy of institutions"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Kobakhidze is still Prime Minister, Kavelashvili is still President, and the Constitutional Court ban case is still pending with hearings resumed on 1 December 2026. Also confirmed: the Opposition Alliance formed in March 2026, For Georgia is the only opposition party left in parliament, and protests marked their second anniversary on 28 November 2026. Not checked because the search limit was reached: current seat numbers after MPs' mandates were ended, the exact date of the 2028 parliamentary election, and whether the EU has suspended visa-free travel. The 2029 presidential entry assumes the term runs five years from December 2024. The 4 October 2025 local elections are left out because they were not national elections."
   },
   {
-    "iso3": "ARM", "iso2": "am", "numeric": "051", "name": "Armenia", "region": "Europe (transcontinental)",
-    "system": "Unitary parliamentary republic", "systemType": "parliamentary-republic", "status": "stable",
+    "iso3": "ARM",
+    "iso2": "am",
+    "numeric": "051",
+    "name": "Armenia",
+    "region": "Europe (transcontinental)",
+    "system": "Unitary parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Vahagn Khachaturyan", "title": "President", "since": "2022-03-13" },
-      "headOfGovernment": { "name": "Nikol Pashinyan", "title": "Prime Minister", "party": "Civil Contract", "since": "2018" },
-      "governingParties": ["Civil Contract"]
+      "headOfState": {
+        "name": "Vahagn Khachaturyan",
+        "title": "President",
+        "since": "2022-03-13"
+      },
+      "headOfGovernment": {
+        "name": "Nikol Pashinyan",
+        "title": "Prime Minister",
+        "party": "Civil Contract",
+        "since": "2018"
+      },
+      "governingParties": [
+        "Civil Contract"
+      ]
     },
-    "legislature": [{ "name": "National Assembly (105)", "control": "Civil Contract majority", "detail": "June 2026: Civil Contract ~49.8%; Strong Armenia (Karapetyan) and Armenia Alliance (Kocharyan) in opposition." }],
+    "legislature": [
+      {
+        "name": "National Assembly (105)",
+        "control": "Civil Contract majority (64 of 105)",
+        "detail": "June 2026 election, final CEC results: Civil Contract 64 seats (about 49-50% of the vote); Strong Armenia (Samvel Karapetyan) 29; Armenia Alliance (Robert Kocharyan) 12. Prosperous Armenia did not reach the 4% threshold. Speaker: Ruben Rubinyan (Civil Contract) since 2026-08-03."
+      }
+    ],
     "judiciary": "Constitutional Court.",
     "elections": [
-      { "name": "Parliamentary election", "date": "2026-06-07", "status": "held", "note": "Opposition contested results." },
-      { "name": "Parliamentary election", "date": "2031", "status": "upcoming" }
+      {
+        "name": "Parliamentary election",
+        "date": "2026-06-07",
+        "status": "held",
+        "note": "Civil Contract won a majority with 64 of 105 seats; Strong Armenia took 29 and Armenia Alliance 12. The CEC confirmed the final results on 14 June after recounts. The opposition disputed the results and called for a new vote. The new National Assembly first met on 2 August, and Pashinyan was reappointed prime minister the same day."
+      },
+      {
+        "name": "Parliamentary election",
+        "date": "2031",
+        "status": "upcoming"
+      }
     ],
-    "synopsis": "Pashinyan won a renewed majority in June 2026, framing it as a mandate for peace with Azerbaijan and distancing Armenia from Moscow.",
-    "policies": ["Peace treaty with Azerbaijan (Aug 2025 Washington framework, TRIPP corridor)", "New constitution (required by Baku for treaty signing)", "Westward pivot and EU aspirations"],
-    "challenges": ["Constitutional referendum", "Russian influence and pro-Russian opposition", "Tensions with the Armenian Apostolic Church"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "Nikol Pashinyan's Civil Contract kept its parliamentary majority in the June 2026 election, winning 64 of 105 seats ahead of the Russia-friendly opposition blocs Strong Armenia and Armenia Alliance. President Khachaturyan reappointed Pashinyan as prime minister in August 2026. His government is pursuing a peace settlement with Azerbaijan, a new constitution and reduced reliance on Russia.",
+    "policies": [
+      "Peace treaty with Azerbaijan (Aug 2025 Washington framework, TRIPP transit corridor)",
+      "New constitution: government draft published 23 Nov 2026 (Azerbaijan wants a new constitution before it signs the treaty)",
+      "Distancing from Russia; Pashinyan said in Nov 2026 that Armenia sees no need for a Russian military base",
+      "Westward pivot and EU aspirations"
+    ],
+    "challenges": [
+      "Holding and winning a constitutional referendum; the opposition rejects the draft",
+      "Russian influence and pro-Russian opposition (Strong Armenia, Armenia Alliance)",
+      "Opposition disputes over the 2026 election results",
+      "Tensions with the Armenian Apostolic Church"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: June 2026 results and seat counts (CEC final results reported by CivilNet, JAMnews and news.am), Pashinyan reappointed on 2026-08-02, Rubinyan elected speaker on 2026-08-03, draft constitution published on 2026-11-23. Sources differ slightly on Civil Contract's vote share (49.3%-49.9%). I hit a search limit, so I could not confirm: whether the peace treaty has been signed, a date for the constitutional referendum, the current state of church-government tensions, or Constitutional Court details. Those items are unchanged. Khachaturyan is confirmed as president only as of August 2026. Pashinyan's 'since' stays at 2018 because his tenure has been continuous."
   },
   {
-    "iso3": "AZE", "iso2": "az", "numeric": "031", "name": "Azerbaijan", "region": "Europe (transcontinental)",
-    "system": "Unitary presidential republic (authoritarian)", "systemType": "presidential", "status": "stable",
+    "iso3": "AZE",
+    "iso2": "az",
+    "numeric": "031",
+    "name": "Azerbaijan",
+    "region": "Europe (transcontinental)",
+    "system": "Unitary presidential republic (authoritarian)",
+    "systemType": "presidential",
+    "status": "stable",
     "executive": {
       "leader": "headOfState",
-      "headOfState": { "name": "Ilham Aliyev", "title": "President (VP: Mehriban Aliyeva)", "party": "New Azerbaijan Party (YAP)", "since": "2003" },
-      "headOfGovernment": { "name": "Ali Asadov", "title": "Prime Minister", "party": "YAP", "since": "2019" },
-      "governingParties": ["New Azerbaijan Party"]
+      "headOfState": {
+        "name": "Ilham Aliyev",
+        "title": "President (First VP: Mehriban Aliyeva)",
+        "party": "New Azerbaijan Party (YAP)",
+        "since": "2003"
+      },
+      "headOfGovernment": {
+        "name": "Ali Asadov",
+        "title": "Prime Minister",
+        "party": "YAP",
+        "since": "2019-10-08"
+      },
+      "governingParties": [
+        "New Azerbaijan Party"
+      ]
     },
-    "legislature": [{ "name": "National Assembly (125)", "control": "YAP and pro-government independents" }],
+    "legislature": [
+      {
+        "name": "National Assembly (Milli Majlis, 125)",
+        "control": "YAP and pro-government independents",
+        "detail": "YAP won 68 of 125 seats in the September 2024 snap election. Most of the remaining seats are held by pro-government independents and small allied parties. Speaker: Sahiba Gafarova (YAP)."
+      }
+    ],
     "judiciary": "Constitutional Court; courts controlled by executive.",
     "elections": [
-      { "name": "Presidential election", "date": "2024-02-07", "status": "held" },
-      { "name": "Parliamentary election", "date": "2024-09-01", "status": "held" },
-      { "name": "Presidential election", "date": "2031", "status": "upcoming" }
+      {
+        "name": "Presidential election",
+        "date": "2024-02-07",
+        "status": "held",
+        "note": "Snap election. Ilham Aliyev re-elected for a seven-year term with about 92% of the vote. Main opposition parties boycotted."
+      },
+      {
+        "name": "Parliamentary election",
+        "date": "2024-09-01",
+        "status": "held",
+        "note": "Snap election. YAP kept its absolute majority with 68 of 125 seats; most other seats went to pro-government independents."
+      },
+      {
+        "name": "Parliamentary election",
+        "date": "2029",
+        "status": "upcoming",
+        "note": "Due by the end of the five-year term of the 7th convocation, elected in September 2024."
+      },
+      {
+        "name": "Presidential election",
+        "date": "2031",
+        "status": "upcoming"
+      }
     ],
-    "synopsis": "Aliyev, having retaken Karabakh in 2023, is negotiating a peace treaty with Armenia while strengthening ties with the US and Turkey and clashing with Russia.",
-    "policies": ["Peace treaty and transit corridor with Armenia", "Gas exports to Europe", "Reconstruction of Karabakh"],
-    "challenges": ["Repression of media and opposition", "Strained relations with Russia", "Oil and gas dependence"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "President Ilham Aliyev, in power since 2003, dominates a centralised political system. Prime Minister Ali Asadov runs the cabinet day to day. After retaking Karabakh in 2023, Azerbaijan initialled a US-brokered peace agreement with Armenia in August 2025, but it has not yet been signed. Baku wants Armenia to change its constitution first. Meanwhile, Azerbaijan is building closer ties with the US and Turkey and managing tense but ongoing relations with Russia.",
+    "policies": [
+      "Signing of a peace treaty with Armenia and normalisation of relations",
+      "Development of the US-backed transit route through Armenia's Syunik region (TRIPP) and other regional transport corridors",
+      "Gas exports to Europe via the Southern Gas Corridor",
+      "Reconstruction and resettlement of Karabakh and East Zangezur"
+    ],
+    "challenges": [
+      "Repression of independent media, civil society and opposition",
+      "Peace treaty depends on a constitutional change in Armenia",
+      "Strained relations with Russia",
+      "Heavy reliance on oil and gas"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Ilham Aliyev is still president, and Ali Asadov is still prime minister according to reporting from late 2026, with no cabinet reshuffle reported. The peace treaty with Armenia had still not been signed as of late October and November 2026; Armenia says signing will follow its constitutional referendum. Results of the 2024 elections were checked (YAP won 68 seats). The next parliamentary election is listed as 2029, based on the five-year term from September 2024. I could not confirm an exact date, and one reference source lists 2028, so this needs rechecking. The search limit stopped further checks on the latest media and opposition cases and on the details of the transit route project; that wording is kept or generalised from earlier records."
   }
 ]

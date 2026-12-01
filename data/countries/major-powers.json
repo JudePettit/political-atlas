@@ -1,117 +1,356 @@
 [
   {
-    "iso3": "RUS", "iso2": "ru", "numeric": "643", "name": "Russia", "region": "Europe (transcontinental)",
-    "system": "Federal semi-presidential republic (dominant-party, highly centralised presidency)", "systemType": "semi-presidential", "status": "stable",
+    "iso3": "RUS",
+    "iso2": "ru",
+    "numeric": "643",
+    "name": "Russia",
+    "region": "Europe (transcontinental)",
+    "system": "Federal semi-presidential republic (dominant-party, highly centralised presidency)",
+    "systemType": "semi-presidential",
+    "status": "stable",
     "executive": {
       "leader": "headOfState",
-      "headOfState": { "name": "Vladimir Putin", "title": "President", "party": "Independent (backed by United Russia)", "since": "2012 (also 2000–2008)" },
-      "headOfGovernment": { "name": "Mikhail Mishustin", "title": "Prime Minister", "party": "Independent", "since": "2020" },
-      "governingParties": ["United Russia"]
+      "headOfState": {
+        "name": "Vladimir Putin",
+        "title": "President",
+        "party": "Independent (backed by United Russia)",
+        "since": "2012 (also 2000–2008)"
+      },
+      "headOfGovernment": {
+        "name": "Mikhail Mishustin",
+        "title": "Prime Minister",
+        "party": "Independent",
+        "since": "2020"
+      },
+      "governingParties": [
+        "United Russia"
+      ]
     },
     "legislature": [
-      { "name": "State Duma (lower house, 450)", "control": "United Russia supermajority", "detail": "United Russia 349 seats after Sept 2026 election; CPRF 37, LDPR 23, New People 19, A Just Russia 17." },
-      { "name": "Federation Council (upper house)", "control": "Pro-Kremlin", "detail": "Appointed by regional authorities; chaired by Valentina Matviyenko." }
+      {
+        "name": "State Duma (lower house, 450)",
+        "control": "United Russia supermajority",
+        "detail": "9th Duma (2026–2031): United Russia 349 seats after the September 2026 election; CPRF 37, LDPR 23, New People 19, A Just Russia 17, Rodina 1. Speaker Vyacheslav Volodin (United Russia) was re-elected on 30 Sept 2026 for a third term."
+      },
+      {
+        "name": "Federation Council (upper house)",
+        "control": "Pro-Kremlin",
+        "detail": "Members are appointed by regional authorities. Chaired by Valentina Matviyenko since 2011."
+      }
     ],
     "judiciary": "Constitutional Court and Supreme Court; judicial appointments controlled by the presidency and widely regarded as lacking independence.",
     "elections": [
-      { "name": "Presidential election", "date": "2024-03-17", "status": "held", "note": "Putin re-elected with ~87% (official)." },
-      { "name": "State Duma election", "date": "2026-09-20", "status": "held", "note": "Held 18–20 Sept; United Russia won a record 349 seats. No OSCE observers invited." },
-      { "name": "Presidential election", "date": "2030-03", "status": "upcoming" }
+      {
+        "name": "Presidential election",
+        "date": "2024-03-17",
+        "status": "held",
+        "note": "Putin re-elected with ~87% (official)."
+      },
+      {
+        "name": "State Duma election",
+        "date": "2026-09-20",
+        "status": "held",
+        "note": "Held 18–20 Sept; final results announced 25 Sept. United Russia won a record 349 of 450 seats with about 58% of the party-list vote; official turnout was about 59.6%. Independent analysts called the result and turnout implausibly high and the election the least competitive in modern Russia. No OSCE observers invited."
+      },
+      {
+        "name": "Presidential election",
+        "date": "2030-03",
+        "status": "upcoming"
+      }
     ],
-    "synopsis": "Power is concentrated in the presidency, with United Russia dominating parliament and organised opposition largely suppressed. Policy is centred on the war in Ukraine, a war-oriented economy and confrontation with the West.",
-    "policies": ["Continuation of the war in Ukraine and negotiation on Russian terms", "Military-industrial expansion and high defence spending", "Pivot of trade and energy exports toward China, India and the Global South", "Tight control of media, internet and civil society"],
-    "challenges": ["Western sanctions and lower energy revenues", "Inflation, high interest rates and labour shortages", "Casualties and demographic decline", "Long-term succession question"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "Power is concentrated in the presidency. United Russia strengthened its constitutional majority in the September 2026 Duma election, and organised opposition is largely suppressed. Policy centres on the war in Ukraine, a war-oriented economy and confrontation with the West.",
+    "policies": [
+      "Continuation of the war in Ukraine alongside negotiations (including trilateral talks) on Russian terms",
+      "Military-industrial expansion and high defence spending",
+      "Pivot of trade and energy exports toward China, India and the Global South",
+      "Tight control of media, internet and civil society"
+    ],
+    "challenges": [
+      "Western sanctions and lower energy revenues",
+      "Inflation, high interest rates and labour shortages",
+      "Casualties and demographic decline",
+      "Long-term succession question"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Putin as president, Mishustin as PM (government activity to 30 Nov 2026), Duma results (CEC figures as reported by Meduza and the Moscow Times), Volodin re-elected speaker, Matviyenko still chairing the Federation Council. The parties listed hold 446 seats; I could not confirm how the other 4 Duma seats are split (likely independents or vacancies). Economic challenges (inflation, interest rates, energy revenues) and the details of the Ukraine negotiations were not re-checked against new sources this cycle because the search limit was reached. They are kept as they were. Leader is still headOfState: the president directs the government."
   },
   {
-    "iso3": "CHN", "iso2": "cn", "numeric": "156", "name": "China", "region": "Asia",
-    "system": "Unitary one-party socialist republic led by the Chinese Communist Party", "systemType": "one-party", "status": "stable",
+    "iso3": "CHN",
+    "iso2": "cn",
+    "numeric": "156",
+    "name": "China",
+    "region": "Asia",
+    "system": "Unitary one-party socialist republic led by the Chinese Communist Party",
+    "systemType": "one-party",
+    "status": "stable",
     "executive": {
       "leader": "headOfState",
-      "headOfState": { "name": "Xi Jinping", "title": "President; CCP General Secretary; CMC Chairman", "party": "Chinese Communist Party", "since": "2012 (party) / 2013 (state)" },
-      "headOfGovernment": { "name": "Li Qiang", "title": "Premier of the State Council", "party": "Chinese Communist Party", "since": "2023" },
-      "governingParties": ["Chinese Communist Party (with eight subordinate 'democratic parties')"]
+      "headOfState": {
+        "name": "Xi Jinping",
+        "title": "President; CCP General Secretary; CMC Chairman",
+        "party": "Chinese Communist Party",
+        "since": "2012 (party) / 2013 (state)"
+      },
+      "headOfGovernment": {
+        "name": "Li Qiang",
+        "title": "Premier of the State Council",
+        "party": "Chinese Communist Party",
+        "since": "2023"
+      },
+      "governingParties": [
+        "Chinese Communist Party (with eight subordinate 'democratic parties')"
+      ]
     },
     "legislature": [
-      { "name": "National People's Congress (~2,900)", "control": "Chinese Communist Party", "detail": "Meets annually each March; Standing Committee chaired by Zhao Leji." }
+      {
+        "name": "National People's Congress (~2,850)",
+        "control": "Chinese Communist Party",
+        "detail": "Meets once a year in March. Its Standing Committee is chaired by Zhao Leji. The March 2026 session approved the 15th Five-Year Plan (2026–2030). In August 2026 the Standing Committee removed Zhang Youxia as vice chairman of the state Central Military Commission."
+      }
     ],
     "judiciary": "Supreme People's Court; courts operate under Party leadership via the Central Political and Legal Affairs Commission.",
     "elections": [
-      { "name": "20th Party Congress", "date": "2022-10", "status": "held", "note": "Xi secured a third term as General Secretary." },
-      { "name": "21st Party Congress", "date": "2027", "status": "upcoming", "note": "Expected autumn 2027; leadership reshuffle and Xi's possible fourth term." }
+      {
+        "name": "20th Party Congress",
+        "date": "2022-10",
+        "status": "held",
+        "note": "Xi secured a third term as General Secretary. The 20th Central Committee's fifth plenum met on 26–29 October 2026 and adopted a resolution on 'full and rigorous Party self-governance'. Observers described it as preparing for the 2027 leadership reshuffle."
+      },
+      {
+        "name": "21st Party Congress",
+        "date": "2027",
+        "status": "upcoming",
+        "note": "Expected in autumn 2027, with a leadership reshuffle and a possible fourth term for Xi. No exact date has been announced."
+      }
     ],
-    "synopsis": "Xi Jinping has consolidated power to a degree unseen since Mao, with the Party firmly over state institutions. Priorities include technological self-reliance, national security and managing a slowing economy under the 15th Five-Year Plan (2026–2030).",
-    "policies": ["15th Five-Year Plan: advanced manufacturing, AI and semiconductor self-sufficiency", "Boosting domestic consumption amid deflationary pressure", "Assertive posture on Taiwan and the South China Sea", "Anti-corruption campaigns, including within the military"],
-    "challenges": ["Property-sector slump and local-government debt", "US export controls and trade tensions", "Ageing and shrinking population", "Youth unemployment"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "Xi Jinping has consolidated power to a degree unseen since Mao, with the Party firmly over state institutions and a continuing purge of the military's top ranks. Priorities under the 15th Five-Year Plan (2026–2030), approved in March 2026, include technological self-reliance, national security and supporting a slowing economy. Exports have been strong while domestic demand stays weak.",
+    "policies": [
+      "15th Five-Year Plan: advanced manufacturing, AI and semiconductor self-sufficiency",
+      "Stimulus to boost domestic consumption and investment amid weak demand",
+      "Assertive posture on Taiwan and the South China Sea",
+      "Party-discipline and anti-corruption campaigns, including removal of top Central Military Commission generals",
+      "Active summit diplomacy, including hosting the November 2026 APEC leaders' meeting in Shenzhen"
+    ],
+    "challenges": [
+      "Weak domestic demand, with low consumer inflation and slowing retail sales and investment",
+      "Property-sector slump and local-government debt",
+      "US export controls on advanced chips and trade tensions",
+      "Ageing and shrinking population",
+      "Youth unemployment"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Xi Jinping (attended the APEC summit in Shenzhen, 18–19 Nov 2026); Li Qiang as Premier (Thailand and China-ASEAN visits, Nov 2026); Zhao Leji as NPC Standing Committee chair; the 15th Five-Year Plan approved on 12 Mar 2026; the fifth plenum held 26–29 Oct 2026; Zhang Youxia removed from his Central Military Commission posts in 2026. Changed 'deflationary pressure' to 'weak domestic demand' because October 2026 data showed consumer prices up 0.7% and factory-gate prices up 5.7% year on year. Changed the NPC size to ~2,850 to match a reference count of 2,847 deputies. No change to executive.leader. Not checked this cycle, so kept as before: the current state of the property and local-debt problems, youth unemployment figures, and an exact date for the 21st Party Congress."
   },
   {
-    "iso3": "JPN", "iso2": "jp", "numeric": "392", "name": "Japan", "region": "Asia",
-    "system": "Unitary parliamentary constitutional monarchy", "systemType": "parliamentary-monarchy", "status": "stable",
+    "iso3": "JPN",
+    "iso2": "jp",
+    "numeric": "392",
+    "name": "Japan",
+    "region": "Asia",
+    "system": "Unitary parliamentary constitutional monarchy",
+    "systemType": "parliamentary-monarchy",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Naruhito", "title": "Emperor", "since": "2019" },
-      "headOfGovernment": { "name": "Sanae Takaichi", "title": "Prime Minister", "party": "Liberal Democratic Party (LDP)", "since": "2025-10-21" },
-      "governingParties": ["LDP", "Japan Innovation Party (Ishin)"]
+      "headOfState": {
+        "name": "Naruhito",
+        "title": "Emperor",
+        "since": "2019"
+      },
+      "headOfGovernment": {
+        "name": "Sanae Takaichi",
+        "title": "Prime Minister",
+        "party": "Liberal Democratic Party (LDP)",
+        "since": "2025-10-21"
+      },
+      "governingParties": [
+        "LDP",
+        "Japan Innovation Party (Ishin)"
+      ]
     },
     "legislature": [
-      { "name": "House of Representatives (465)", "control": "LDP supermajority", "detail": "LDP won ~315 seats in the Feb 2026 snap election, a record; with Ishin (36) the bloc holds ~351." },
-      { "name": "House of Councillors (248)", "control": "No government majority", "detail": "LDP lacks an upper-house majority, limiting but not blocking legislation." }
+      {
+        "name": "House of Representatives (465)",
+        "control": "LDP supermajority",
+        "detail": "LDP won 316 seats in the 8 Feb 2026 snap election, a record and more than two-thirds on its own; with Ishin (36) the coalition holds 352."
+      },
+      {
+        "name": "House of Councillors (248)",
+        "control": "No government majority",
+        "detail": "The LDP–Ishin coalition lacks an upper-house majority and is well short of the two-thirds needed to initiate constitutional amendments."
+      }
     ],
     "judiciary": "Independent Supreme Court; justices appointed by the Cabinet and subject to popular review.",
     "elections": [
-      { "name": "House of Representatives snap election", "date": "2026-02-08", "status": "held", "note": "LDP landslide — two-thirds majority." },
-      { "name": "LDP leadership election", "date": "2027-09", "status": "upcoming" },
-      { "name": "House of Councillors election", "date": "2028-07", "status": "upcoming" }
+      {
+        "name": "House of Representatives snap election",
+        "date": "2026-02-08",
+        "status": "held",
+        "note": "LDP landslide: 316 of 465 seats (two-thirds majority alone); coalition partner Ishin 36. Takaichi re-elected PM by the Diet on 18 Feb 2026, forming her second cabinet."
+      },
+      {
+        "name": "LDP leadership election",
+        "date": "2027-09",
+        "status": "upcoming"
+      },
+      {
+        "name": "House of Councillors election",
+        "date": "2028-07",
+        "status": "upcoming"
+      },
+      {
+        "name": "House of Representatives general election",
+        "date": "2030-02",
+        "status": "upcoming",
+        "note": "Due by 8 February 2030 unless the house is dissolved earlier."
+      }
     ],
-    "synopsis": "Japan's first female prime minister leads a conservative LDP government strengthened by a landslide in February 2026. Her agenda centres on economic security, defence build-up and fiscal stimulus.",
-    "policies": ["Defence spending increase and security cooperation with the US", "Economic security and strategic industries (chips, AI)", "Fiscal stimulus and cost-of-living measures", "Debate on constitutional revision"],
-    "challenges": ["Rising cost of living and weak yen", "Tense relations with China", "Ageing population and labour shortages", "Upper-house minority"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "Japan's first female prime minister, Sanae Takaichi, leads a conservative LDP–Ishin coalition that won a record lower-house landslide in February 2026. Ishin joined the cabinet in a September 2026 reshuffle. Her agenda centres on defence build-up, economic security and expansionary fiscal policy, though the coalition still lacks an upper-house majority.",
+    "policies": [
+      "Defence build-up, revision of national security strategy documents and close alliance with the US",
+      "Economic security and strategic industries (chips, AI)",
+      "'Responsible, proactive' fiscal policy, including a temporary consumption-tax cut on food and household payouts",
+      "Debate on constitutional revision and Diet seat reduction sought by Ishin"
+    ],
+    "challenges": [
+      "Rising cost of living and concerns over financing tax cuts",
+      "Tense relations with China and chilled ties with Russia",
+      "Ageing population and labour shortages",
+      "Upper-house minority and cabinet approval below earlier highs"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Takaichi still PM (second cabinet formed 18 Feb 2026), LDP 316 / Ishin 36 / coalition 352 seats, and Ishin entering the cabinet in the 17 Sep 2026 reshuffle. Not independently re-confirmed because the search limit was reached: (1) whether the coalition lacks a simple majority in the House of Councillors (sources confirm only that it is short of two-thirds; existing value kept); (2) the September 2027 LDP leadership election date (kept on the basis that Takaichi is serving out Ishiba's term)."
   },
   {
-    "iso3": "ISR", "iso2": "il", "numeric": "376", "name": "Israel", "region": "Middle East",
-    "system": "Unitary parliamentary republic", "systemType": "parliamentary-republic", "status": "in-flux",
+    "iso3": "ISR",
+    "iso2": "il",
+    "numeric": "376",
+    "name": "Israel",
+    "region": "Middle East",
+    "system": "Unitary parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "in-flux",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Isaac Herzog", "title": "President", "since": "2021" },
-      "headOfGovernment": { "name": "Benjamin Netanyahu", "title": "Prime Minister (caretaker)", "party": "Likud", "since": "2022-12" },
-      "governingParties": ["Likud", "Shas", "Religious Zionism", "Otzma Yehudit", "others (caretaker coalition)"]
+      "headOfState": {
+        "name": "Isaac Herzog",
+        "title": "President",
+        "since": "2021"
+      },
+      "headOfGovernment": {
+        "name": "Benjamin Netanyahu",
+        "title": "Prime Minister (caretaker)",
+        "party": "Likud",
+        "since": "2022-12"
+      },
+      "governingParties": [
+        "Likud",
+        "Shas",
+        "Religious Zionism",
+        "Otzma Yehudit",
+        "others (caretaker coalition)"
+      ]
     },
     "legislature": [
-      { "name": "Knesset (120)", "control": "Elected 27 Oct 2026; no bloc has a majority. On 8 Nov President Herzog tasked Gadi Eisenkot (Yashar!), recommended by 67 MKs against 46 for Netanyahu, with forming a government; his deadline is 6 Dec 2026, which can be extended by up to 14 days.", "detail": "Likud 27, Yashar! (Gadi Eisenkot) 21, B'Yachad (Naftali Bennett) 12, Joint List 11, the Democrats 8, Ra'am 8, Yisrael Beiteinu 7, United Torah Judaism 7, Otzma Yehudit 7, Shas 6, Religious Zionism 6. Netanyahu's outgoing bloc has 53 seats, the opposition 48 and the Arab parties 19; 61 are needed." }
+      {
+        "name": "Knesset (120)",
+        "control": "Elected 27 Oct 2026 and sworn in on 10 Nov; no bloc has a majority. On 8 Nov President Herzog tasked Gadi Eisenkot (Yashar!), recommended by 67 MKs against 46 for Netanyahu, with forming a government. His deadline is 6 Dec 2026, and the President can extend it by up to 14 days, to 20 Dec. Eisenkot has signed coalition agreements with Yisrael Beiteinu and the Democrats (36 seats with Yashar!), but not yet with B'Yachad or UTJ.",
+        "detail": "Likud 27, Yashar! (Gadi Eisenkot) 21, B'Yachad (Naftali Bennett) 12, Joint List 11, the Democrats 8, Ra'am 8, Yisrael Beiteinu 7, United Torah Judaism 7, Otzma Yehudit 7, Shas 6, Religious Zionism 6. Netanyahu's outgoing bloc has 53 seats, the opposition 48 and the Arab parties 19; 61 are needed."
+      }
     ],
-    "judiciary": "Supreme Court with strong judicial review; the government's judicial overhaul remains a central political fault line.",
+    "judiciary": "Supreme Court with strong judicial review; the government's judicial overhaul remains a central political fault line, and the Yashar!–Democrats coalition deal commits to repealing it in full.",
     "elections": [
-      { "name": "Knesset election", "date": "2022-11-01", "status": "held" },
-      { "name": "Knesset election", "date": "2026-10-27", "status": "held", "note": "Likud came first with 27 of 120 seats, but no bloc reached the 61 needed: Netanyahu's bloc 53, the opposition 48, the Arab parties 19. On 8 Nov President Herzog tasked Gadi Eisenkot (Yashar!), recommended by 67 MKs against 46 for Netanyahu, with forming a government; his deadline is 6 Dec 2026, which can be extended by up to 14 days." },
-      { "name": "Knesset election", "date": "2030", "status": "upcoming", "note": "Due by late 2030; sooner if no government can be formed." }
+      {
+        "name": "Knesset election",
+        "date": "2022-11-01",
+        "status": "held"
+      },
+      {
+        "name": "Knesset election",
+        "date": "2026-10-27",
+        "status": "held",
+        "note": "Likud came first with 27 of 120 seats, but no bloc reached the 61 needed: Netanyahu's bloc 53, the opposition 48, the Arab parties 19. On 8 Nov President Herzog tasked Gadi Eisenkot (Yashar!), recommended by 67 MKs against 46 for Netanyahu, with forming a government. His deadline is 6 Dec 2026, extendable by up to 14 days to 20 Dec."
+      },
+      {
+        "name": "Knesset election",
+        "date": "2030",
+        "status": "upcoming",
+        "note": "Due by late 2030; sooner if no government can be formed."
+      }
     ],
-    "synopsis": "Netanyahu's Likud came first in the 27 October 2026 election with 27 seats, but his right-wing and religious bloc won 53 of 120, eight short of a majority, and Gadi Eisenkot's Yashar! came second with 21. President Herzog tasked Eisenkot with forming a government on 8 November after 67 MKs recommended him; on 24 November his party announced a first coalition agreement, with Yisrael Beiteinu, and on 26 November it agreed the terms of a second, with Yair Golan's Democrats, to be signed once details are finalised, bringing the three parties to 36 seats; talks with Bennett's B'Yachad, with UTJ and with Likud on a unity government were continuing, while Netanyahu stays on as caretaker Prime Minister.",
-    "policies": ["Security policy toward Gaza, Lebanon and Iran", "Judicial reform", "Expanding normalisation with Arab states", "Ultra-Orthodox military service exemptions"],
-    "challenges": ["Forming a majority government after an inconclusive election", "Post-war Gaza governance and hostage aftermath", "Netanyahu's ongoing corruption trial", "International legal and diplomatic pressure", "Deep domestic polarisation"],
-    "lastVerified": "2026-11-27",
-    "reviewNote": "On 8 Nov 2026 President Herzog tasked Gadi Eisenkot (Yashar!) with forming a government: factions with 67 MKs recommended him, including the Joint List and Ra'am, 46 recommended Netanyahu and United Torah Judaism recommended no one (Anadolu, 7 and 8 Nov; JNS, 8 Nov). His deadline is 6 Dec 2026, extendable by up to 14 days. On 24 Nov Yashar! announced its first coalition agreement, with Yisrael Beiteinu, whose terms were not published (the Times of Israel reports Yashar! saying it was signed, Ynet only that the two leaders agreed to sign); the same day the Democrats suspended their talks with Yashar! over its contacts with Likud, but on 26 Nov the two parties announced in a joint statement that they had agreed the terms of a coalition agreement, still to be signed once remaining details were finalised. The Democrats get four ministries (an expanded national security ministry, labour and welfare, communications, and culture and sport), oversight of social equality, the chair of the Knesset Constitution, Law and Justice Committee and a seat on the Judicial Selection Committee, and the deal commits to repealing the judicial overhaul in full (Times of Israel, 26 Nov; ynet, 26 Nov; France 24, 27 Nov). Yashar!, Yisrael Beiteinu and the Democrats hold 36 seats together; Bennett's B'Yachad (12) had not yet signed. Talks with B'Yachad, with Likud on a unity government (no breakthrough after several rounds) and with UTJ (informal, centred on the conscription of the ultra-Orthodox) were continuing, and Eisenkot was also weighing a minority government (Reuters via Cyprus Mail, 25 Nov; Times of Israel, 25 Nov; Jerusalem Post, 24 Nov). The President's own statement could not be read (gov.il refused the fetch). Map leader stays headOfGovernment: Netanyahu remains caretaker Prime Minister until a new government wins a Knesset confidence vote. Update when a government wins a Knesset confidence vote and is sworn in (headOfGovernment then names its Prime Minister), or when the mandate passes to someone else or lapses."
+    "synopsis": "Netanyahu's Likud came first in the 27 October 2026 election with 27 seats, but his right-wing and religious bloc won only 53 of 120, and President Herzog tasked Gadi Eisenkot of Yashar! (21 seats) with forming a government after 67 MKs recommended him. By the end of November Eisenkot had signed coalition agreements with Yisrael Beiteinu and Yair Golan's Democrats, bringing the three parties to 36 seats. Unity talks with Likud had broken down, talks with Bennett's B'Yachad and with UTJ were continuing without a deal, and Netanyahu remains caretaker Prime Minister ahead of the 6 December deadline.",
+    "policies": [
+      "Security policy toward Gaza, Lebanon and Iran",
+      "Judicial reform and its proposed repeal",
+      "Ultra-Orthodox military service and conscription framework",
+      "Expanding normalisation with Arab states",
+      "Proposed state commission of inquiry into 7 October"
+    ],
+    "challenges": [
+      "Forming a majority government after an inconclusive election",
+      "Post-war Gaza governance and hostage aftermath",
+      "Netanyahu's ongoing corruption trial",
+      "International legal and diplomatic pressure",
+      "Deep domestic polarisation"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Government formation is still under way, so the record stays in-flux. Changes since the last check: (1) Recent reporting (Times of Israel, 29–30 Nov) says Eisenkot has now signed coalition deals with both the Democrats and Yisrael Beiteinu (36 seats with Yashar!). (2) The Eisenkot–Netanyahu unity talks were reported to have collapsed around 29–30 Nov, with no further meetings planned. Eisenkot rejected Netanyahu's rotation offer, which would have let Eisenkot serve as Prime Minister first (Times of Israel; Jerusalem Post, 30 Nov; JTA, 29 Nov). (3) Eisenkot and Bennett met on 29 Nov and made progress but reached no agreement; Bennett reportedly wants a conscription framework and expanded powers as finance minister (Jerusalem Post; Ynet). (4) Yashar! and UTJ were reportedly holding formal talks, but no agreement had been reached (JNS, 25 Nov; JTA, 30 Nov). Reports say both of Eisenkot's routes to a majority without Likud depend on at least one Arab-led party (JTA, 30 Nov). Ynet reported that he aims to announce a breakthrough within 48 hours and to swear in a government on Monday 7 Dec; this is unconfirmed (Reuters explainer, 30 Nov: deals with key partners still outstanding). The search limit was reached before I could check for any developments on 1 Dec itself. The caretaker governingParties list is unchanged from the previous record and was not re-checked. The map leader stays headOfGovernment: Netanyahu remains caretaker Prime Minister until a new government wins a Knesset confidence vote. Update when that happens, or if the mandate is extended past 6 Dec, passes to someone else or lapses."
   },
   {
-    "iso3": "SAU", "iso2": "sa", "numeric": "682", "name": "Saudi Arabia", "region": "Middle East",
-    "system": "Unitary absolute monarchy", "systemType": "absolute-monarchy", "status": "stable",
+    "iso3": "SAU",
+    "iso2": "sa",
+    "numeric": "682",
+    "name": "Saudi Arabia",
+    "region": "Middle East",
+    "system": "Unitary absolute monarchy",
+    "systemType": "absolute-monarchy",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Salman bin Abdulaziz Al Saud", "title": "King and Custodian of the Two Holy Mosques", "since": "2015" },
-      "headOfGovernment": { "name": "Mohammed bin Salman", "title": "Crown Prince and Prime Minister", "since": "2022 (PM)" },
-      "governingParties": ["None — political parties are banned"]
+      "headOfState": {
+        "name": "Salman bin Abdulaziz Al Saud",
+        "title": "King and Custodian of the Two Holy Mosques",
+        "since": "2015-01-23"
+      },
+      "headOfGovernment": {
+        "name": "Mohammed bin Salman",
+        "title": "Crown Prince and Prime Minister",
+        "since": "2022-09-27 (PM); Crown Prince since 2017-06-21"
+      },
+      "governingParties": [
+        "None — political parties are banned"
+      ]
     },
     "legislature": [
-      { "name": "Consultative Assembly (Shura Council, 150)", "control": "Appointed by the King", "detail": "Advisory body; no legislative authority independent of the monarch." }
+      {
+        "name": "Consultative Assembly (Shura Council, 150)",
+        "control": "Appointed by the King",
+        "detail": "Advisory body; no legislative authority independent of the monarch."
+      }
     ],
     "judiciary": "Sharia-based courts under the Supreme Judicial Council; the King is the final court of appeal.",
     "elections": [
-      { "name": "Municipal council elections", "date": "2015-12-12", "status": "held", "note": "Only national-scale elections are partial municipal votes; no national elections scheduled." }
+      {
+        "name": "Municipal council elections",
+        "date": "2015-12-12",
+        "status": "held",
+        "note": "Partial municipal vote and the first in which women could vote and stand. These are the only elections held across the country. No national elections exist or are scheduled, and no later municipal round has been confirmed."
+      }
     ],
-    "synopsis": "Crown Prince Mohammed bin Salman runs day-to-day governance and is driving the Vision 2030 diversification programme. Social liberalisation has gone alongside tight political control.",
-    "policies": ["Vision 2030 economic diversification and giga-projects", "Hosting Expo 2030 and the 2034 FIFA World Cup", "OPEC+ oil-output management", "Regional diplomacy and conditional normalisation with Israel"],
-    "challenges": ["Fiscal pressure from lower oil prices", "Scaling back or delaying giga-projects", "Regional security (Yemen, Iran)", "Human rights criticism"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "Saudi Arabia is an absolute monarchy under King Salman. Crown Prince and Prime Minister Mohammed bin Salman runs the government day to day and leads the Vision 2030 diversification programme. Social liberalisation has gone alongside tight political control.",
+    "policies": [
+      "Vision 2030 economic diversification and giga-projects",
+      "Hosting Expo 2030 (Riyadh) and the 2034 FIFA World Cup",
+      "OPEC+ oil-output management",
+      "Regional diplomacy and conditional normalisation with Israel"
+    ],
+    "challenges": [
+      "Fiscal pressure from lower oil prices",
+      "Scaling back or delaying giga-projects",
+      "Regional security (Yemen, Iran)",
+      "Human rights criticism"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Verification was incomplete because the search tool hit its usage limit after one query. That query confirmed King Salman as head of state since January 2015. The other facts are kept from the existing record and the reviewer's own knowledge, and could not be re-checked against sources dated near 2026-12-01: Mohammed bin Salman as Crown Prince and PM, the 150-seat appointed Shura Council, no confirmed municipal elections after 2015, and the current policies and challenges. A reviewer should check for any change in the monarch's status or the succession, any new Shura term or municipal elections, and the latest fiscal and normalisation developments. executive.leader stays headOfGovernment, which follows the schema's Saudi Arabia exception, where the crown prince governs as prime minister."
   }
 ]

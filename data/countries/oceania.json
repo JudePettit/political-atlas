@@ -29,12 +29,12 @@
       {
         "name": "House of Representatives",
         "control": "Australian Labor Party (majority government)",
-        "detail": "150 seats; 76 needed for a majority. Current composition: Labor 94; Liberal–National Coalition opposition 41 (Liberal 27, National 14); crossbench 15 (independents 8, One Nation 2, Community Strong 2, Greens 1, Katter's Australian Party 1, Centre Alliance 1). At the May 2025 election Labor won 94 seats with 34.56% of the primary vote. One Nation won its first House seat at the Farrer by-election on 9 May 2026."
+        "detail": "150 seats; 76 needed for a majority. Current composition: Labor 94; Liberal–National Coalition opposition 41 (Liberal 27, National 14); crossbench 15 (independents 8, One Nation 2, Community Strong 2, Greens 1, Katter's Australian Party 1, Centre Alliance 1). At the May 2025 election Labor won 94 seats with 34.56% of the primary vote. One Nation won its first House seat at the Farrer by-election on 9 May 2026. The Liberal–National opposition is led by Angus Taylor, who became Liberal leader in February 2026."
       },
       {
         "name": "Senate",
         "control": "No majority; the Labor government (30) holds the most seats and can pass legislation with the Greens (10)",
-        "detail": "76 seats; 39 needed for a majority. Current composition: Labor 30; Liberal–National Coalition opposition 27 (Liberal 23, National 4); crossbench 19 (Greens 10, One Nation 4, Jacqui Lambie Network 1, United Australia Party 1, Australia's Voice 1, independents 2)."
+        "detail": "76 seats; 39 needed for a majority. Composition as at 26 November 2026 (Parliament of Australia): Labor 30; Liberal–National Coalition opposition 26; crossbench 20 (Greens 10, One Nation 5, and independents or single members Ralph Babet, Jacqui Lambie, Fatima Payman, David Pocock and Lidia Thorpe, 1 each). One Nation has gained a fifth senator and the Coalition has dropped from 27 to 26 since the previous review."
       }
     ],
     "judiciary": "The High Court of Australia, led by Chief Justice Stephen Gageler since November 2023, is the apex court and rules on constitutional disputes between the Commonwealth and the states. The Federal Court and the Federal Circuit and Family Court sit below it. There is no notable conflict between the courts and the other branches.",
@@ -52,22 +52,22 @@
         "note": "No date set. The Australian Electoral Commission says the next federal election is due between August 2027 and May 2028."
       }
     ],
-    "synopsis": "Australia is a federal parliamentary democracy and Commonwealth realm. Anthony Albanese's Labor government won a second term with a large majority in May 2025. Since then the opposition has gone through upheaval: the Liberal–National Coalition split and reunited, and Angus Taylor replaced Sussan Ley as Liberal leader in February 2026. Labor's polling has since fallen, with One Nation leading several national polls in late 2026 amid high inflation and interest-rate rises.",
+    "synopsis": "Australia is a federal parliamentary democracy and Commonwealth realm. Anthony Albanese's Labor government won a second term with a large majority in May 2025, while the opposition has been unsettled: the Liberal–National Coalition split and reunited, and Angus Taylor replaced Sussan Ley as Liberal leader in February 2026. Labor's support has since fallen amid high inflation and interest-rate rises, with One Nation leading several national polls and Labor suffering a heavy defeat in the Victorian state election on 28 November 2026.",
     "policies": [
       "Cost-of-living and housing measures aimed at household budgets and housing supply",
       "Energy transition towards renewable generation, with emissions-reduction targets",
-      "Defence build-up under the AUKUS partnership with the United States and United Kingdom, including nuclear-powered submarines",
+      "Defence build-up under the AUKUS partnership with the United States and United Kingdom, including nuclear-powered submarines and new defence-capability legislation",
       "Regional engagement in the Indo-Pacific and Pacific Islands, alongside managing relations with China"
     ],
     "challenges": [
       "High inflation and Reserve Bank interest-rate rises putting pressure on household budgets",
-      "Falling support for the government, with One Nation leading several national opinion polls",
-      "Instability on the centre-right, after repeated Liberal–National splits and leadership changes",
+      "Falling support for the government: One Nation polled 25–28% nationally in early November 2026, and Labor was reduced to a handful of seats in the November 2026 Victorian election",
+      "Fragmentation on the right, with One Nation gaining seats and Senate members while the Liberal–National Coalition rebuilds after splits and leadership changes",
       "Housing affordability and supply shortages",
       "Balancing security ties with the United States against trade dependence on China"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "The current party breakdowns of the House and Senate could not be checked against the Parliament's own party-state pages, which refused automated requests on 13 November 2026. The House figures match reported changes since 2025 (Barnaby Joyce's move to One Nation, the Farrer by-election and the two MPs of Community Strong Australia); the Senate breakdown was not confirmed in a second source."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Albanese is still Prime Minister and Taylor is still Liberal leader and Opposition Leader; no change to executive.leader. The Senate figures were updated from the Parliament of Australia's composition table as at 26 November 2026. That table gives only a Coalition total of 26, so the Liberal/National split and who left the Coalition (One Nation rose from 4 to 5) could not be confirmed. The Senate post of Manager of Opposition Business is reported vacant since 25 November 2026, which may be linked. The House party breakdown could only be confirmed up to 25 June 2026 and is kept as it was. The search limit was reached before these points could be checked further. The Victorian result reflects a count about 72–74% complete, though the Coalition's Jess Wilson has been sworn in as premier."
   },
   {
     "iso3": "FJI",
@@ -122,7 +122,7 @@
         "name": "General election",
         "date": "2027",
         "status": "upcoming",
-        "note": "All 55 seats. The last date to issue the writ of elections is 24 December 2026 and the last date to hold the election is 6 February 2027. As of 26 November 2026 no polling date had been set: the Fijian Elections Office was awaiting the President's issue of the writ to the Electoral Commission, and was preparing to hold the constitutional referendum on the same day if the constitution bill passes."
+        "note": "All 55 seats. The Electoral Commission opened the campaign period on 25 May 2026. The election must be held by 6 February 2027, and the last date to issue the writ of elections is 24 December 2026. As of 26 November 2026 no polling date had been set: the Fijian Elections Office was awaiting the President's issue of the writ to the Electoral Commission, and was preparing to hold the constitutional referendum on the same day if the constitution bill passes."
       }
     ],
     "synopsis": "Fiji is a parliamentary republic governed since December 2022 by a three-party coalition led by Prime Minister Sitiveni Rabuka of the People's Alliance, which ended 16 years of FijiFirst government under Frank Bainimarama. The government is pursuing a rewrite of the 2013 Constitution through Fiji's first national referendum, which, if Parliament passes the constitution bill, is to be held on the same day as the general election due by 6 February 2027.",
@@ -138,8 +138,8 @@
       "Criticism from the opposition and civil society groups that constitutional reform so close to the election deadline puts a timely vote at risk",
       "A political landscape reshaped by the collapse of FijiFirst and a record number of registered parties"
     ],
-    "lastVerified": "2026-11-26",
-    "reviewNote": "No polling date for the general election had been set as of 26 November 2026; the election must be held by 6 February 2027, and the 24 December 2026 deadline for the writ is reported by Fijivillage alone (25 Nov). The referendum's 9 December date has gone: if the constitution bill passes its third reading, due the week after 25 November, the referendum is to be held with the general election (Fijivillage, FBC and Fiji Times, 25 Nov); Viliame Gavoka's timing of late January rests on one report (FBC, 22 Nov). Fijivillage alone (26 Nov) reports Prime Minister Sitiveni Rabuka as saying that Bill 32 will be taken at a further sitting from 14 to 18 December 2026, after a break from 7 to 11 December, with other bills dealt with in the sitting beginning 30 November; no second report was found, and Parliament's own site could not be read, so the referendum note still gives the third vote as due in the week after 25 November. A State of National Disaster had been declared by 25 November over drought and water shortages amid worsening El Niño conditions (Fiji Times, Fiji Sun and FBC, 26 Nov), and the Elections Office said preparations were unaffected. Jovesa Vocea's death on 18 November 2026 is reported by the Fiji Times and FBC. Not confirmed, because Parliament's own site refused automated requests on 25 November: that his seat remains vacant, the current party counts (including People's Alliance 20 and People First 10), the party affiliations of the two MPs who died in September 2026, and whether the 36-vote threshold changes with the vacancies."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Only a partial check was possible on 1 December 2026: the search tool hit its usage limit after one query, so nothing after 26 November 2026 could be checked. The one query confirmed two points. FBC (25 May 2026) reported that the Electoral Commission opened the campaign period on 25 May 2026 and that the election must be held by 6 February 2027. A PINA headline (26 June 2026) gives the Prime Minister's window for the election as 24 December 2026 to early February 2027, which fits the 24 December writ deadline but does not state it outright; that deadline otherwise comes only from Fijivillage (25 Nov). The rest of the record carries over from the 26 November check, and these points are still unconfirmed. First, whether the writ has been issued or a polling date set; if so, status may need to become in-flux. Second, whether the constitution bill's third reading has taken place: on 25 November the Supervisor of Elections said it was due the following week, but Fijivillage alone (26 Nov) reported the Prime Minister saying Bill 32 would be taken at a sitting from 14 to 18 December 2026. Third, Viliame Gavoka's late-January timing for the referendum and election, which rests on one report (FBC, 22 Nov). Fourth, details in Parliament, because Parliament's own site refused automated requests on 25 November: whether Jovesa Vocea's seat remains vacant (his death on 18 November is reported by the Fiji Times and FBC), the current party seat counts (including People's Alliance 20 and People First 10), the party affiliations of the two MPs who died in September 2026, and whether the 36-vote threshold changes with the vacancies. A State of National Disaster over drought and water shortages had been declared by 25 November (Fiji Times, Fiji Sun and FBC, 26 Nov); the Elections Office said election preparations were unaffected."
   },
   {
     "iso3": "KIR",
@@ -175,7 +175,7 @@
         "detail": "45 members: 44 elected and 1 appointed representative of the Banaban community on Rabi Island. 2024 election: Tobwaan Kiribati Party 33 of the 44 elected seats, Boutokaan Kiribati Moa 8, independents for the rest. Speaker: Willie Tokataake (elected from outside parliament)."
       }
     ],
-    "judiciary": "The High Court and the Court of Appeal head the judiciary, and some cases can go on appeal to the Judicial Committee of the Privy Council. In 2022 the government suspended High Court Justice David Lambourne, Chief Justice Bill Hastings and three Court of Appeal judges and appointed Attorney General Tetiro Semilota as acting Chief Justice. The dispute over Lambourne has led to continuing legal proceedings and concerns about the separation of powers.",
+    "judiciary": "The High Court and the Court of Appeal head the judiciary, and some cases can go on appeal to the Judicial Committee of the Privy Council. In 2022 the government suspended High Court Justice David Lambourne, Chief Justice Bill Hastings and three Court of Appeal judges and appointed Attorney General Tetiro Semilota as acting Chief Justice. Lambourne left Kiribati in 2024 after a long dispute over his removal, and concerns about the separation of powers continue.",
     "elections": [
       {
         "name": "Parliamentary election",
@@ -187,7 +187,7 @@
         "name": "Presidential election",
         "date": "2024-10-25",
         "status": "held",
-        "note": "Taneti Maamau (Tobwaan Kiribati Party) was re-elected with about 55% of the vote against Kaotitaake Kokoria (about 42%). The candidates were nominated by the newly elected parliament, in which the ruling party held a large majority."
+        "note": "Taneti Maamau (Tobwaan Kiribati Party) was re-elected with 55.05% of the vote (20,676 votes) against Kaotitaake Kokoria (about 42%), and was sworn in for a third term on 1 November 2024. The candidates were nominated by the newly elected parliament, in which the ruling party held a large majority."
       },
       {
         "name": "Parliamentary election",
@@ -196,21 +196,22 @@
         "note": "Due by law at the end of the four-year term of the parliament elected in 2024. A presidential election follows."
       }
     ],
-    "synopsis": "Kiribati is a Pacific atoll nation whose president is both head of state and head of government. Taneti Maamau has held the office since 2016 and won a third term in October 2024, after his Tobwaan Kiribati Party took a large majority in parliament in August 2024. Climate change and sea-level rise dominate the country's national and foreign policy.",
+    "synopsis": "Kiribati is a Pacific atoll nation whose president is both head of state and head of government. Taneti Maamau has held the office since 2016 and won a third term in October 2024, after his Tobwaan Kiribati Party took a large majority in parliament in August 2024. The vice-presidency has been vacant since Vice-President and Finance Minister Teuea Toatu died on 15 November 2026, and climate change and sea-level rise dominate national and foreign policy.",
     "policies": [
       "Climate adaptation, including plans to raise islands against sea-level rise and calls for international climate action",
-      "Kiribati 20-Year Vision (KV20) development plan, focused on fisheries and ocean resources",
-      "Foreign policy that balances ties with China, which Kiribati has recognised since 2019, with Australia, New Zealand and the United States",
-      "Advocacy for small island states, including chairing the Small Island States group until August 2026"
+      "Kiribati 20-Year Vision (KV20) development plan and a 'Big Ocean State' approach centred on fisheries and marine resources",
+      "Foreign policy that balances ties with China, which Kiribati has recognised since 2019, with Australia, New Zealand (aid partnership renewed in January 2026) and the United States",
+      "Advocacy for small island states (Kiribati chaired the Small Island States group until it handed over to Palau in August 2026) and support for the Treaty on the Prohibition of Nuclear Weapons"
     ],
     "challenges": [
-      "Sea-level rise, coastal erosion and saltwater intrusion threaten the low-lying atolls",
+      "Sea-level rise, coastal erosion, saltwater intrusion and extreme weather threaten the low-lying atolls",
+      "Filling the vice-presidency and finance ministry after Teuea Toatu's death in November 2026",
       "Dispute over judicial independence following the 2022 suspension of senior judges",
       "Overcrowding and pressure on water and services in South Tarawa",
-      "Economy depends heavily on fishing licence revenue and foreign aid",
-      "Small opposition in a parliament dominated by the ruling party"
+      "Economy depends heavily on fishing licence revenue and foreign aid"
     ],
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Maamau remains president (Sept 2026 UN General Assembly speech) and handed the Small Island States chair to Palau in August 2026. The 2024 presidential result is 55.05% and he was sworn in on 1 November 2024. Vice-President Teuea Toatu died on 15 November 2026 and the office is vacant. No successor had been confirmed by the cut-off. Because the search tool limit was reached, these were not re-checked and the existing values are kept: the 2024 seat counts, Speaker Willie Tokataake, the current acting or permanent Chief Justice, and whether the opposition is still Boutokaan Kiribati Moa. Reports say the government ordered the whole population of one island to evacuate on 23 November 2026. The island and the cause could not be confirmed, so this is not added. Status stays stable because the president and cabinet remain in office."
   },
   {
     "iso3": "MHL",
@@ -267,7 +268,7 @@
     "policies": [
       "Implementing the renewed Compact of Free Association with the United States, which covers economic assistance and defence arrangements",
       "Pressing internationally for climate action and adaptation financing to deal with sea-level rise",
-      "Keeping diplomatic relations with Taiwan",
+      "Keeping diplomatic relations with Taiwan while deepening ties with regional partners, including Australia, which is opening an embassy in Majuro",
       "Seeking redress for the legacy of US nuclear testing",
       "Rebuilding the Nitijela building after it was destroyed by fire in August 2025"
     ],
@@ -278,7 +279,8 @@
       "Governance and corruption concerns, including US sanctions imposed in February 2026 on a former Kili, Bikini and Ejit mayor over alleged embezzlement of a resettlement trust",
       "Narrow parliamentary majorities, which have historically made presidents vulnerable to no-confidence motions"
     ],
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Verification was only partly completed because the search tool hit its usage limit after one query. Confirmed: Hilda Heine was still president in February 2026, when she made an official visit to Canberra and met Prime Minister Anthony Albanese. Australia's planned embassy in Majuro was added to the policies list based on that report. Kept as recorded but not re-checked this cycle: whether Heine is still in office as of 2026-12-01 (no reports of a no-confidence vote were checked), the Speaker and Nitijela make-up, the judiciary leadership, the referendum details, the Nitijela fire, the February 2026 sanctions and the date of the 2027 election. All of these should be re-verified."
   },
   {
     "iso3": "FSM",
@@ -307,10 +309,10 @@
       {
         "name": "Congress of the Federated States of Micronesia",
         "control": "Non-partisan; all 14 members are independents (there are no political parties). Speaker Esmond B. Moses, Vice-Speaker Robson Romolow",
-        "detail": "14 seats: 10 members elected for two-year terms in single-member districts (last filled on 4 March 2025) and 4 at-large senators, one per state, elected for four-year terms (the Yap four-year seat was filled by Andrew R. Yatilman in a special election on 12 November 2025)"
+        "detail": "14 seats: 10 members elected for two-year terms in single-member districts (last filled on 4 March 2025) and 4 at-large senators, one per state, elected for four-year terms (the Yap four-year seat was filled by Andrew R. Yatilman in a special election on 12 November 2025). The current body is the 24th Congress, which held its Fifth Regular Session in 2026."
       }
     ],
-    "judiciary": "The FSM Supreme Court, with trial and appellate divisions, is the highest court. Its justices are nominated by the President and confirmed by Congress for life. The Pacific Judicial Council lists Beauleen Carl-Worswick as acting chief justice, with Associate Justices Larry M. Wentworth and Chang B. William. No notable conflict with the other branches has been reported.",
+    "judiciary": "The FSM Supreme Court, with trial and appellate divisions, is the highest court. Its justices are nominated by the President and confirmed by Congress for life. The Pacific Judicial Council lists Beauleen Carl-Worswick as acting chief justice, with Associate Justices Larry M. Wentworth and Chang B. William. In September 2026, Congress considered the President's nomination of Bruce L. Turcott as an associate justice. No notable conflict with the other branches has been reported.",
     "elections": [
       {
         "name": "Congressional election (10 two-year seats)",
@@ -328,7 +330,7 @@
         "name": "General election (all 14 seats in Congress)",
         "date": "2027-03-02",
         "status": "upcoming",
-        "note": "In November 2026, 36 candidacy petitions had been filed, including one by incumbent President Wesley Simina. The list was still under review before certification."
+        "note": "On 4 November 2026 the National Election Director reported that 36 candidacy petitions had been filed for the 25th Congress, including one by incumbent President Wesley Simina. The list was still under review before certification."
       },
       {
         "name": "Election of President and Vice President by the 25th Congress",
@@ -342,16 +344,16 @@
       "Carrying out the 2023 amendments to the Compact of Free Association with the United States, including building up the Compact Trust Fund",
       "Agricultural development under the National Agriculture Investment Plan, signed in July 2026",
       "Expanding partnerships with development lenders, including an agreement with the Asian Development Bank to set up a North Pacific subregional office in the FSM",
-      "Building ties with regional and other partners such as Palau and Japan"
+      "Growing ties with Japan, Palau and other partners, including promoting the FSM's captive insurance industry and cooperation on fisheries"
     ],
     "challenges": [
       "Heavy reliance on Compact funding from the United States and on its trust funds for long-term revenue",
-      "Exposure to natural disasters and climate change; the United States approved a Compact disaster declaration for the FSM in June 2026",
+      "Recovery from Super Typhoon Sinlaku, which hit Chuuk and Yap in April 2026, and wider exposure to climate change; the United States approved a Compact disaster declaration for the FSM in June 2026",
       "Balancing national and state interests across four widely dispersed island states",
       "Strategic competition between the United States and China in the region"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "I could not confirm whether a permanent Chief Justice of the FSM Supreme Court was nominated or confirmed in 2026. A presidential communication to Congress in February 2026 mentions the post, but the Pacific Judicial Council still lists Beauleen Carl-Worswick as acting chief justice."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed in late 2026: Wesley Simina is still President, Esmond B. Moses is still Speaker of the 24th Congress, and the 2 March 2027 election and its candidate filings are current. Not confirmed, so existing values are kept: (1) whether a permanent Chief Justice has been nominated or confirmed (the Pacific Judicial Council still lists Beauleen Carl-Worswick as acting chief justice); (2) whether Congress confirmed Bruce L. Turcott's September 2026 nomination as associate justice; (3) Aren B. Palik as Vice President and Robson Romolow as Vice-Speaker; (4) whether the 2027 candidate list has been certified. The April 2026 typhoon is described from one SPREP report."
   },
   {
     "iso3": "NRU",
@@ -380,7 +382,7 @@
       {
         "name": "Parliament",
         "control": "Non-partisan; all 19 members are independents. In November 2026 President Adeang said all opposition members had joined his government, leaving Parliament with no opposition for the first time since independence in 1968.",
-        "detail": "19 seats, all won by independents on 11 October 2025. Marcus Stephen was re-elected Speaker on 14 October 2025. Parliament changed the constitution in March 2026 to lengthen its term from three years to four."
+        "detail": "19 seats, all won by independents on 11 October 2025. Marcus Stephen was re-elected Speaker on 14 October 2025. On 31 March 2026 Parliament voted unanimously to change the constitution and lengthen its term from three years to four. A further amendment created the office of Vice President, and Lionel Aingimea was appointed to it on 16 April 2026."
       }
     ],
     "judiciary": "The Nauru Court of Appeal, set up in 2018 to replace appeals to the High Court of Australia, is the highest court. The Supreme Court sits below it and hears cases at first instance and on appeal from the District Court. No notable conflicts with the other branches have been reported recently.",
@@ -389,7 +391,7 @@
         "name": "Parliamentary election and constitutional referendum",
         "date": "2025-10-11",
         "status": "held",
-        "note": "Independents won all 19 seats. On 14 October 2025 the new Parliament re-elected David Adeang as President without a contest. In the referendum, 4,601 voted against and 3,714 for extending Parliament's term to four years, short of the two-thirds needed. Parliament then passed the extension itself in March 2026."
+        "note": "Independents won all 19 seats. On 14 October 2025 the new Parliament re-elected David Adeang as President without a contest. In the referendum, 4,601 voted against and 3,714 for (about 44.7%) extending Parliament's term to four years, short of the two-thirds needed. Parliament then passed the extension itself on 31 March 2026."
       },
       {
         "name": "Parliamentary election",
@@ -398,13 +400,13 @@
         "note": "Due by law at the end of Parliament's four-year term. Parliament can be dissolved earlier."
       }
     ],
-    "synopsis": "Nauru is a small Pacific island republic with no political parties. Its 19-member Parliament elects a president who is both head of state and head of government. David Adeang has been president since October 2023, when a no-confidence motion removed his predecessor, and Parliament re-elected him unopposed after the October 2025 election. In 2026 Parliament extended its own term to four years, created the office of Vice President and adopted the name Naoero, and in November 2026 the President said every member had joined the government side.",
+    "synopsis": "Nauru, officially renamed the Republic of Naoero in July 2026, is a small Pacific island republic with no political parties. Its 19-member Parliament elects a president who is both head of state and head of government. David Adeang has held the office since October 2023 and was re-elected unopposed after the October 2025 election. In 2026 Parliament extended its own term to four years and created the office of Vice President, and in November 2026 Adeang said every member of Parliament had joined the government side.",
     "policies": [
       "Carrying out the December 2024 treaty with Australia, which gives budget and security support in return for agreeing jointly any third-country role in security, banking and telecommunications",
       "Building ties with China since restoring diplomatic relations in 2024",
       "Raising money for climate adaptation through the Economic and Climate Resilience Citizenship Program",
       "Backing deep-sea mining as a way to fund development",
-      "Constitutional reform: a four-year parliamentary term, a new Vice President and the country's name changed to Naoero"
+      "Constitutional reform passed by Parliament without a referendum: a four-year term, a new Vice President and the country's name changed to Naoero"
     ],
     "challenges": [
       "Heavy reliance on outside sources of income, including Australian aid and the regional processing arrangements",
@@ -413,7 +415,8 @@
       "No parliamentary opposition and only government-owned media, with corruption cited by monitors as a continuing problem",
       "Balancing commitments to Australia against closer ties with China"
     ],
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Adeang is still President; Parliament was left with no opposition in November 2026 (AP, RNZ); the four-year term was passed on 31 March 2026; Lionel Aingimea became the first Vice President on 16 April 2026; and the name Naoero was passed in May and took effect officially in late July/early August 2026. I hit the search limit before I could check the rest, so these keep their existing values: the 2029 election date (it assumes the four-year term applies to the Parliament elected in 2025), the judiciary description, the referendum vote counts, and the policy and challenge items about Australia, China, citizenship sales and deep-sea mining. I shortened the synopsis toward the two-to-three-sentence limit. Leader stays headOfState because the President is both head of state and head of government."
   },
   {
     "iso3": "NZL",
@@ -447,7 +450,7 @@
       {
         "name": "House of Representatives",
         "control": "Hung: on the official results the National–ACT–NZ First coalition holds 65 of 130 seats, one short of the 66 needed for a majority. Labour, the Greens and Te Pāti Māori hold 58, and even with the Opportunity Party's 7 seats they would reach only 65, so the coalition's only route to a majority is Opportunity's support",
-        "detail": "Official results of the 2026-11-07 election, declared on 2026-11-27 (130 seats, 66 for a majority, including 10 overhang seats: 6 for National and 4 for Te Pāti Māori): National 40, Labour 36, Green 17, ACT 13, NZ First 12, Opportunity 7, Te Pāti Māori 5. Recount applications close on 2026-12-02; if none is made, the writ is due to be returned on 2026-12-03. The 54th Parliament was dissolved on 2026-10-01."
+        "detail": "Official results of the 2026-11-07 election, declared on 2026-11-27 (130 seats, 66 for a majority, including 10 overhang seats: 6 for National and 4 for Te Pāti Māori): National 40, Labour 36, Green 17, ACT 13, NZ First 12, Opportunity 7, Te Pāti Māori 5. Recount applications close on 2026-12-02; if none is made, the writ is due to be returned on 2026-12-03. The new (55th) Parliament must meet by 2027-01-14. The 54th Parliament was dissolved on 2026-10-01."
       }
     ],
     "judiciary": "The Supreme Court, led by Chief Justice Dame Helen Winkelmann since 2019, is the final court of appeal. The Court of Appeal and the High Court sit below it. New Zealand has no codified constitution, and the courts cannot strike down Acts of Parliament.",
@@ -456,16 +459,16 @@
         "name": "General election",
         "date": "2026-11-07",
         "status": "held",
-        "note": "Official results were declared on 2026-11-27, after 484,865 special votes (16.5% of 2,931,604 votes) were counted. Labour won 29.88% of the party vote and National 28.35%. National fell from 42 seats on preliminary results to 40, the Greens rose from 16 to 17, and the House shrank from 131 to 130 seats. Labour took Hamilton East (by 173 votes) and Wairarapa (by 81) from National. The Greens' Julie Anne Genter won Wellington Bays, where Labour had led on election night. Turnout was 77.2% of enrolled voters. The National–ACT–NZ First coalition lost its majority, winning 65 of 130 seats. Candidates have until 2026-12-02 to apply to a District Court for a recount."
+        "note": "Official results were declared on 2026-11-27, after 484,865 special votes (16.5% of 2,931,604 votes) were counted. Labour won 29.88% of the party vote and National 28.35%. National fell from 42 seats on preliminary results to 40, the Greens rose from 16 to 17, and the House shrank from 131 to 130 seats. Labour took Hamilton East (by 173 votes) and Wairarapa (by 81) from National. The Greens' Julie Anne Genter won Wellington Bays by 1,610 votes; Labour had led there on election night. Turnout was 77.2% of enrolled voters. The National–ACT–NZ First coalition lost its majority, winning 65 of 130 seats. Candidates have until 2026-12-02 to apply to a District Court for a recount."
       },
       {
         "name": "Next general election",
         "date": "2029",
         "status": "upcoming",
-        "note": "Due by law within three years. No date has been set."
+        "note": "Due by law within three years. No date has been set. An earlier election is possible if no government can command a majority after the 2026 election."
       }
     ],
-    "synopsis": "New Zealand is a parliamentary democracy with King Charles III as head of state, represented by a Governor-General, and the prime minister leading the government. The 7 November 2026 general election produced a hung parliament. On the official results declared on 27 November, Christopher Luxon's National–ACT–NZ First coalition won 65 of 130 seats, one short of a majority, while Labour won the most party votes. The Opportunity Party's seven seats are the coalition's only route to a majority. Luxon had ruled out working with Opportunity during the campaign but has opened talks with it. His government remains in office under caretaker conventions while talks continue, and another election is possible if no deal is reached.",
+    "synopsis": "New Zealand is a parliamentary democracy with King Charles III as head of state, represented by a Governor-General, and the prime minister leading the government. The 7 November 2026 general election produced a hung parliament: on the official results, Christopher Luxon's National–ACT–NZ First coalition won 65 of 130 seats, one short of a majority, and Labour won the most party votes. Luxon's caretaker government began negotiations with the Opportunity Party, whose seven seats are the coalition's only route to a majority, and another election is possible if no deal is reached.",
     "policies": [
       "Economic growth, a tighter budget and a return to surplus",
       "Easing the cost of living, including food, housing, banking and energy costs",
@@ -474,14 +477,14 @@
       "Proposed compulsory KiwiSaver (retirement savings) for workers, part of National's 2026 platform"
     ],
     "challenges": [
-      "A hung parliament: the National–ACT–NZ First coalition is one seat short of a majority and needs the Opportunity Party, which NZ First has said it will not work with",
+      "A hung parliament: the coalition is one seat short of a majority and needs the Opportunity Party, which NZ First leader Winston Peters ruled out during the campaign and which has said Peters cannot be foreign minister",
       "Possible recounts in close electorates, including Wairarapa (81 votes) and Hamilton East (173 votes)",
       "Cost-of-living pressures after years of high inflation and interest rates",
       "Fiscal pressures and returning the budget to surplus",
       "Tensions over Māori rights and Treaty of Waitangi issues"
     ],
-    "lastVerified": "2026-11-27",
-    "reviewNote": "In flux: the official results of the 2026-11-07 general election, declared on 2026-11-27, leave no side with a majority (National–ACT–NZ First 65 of 130; Labour, Greens and Te Pāti Māori 58; Opportunity 7). The Luxon government is acting under caretaker conventions while talks go on. Recount applications close on 2026-12-02, and the writ is due back on 2026-12-03 if none is made. No coalition or confidence agreement has been signed."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "In flux: the official results of the 2026-11-07 election (declared 2026-11-27) leave no side with a majority (National–ACT–NZ First 65 of 130; Labour, Greens and Te Pāti Māori 58; Opportunity 7). Luxon's caretaker government opened formal talks with Opportunity's leader Qiulae Wong on 2026-11-29. NZ First has not said whether it will negotiate with Opportunity, which has ruled out Peters as foreign minister. No coalition or confidence agreement has been signed. Recount applications close on 2026-12-02. If none is made, the writ is due back on 2026-12-03. Parliament must meet by 2027-01-14. These were not re-checked in this pass and are kept unchanged: Chief Justice Winkelmann, turnout, the overhang breakdown, the minor-party seat counts and the policy list."
   },
   {
     "iso3": "PLW",
@@ -510,12 +513,12 @@
       {
         "name": "Senate (Olbiil Era Kelulau)",
         "control": "Non-partisan; members are elected as independents and there are no political parties",
-        "detail": "15 seats, all non-partisan, elected in one nationwide constituency in November 2024 (enlarged from 13 seats after the 2024 reapportionment). The Senate President is Hokkons Baules."
+        "detail": "15 seats, all non-partisan, elected in one nationwide constituency in November 2024. The 2024 Reapportionment Plan enlarged the Senate from 13 seats. The Senate President is Hokkons Baules."
       },
       {
         "name": "House of Delegates (Olbiil Era Kelulau)",
         "control": "Non-partisan; one delegate is elected from each of the 16 states",
-        "detail": "16 seats, all non-partisan, elected in November 2024. On 5 October 2026 a new majority replaced Speaker Gibson Kanai with Mario Gulibert."
+        "detail": "16 seats, all non-partisan, elected in November 2024. On 5 October 2026 the House replaced Speaker Gibson Kanai (Ngaraard) with Mario Gulibert (Angaur), with Timothy Sinsak as Vice Speaker and Noah Kemesong as Floor Leader. Committees were then reorganised."
       }
     ],
     "judiciary": "The Supreme Court, with an Appellate Division and a Trial Division, heads the judiciary and has been led by Chief Justice Oldiais Ngiraikelau since 2020. Below it sit the National Court, the Land Court and the Court of Common Pleas.",
@@ -524,7 +527,7 @@
         "name": "General election (president, vice president, Senate and House of Delegates)",
         "date": "2024-11-05",
         "status": "held",
-        "note": "President Surangel Whipps Jr. won re-election against former president Tommy Remengesau Jr. by 5,626 votes to 4,103 in the certified result. All candidates for Congress ran as non-partisans, and the Senate grew to 15 seats."
+        "note": "President Surangel Whipps Jr. won re-election against former president Tommy Remengesau Jr. by 5,626 votes to 4,103 in the certified result. All candidates for Congress ran as non-partisans. The Senate grew to 15 seats, and a record number of women were elected to Congress: four delegates and two senators."
       },
       {
         "name": "General election (president, vice president, Senate and House of Delegates)",
@@ -533,22 +536,23 @@
         "note": "By law the general election is held on the first Tuesday of November every four years."
       }
     ],
-    "synopsis": "Palau is a presidential republic with no political parties. It is in free association with the United States under the Compact of Free Association and recognises Taiwan. President Surangel Whipps Jr. began a second four-year term in January 2025 after defeating his brother-in-law, former president Tommy Remengesau Jr., and Palau has chaired the Pacific Islands Forum since hosting its leaders' meeting in Koror in August and September 2026.",
+    "synopsis": "Palau is a presidential republic with no political parties. It is in free association with the United States under the Compact of Free Association and recognises Taiwan. President Surangel Whipps Jr. began a second four-year term in January 2025, and Palau has chaired the Pacific Islands Forum since hosting the 55th Leaders' Meeting in Koror from 30 August to 4 September 2026, where leaders adopted the Belau Declaration.",
     "policies": [
       "Close security and economic ties with the United States under the Compact of Free Association, and continued diplomatic recognition of Taiwan",
       "Proposal to 'rightsize' the Palau National Marine Sanctuary to restore fishing revenue, while promoting traditional 'bul' conservation",
-      "Post-pandemic economic recovery, rebuilding of infrastructure, and reforms to education and health services",
+      "Diversifying the economy beyond tourism, including expanding the national aircraft registry, and reforms to education and health services",
       "Tighter border and law-enforcement controls, including screening of foreign nationals in cooperation with international partners",
-      "Regional leadership on climate and ocean issues as chair of the Pacific Islands Forum"
+      "Regional leadership on climate, ocean and renewable-energy issues as Pacific Islands Forum chair, including at COP31"
     ],
     "challenges": [
-      "Recovering a tourism-dependent economy after the COVID-19 collapse, and dependence on Compact funding",
+      "A tourism-dependent economy, cost-of-living pressures and dependence on Compact funding",
       "Disputes between the president and Congress over budgets and grant approvals, such as the deadlock over the FY2026 budget",
-      "Corruption allegations linked to China-based actors, including the US designation of Senate President Hokkons Baules, which he rejects",
+      "Corruption allegations linked to China-based actors, including the US State Department's February 2026 designation and entry ban against Senate President Hokkons Baules, which he rejects",
       "Climate change and sea-level rise, and pressure on marine and reef resources",
       "Debate over reducing the marine sanctuary, opposed by some environmental groups and by former president Remengesau"
     ],
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: President Whipps remains in office and is Pacific Islands Forum chair (November 2026 reporting); the 15-seat Senate after the 2024 reapportionment; the 5 October 2026 House leadership change to Speaker Mario Gulibert; the US designation of Senate President Baules on 10 February 2026 and his rejection of it; and the dates of the 55th Forum Leaders' Meeting. The search limit was reached before these could be re-checked, so the existing values were kept: whether Baules is still Senate President after February/March 2026, the certified 2024 vote totals, Chief Justice Ngiraikelau's tenure, the status of the FY2026/FY2027 budget dispute, the current state of the marine sanctuary proposal, and the 2028 election date (worked out from the statutory first Tuesday of November)."
   },
   {
     "iso3": "PNG",
@@ -563,7 +567,7 @@
       "leader": "headOfGovernment",
       "headOfState": {
         "name": "Charles III",
-        "title": "King of Papua New Guinea (represented by Governor-General Sir Bob Dadae, in office since 2017-02-28 and re-elected by parliament in January 2023)",
+        "title": "King of Papua New Guinea (represented by Governor-General Grand Chief Sir Bob Dadae, in office since 2017-02-28 and re-elected by parliament in January 2023)",
         "since": "2022-09-08"
       },
       "headOfGovernment": {
@@ -580,16 +584,16 @@
       {
         "name": "National Parliament",
         "control": "Coalition government led by Pangu Pati under Prime Minister James Marape",
-        "detail": "118 seats: 96 open electorates and 22 provincial seats, which are held by the provincial governors. Pangu Pati, the largest party, was reported to hold 58 seats in 2024. Marape survived a no-confidence vote 75-32 in September 2024. The 2027 election will be for 124 seats. Speaker: Job Pomat."
+        "detail": "118 seats: 96 open electorates and 22 provincial seats, which are held by the provincial governors. Pangu Pati, the largest party, was reported to hold 58 seats in 2024. Marape survived a no-confidence vote 75-32 in September 2024. At least eight no-confidence motions were lodged in 2025; two reached the floor and both were defeated. Since August 2026 parliament has been in the last 12 months of its term, so a successful no-confidence vote would dissolve parliament rather than replace the prime minister. Leader of the Opposition: James Nomane. Cabinet was reshuffled in July 2026, and former opposition leader Douglas Tomuriesa became Minister for Civil Aviation. The 2027 election will be for 124 seats. Speaker: Job Pomat."
       }
     ],
-    "judiciary": "The Supreme Court is the highest court, above the National Court. A Court of Appeal has been added in the new court building, and Sir Gibbs Salika is Chief Justice. In 2025 the Supreme Court ordered parliament to sit again to consider a no-confidence motion against the prime minister.",
+    "judiciary": "The Supreme Court is the highest court, above the National Court. A Court of Appeal has been added in the new court building, and Sir Gibbs Salika is Chief Justice. In 2025 the Supreme Court made several rulings on parliamentary procedure. It ordered parliament to sit again to consider a no-confidence motion against the prime minister, and it upheld a constitutional amendment adding a new 18-month grace period that protects a prime minister from no-confidence votes.",
     "elections": [
       {
         "name": "General election (National Parliament)",
         "date": "2022-07",
         "status": "held",
-        "note": "Pangu Pati became the largest party, and parliament re-elected James Marape as prime minister in August 2022."
+        "note": "Polling ran from 4 to 22 July 2022 for 118 seats. Pangu Pati became the largest party, and parliament re-elected James Marape as prime minister in August 2022."
       },
       {
         "name": "General election (National Parliament)",
@@ -598,22 +602,22 @@
         "note": "Electoral Commission's tentative schedule: writs issued 29 April 2027, polling 26 June to 9 July 2027, writs returned by 30 July 2027. The election will be for 124 seats."
       }
     ],
-    "synopsis": "Papua New Guinea is a Commonwealth realm with a parliamentary system. The prime minister is elected by the single-chamber National Parliament and governs with a multi-party coalition. James Marape (Pangu Pati) has been prime minister since 2019 and survived several no-confidence challenges in 2024 and 2025. Parliament is now debating whether to ratify Bougainville's 2019 independence referendum, ahead of the general election due in mid-2027.",
+    "synopsis": "Papua New Guinea is a Commonwealth realm with a parliamentary system, where the single-chamber National Parliament elects the prime minister, who governs with a multi-party coalition. James Marape (Pangu Pati) has been prime minister since 2019 and survived repeated no-confidence challenges in 2024 and 2025. As of 1 December 2026, parliament is about to vote on ratifying Bougainville's 2019 independence referendum, which needs 89 of 118 votes, ahead of the general election due in mid-2027.",
     "policies": [
-      "Taking the Bougainville referendum result and transition framework through parliament for a ratification vote",
+      "Bringing the Bougainville referendum result to a parliamentary ratification vote; the government favours a phased, managed transition if the result is ratified",
       "Passing legislation to unlock the Papua LNG project, an estimated US$14.5 billion investment",
-      "A foreign policy that keeps close ties with Australia while upholding the One-China Policy and seeking more Chinese trade and investment",
-      "A family-planning policy of no more than three children per family to manage high population growth",
-      "Proposed constitutional reform for the prime minister to be elected directly by the people"
+      "A foreign policy that keeps close ties with Australia while upholding the One-China Policy and seeking more Chinese trade and investment, including in the 50th anniversary year of diplomatic relations in 2026",
+      "Reforms to agency performance and accountability, with a cabinet reshuffle and government restructure in July 2026",
+      "A family-planning policy of no more than three children per family to manage high population growth"
     ],
     "challenges": [
-      "Settling Bougainville's political future, including a dispute over the Speaker's ruling that ratification needs three-quarters of MPs",
+      "Settling Bougainville's political future: ratification needs a three-quarters majority (89 of 118 MPs), and Bougainville's leaders say they have other paths to independence if the vote fails",
       "Unstable coalitions and repeated no-confidence manoeuvres in parliament",
       "Preparing for the 2027 general election, including enrolling a large youth population and adding six new seats",
       "Rapid population growth, put at over 10 million in the 2024 census"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Not confirmed: the current seat count for each party in the governing coalition and the full list of coalition parties; who has led the opposition since Douglas Tomuriesa joined the cabinet in July 2026; and whether parliament had voted on Bougainville's independence by 13 November 2026 (on 22 October the Prime Minister's office said parliament would return to the matter in November, with a vote to follow; no vote had been reported by 13 November)."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Marape is prime minister, Sir Bob Dadae is governor-general (October 2026), and James Nomane is Leader of the Opposition (statements from June to August 2026). The ratification vote on Bougainville's independence had not been held by 1 December 2026. Under the sessional order adopted in June 2026, ratification needs 89 of 118 votes. The vote did not go ahead as expected on 24 November and is now expected on Wednesday 2 December 2026. Not confirmed (existing values kept): current seat counts and the full list of coalition parties; the date Nomane became opposition leader; the Electoral Commission's 2027 election timetable and the 124-seat figure; the status of the Papua LNG legislation; Speaker Job Pomat and Chief Justice Sir Gibbs Salika still in office; the 2024 census population figure."
   },
   {
     "iso3": "WSM",
@@ -673,19 +677,19 @@
     "policies": [
       "Higher district grants and cash payouts paid through district councils, including back-to-school help",
       "A 1.5 billion tala budget for 2026/27, the government's first full budget",
-      "Strong support for Israel, including plans to open an embassy in Jerusalem",
+      "Strong support for Israel, which the prime minister links to his Christian faith, including plans to open an embassy in Jerusalem",
       "Christian observance promoted by the state, including a Sunday ban on construction work proclaimed in January 2026",
       "Rules governing media at government press conferences, with the Samoa Observer barred from the prime minister's briefings"
     ],
     "challenges": [
       "Concern about media freedom raised by donor partners at the UN, centred on the ban on the Samoa Observer",
       "Electoral bribery rulings that unseated MPs, including a former deputy prime minister, and forced repeated by-elections",
-      "Controversy over a 2007 video of the prime minister giving a Nazi salute, for which he apologised in October 2026",
+      "Controversy over a 2007 video of the prime minister giving a Nazi salute. He apologised in October 2026, but opposition leader Tuilaepa Sailele Malielegaoi continues to question his position",
       "A budget deficit, with planned spending above expected receipts in 2026/27",
       "Dependence on aid and remittances, and exposure to climate risks"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Current seat counts (FAST 34, HRPP 13, independents 5 of 52) come from a regional media tally of October 2026, not from official parliamentary figures. The exact date of the next head-of-state election in 2027 has not been announced."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Verification was limited this cycle because the search tool hit its usage limit after one query. That query (RNZ Pacific, stories to 2 November 2026) confirmed that La'aulialemalietoa Leuatea Schmidt is still prime minister, his public support for Israel, and that the Nazi-salute controversy is continuing with opposition leader Tuilaepa Sailele Malielegaoi. Other facts are kept from the previous record. The current seat counts (FAST 34, HRPP 13, independents 5 of 52) come from a regional media tally of October 2026, not from official parliamentary figures. The exact date of the 2027 head-of-state election has not been announced. Recheck events from November 2026 in the next cycle."
   },
   {
     "iso3": "SLB",
@@ -721,8 +725,8 @@
     "legislature": [
       {
         "name": "National Parliament",
-        "control": "Government for Reform, Empowerment, Accountability and Transformation (GREAT) coalition led by Matthew Wale; opposition led by Manasseh Sogavare",
-        "detail": "50 seats. In the April 2024 election eight parties and ten independents won seats, and the Solomon Islands Democratic Party won 11. Wale was elected Prime Minister on 15 May 2026 by 26 votes to 22, a week after the previous government lost a no-confidence vote by 26 to 22. A no-confidence motion against Wale was withdrawn in September 2026, and Parliament was then adjourned indefinitely."
+        "control": "Government for Reform, Empowerment, Accountability and Transformation (GREAT) coalition led by Matthew Wale; opposition led by Manasseh Sogavare (OUR Party) since 20 May 2026",
+        "detail": "50 seats. In the April 2024 election no party won a majority; the Solomon Islands Democratic Party won 11 seats and the Solomon Islands United Party 6. Manele was removed in a no-confidence vote on 7 May 2026, and on 15 May 2026 Wale beat former foreign minister Peter Shanel Agovaka 26 to 22 in a secret ballot to become Prime Minister. A no-confidence motion against Wale, filed by members of his own coalition, was withdrawn in September 2026. Parliament has passed an interim budget covering the first four months of 2027."
       }
     ],
     "judiciary": "The High Court and the Court of Appeal head the judiciary. In May 2026 the Court of Appeal ruled that then-Prime Minister Jeremiah Manele had to convene Parliament by 7 May to consider a no-confidence motion, a ruling Manele criticised before he lost the vote.",
@@ -731,7 +735,7 @@
         "name": "General election (National Parliament)",
         "date": "2024-04-17",
         "status": "held",
-        "note": "No party won a majority, and the Solomon Islands Democratic Party won 11 of 50 seats. Jeremiah Manele (OUR Party) was elected Prime Minister on 2 May 2024. He was removed in a no-confidence vote on 7 May 2026, and Matthew Wale was elected Prime Minister on 15 May 2026."
+        "note": "No party won a majority; the Solomon Islands Democratic Party won 11 of 50 seats and the Solomon Islands United Party 6. Jeremiah Manele (OUR Party) was elected Prime Minister on 2 May 2024. He was removed in a no-confidence vote on 7 May 2026, and Matthew Wale was elected Prime Minister on 15 May 2026."
       },
       {
         "name": "General election (National Parliament)",
@@ -740,22 +744,22 @@
         "note": "Next general election due by law at the end of the current parliamentary term."
       }
     ],
-    "synopsis": "Solomon Islands is a parliamentary monarchy whose governments rely on shifting coalitions of small parties and independents. Longtime opposition leader Matthew Wale became Prime Minister in May 2026 after Jeremiah Manele lost a no-confidence vote. Wale heads the six-party GREAT coalition and survived a challenge from within his coalition in September 2026. In November 2026 he signed a treaty with Australia that names it the country's primary security partner and rules out foreign military bases. He chaired the Pacific Islands Forum until Palau took over the chair in August 2026.",
+    "synopsis": "Solomon Islands is a parliamentary monarchy whose governments rely on shifting coalitions of small parties and independents. Longtime opposition leader Matthew Wale became Prime Minister in May 2026 after Jeremiah Manele lost a no-confidence vote, and in September 2026 he survived a challenge from within his six-party GREAT coalition. On 25 November 2026 he signed a treaty with Australia that names it the country's primary security partner and rules out foreign military bases.",
     "policies": [
-      "Reviewing the 2022 security agreement with China while keeping relations with all partners, including a security agreement with the United States, US Coast Guard patrols and the return of the Peace Corps. ABC News reported in November 2026 that the government had told China it would let the agreement lapse at its renewal in April 2027; Wale would not confirm this, citing the agreement's non-disclosure clause, and said talks with China were continuing",
-      "The Australia-Solomon Islands Treaty, signed in Canberra on 25 November 2026, which names Australia the primary security partner, rules out any foreign military or security base, keeps sensitive infrastructure free from militarisation and foreign interference, and requires Solomon Islands to consult Australia before security or critical-infrastructure deals with countries outside the Pacific Islands Forum; in return Australia gives budget support, help with free education and policing, more labour-mobility places and easier visas. Australia's support is reported at about A$740 million, mostly in grants. The treaty is not yet in force, and Wale plans to put legislation to Parliament in January or February 2027, after the budget",
+      "Reviewing the 2022 security agreement with China, which is due to expire in April 2027. Media reported in November 2026 that the government had told Beijing it would not renew it; Wale said talks with China were continuing and that he could not discuss the agreement's terms. The government also keeps ties with other partners, including the United States",
+      "The Australia-Solomon Islands Treaty, signed in Canberra on 25 November 2026. It names Australia the primary security partner, bars foreign military or security bases, gives priority to Pacific Islands Forum members on security, and requires Solomon Islands to consult Australia on national security and sensitive infrastructure. In return Australia offers budget support, a sovereign wealth fund, more labour-mobility (PALM) places and easier visas. Parliament is due to pass the treaty's legislation in early 2027",
       "Free education for all, described as a top priority",
       "Constitutional and legislative reform, including anti-defection measures to stabilise coalitions",
       "Mining sector reform and stronger government accountability and transparency"
     ],
     "challenges": [
-      "Unstable coalitions and frequent no-confidence motions, including the September 2026 challenge and resignations of senior ministers",
-      "Passing a national budget, as Parliament was adjourned in September 2026 and the government hopes to return before Christmas",
-      "Balancing competition among China, Australia and the United States for influence",
+      "Unstable coalitions and frequent no-confidence motions, including the September 2026 challenge and the resignation of senior ministers",
+      "Passing the full 2027 national budget, as the interim appropriation covers only January to April 2027",
+      "Balancing competition among China, Australia and the United States for influence, including debate over proposed Australian constituency funding",
       "Economic and fiscal difficulties and dependence on donors"
     ],
-    "lastVerified": "2026-11-26",
-    "reviewNote": "Prime Minister Wale was flown to Australia for urgent medical treatment in late October 2026. He was back at work by 25 November 2026, when he signed the Australia-Solomon Islands Treaty in Canberra, but the date he returned to Honiara after treatment was not confirmed in sources. The report that the government told China it would let the 2022 security agreement lapse in April 2027 comes from ABC News sources; neither government has confirmed it. PINA reported on 16 October 2026 that two sitting MPs, William Bradford (Ulawa/Ugi) and Acting Speaker David Gina, had died within days; this was not confirmed in a second source, and any by-elections had not been announced. The current membership of the GREAT coalition (six parties are listed) and its seat count were not confirmed in a second source. Seat counts for parties other than the Solomon Islands Democratic Party in the 2024 election, and the date Governor-General David Tiva Kapu took office (July 2024), were not confirmed in sources."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Sources disagree on whether Wale himself confirmed that the 2022 China security agreement will not be renewed: some reports say he confirmed it, while others say he would not discuss the agreement and said talks with China were continuing. The record therefore describes it as a reported decision. The search limit was reached before the following could be checked again, so the existing information is kept: the reported deaths of MPs William Bradford (Ulawa/Ugi) and Acting Speaker David Gina in October 2026 and any by-elections; the date Wale returned to Honiara after medical treatment in Australia in late October 2026; the current membership and seat count of the GREAT coalition; the date Parliament next meets; the reported figure of about A$740 million in Australian support under the treaty; and the date Governor-General David Tiva Kapu took office (reported as July 2024)."
   },
   {
     "iso3": "TON",
@@ -785,16 +789,22 @@
       {
         "name": "Legislative Assembly (Fale Alea)",
         "control": "Non-partisan; a government bloc of nobles' and people's representatives backs Prime Minister Lord Fakafanua",
-        "detail": "26 elected members: 17 people's representatives, all independents after the November 2025 election, and 9 nobles' representatives elected by the hereditary nobles. Up to four non-elected cabinet ministers also sit ex officio. Lord Fakafanua was elected Prime Minister by 16 of the 26 members. Two people's representatives, for Tongatapu 2 and Niua 17, were unseated over electoral offences in August 2026, and both seats were filled at by-elections on 8 October 2026. Speaker: Lord Vaea."
+        "detail": "26 elected members: 17 people's representatives, all independents after the November 2025 election, and 9 nobles' representatives elected by the hereditary nobles. Up to four non-elected cabinet ministers also sit ex officio. Lord Fakafanua was elected Prime Minister by 16 votes to 10. Two people's representatives and cabinet ministers, Semisi Sika (Tongatapu 2) and Lata'ifaingata'a Tangimana (Ongo Niua 17), were unseated on 3 August 2026 over electoral offences. Relatives of both won the by-elections on 8 October 2026 and were sworn in when the Assembly resumed on 23 November 2026. Speaker: Lord Vaea."
       }
     ],
-    "judiciary": "The Court of Appeal is the final appellate court, above the Supreme Court, which is headed by Lord Chief Justice Malcolm Bishop KC (four-year term from September 2024). In 2026 the courts voided the elections of two cabinet ministers for breaking electoral expense and bribery rules, which led to their unseating and a cabinet reshuffle.",
+    "judiciary": "The Court of Appeal is the final appellate court, above the Supreme Court, which is headed by Lord Chief Justice Malcolm Bishop KC (four-year term from September 2024). In 2026 court rulings on electoral offences, including bribery, led to two cabinet ministers losing their seats in August, followed by a cabinet reshuffle and by-elections.",
     "elections": [
       {
         "name": "General election (Legislative Assembly)",
         "date": "2025-11-20",
         "status": "held",
-        "note": "All 17 people's representative seats went to independents and the Democratic Party of the Friendly Islands won no seats. Turnout was about 50 percent. On 15 December 2025 the Assembly elected the noble Lord Fakafanua as Prime Minister over the incumbent Aisake Eke by 16 votes of 26. By-elections in Tongatapu 2 and Niua 17 followed on 8 October 2026."
+        "note": "All 17 people's representative seats went to independents and the Democratic Party of the Friendly Islands won no seats. Turnout was about 50 percent. On 15 December 2025 the Assembly elected the noble Lord Fakafanua as Prime Minister over the incumbent Aisake Eke by 16 votes to 10."
+      },
+      {
+        "name": "By-elections (Tongatapu 2 and Ongo Niua 17)",
+        "date": "2026-10-08",
+        "status": "held",
+        "note": "Held after the two sitting members, both cabinet ministers, were unseated over electoral offences. Relatives of the unseated former ministers won both seats. The new members were sworn in on 23 November 2026."
       },
       {
         "name": "General election (Legislative Assembly)",
@@ -803,22 +813,23 @@
         "note": "Due by law at the end of the four-year parliamentary term; no date has been set."
       }
     ],
-    "synopsis": "Tonga is a constitutional monarchy under King Tupou VI. The Prime Minister is elected by the Legislative Assembly, which combines elected people's representatives with representatives chosen by the hereditary nobility. Lord Fakafanua, a noble and former long-serving Speaker, became Prime Minister after the November 2025 election. In August 2026 he reshuffled his cabinet after two ministers were unseated by the courts.",
+    "synopsis": "Tonga is a constitutional monarchy under King Tupou VI, where the Legislative Assembly, made up of elected people's representatives and representatives of the hereditary nobility, elects the Prime Minister. Lord Fakafanua, a noble and former long-serving Speaker, became Prime Minister after the November 2025 election. In 2026 two of his ministers were unseated over electoral offences, which led to a cabinet reshuffle and by-elections in October.",
     "policies": [
-      "Cabinet renewal: three ministers were brought in in August 2026, two of them non-elected appointees in Finance and Health, which the Prime Minister described as bringing in new ideas",
+      "Cabinet renewal after the August 2026 unseatings, including non-elected appointees in Finance and Health",
       "Close ties with Australia and other Pacific partners, including the Pacific Rugby League Partnership",
-      "Promotion of ocean protection and whale conservation as part of the climate agenda, including at COP31",
+      "Promotion of ocean protection and Pacific regional unity, including whale conservation as part of the climate agenda",
       "Crown Prince Tupouto'a 'Ulukalala kept as Minister for Foreign Affairs and Defence",
       "Passage of the 2026/2027 national budget through the Legislative Assembly"
     ],
     "challenges": [
-      "Electoral-offence rulings that unseated two cabinet ministers and forced a reshuffle and by-elections",
-      "Debate over democratic reform after a noble became Prime Minister, which some pro-democracy advocates saw as a setback",
-      "Risk of wider United States visa restrictions affecting Tongan travellers",
-      "Parliamentary standing committees failing to reach a quorum",
+      "Electoral bribery rulings against several cabinet members, which unseated two ministers and forced a reshuffle and by-elections",
+      "Debate over democratic reform after a noble became Prime Minister",
+      "Strains between Parliament, the government and the judiciary, including the Speaker's criticism of the government's handling of allegations about the Lord Chief Justice",
+      "Youth unemployment and the spread of illicit drugs",
       "Exposure to climate change and natural disasters"
     ],
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed on 2026-12-01: Lord Fakafanua as Prime Minister (16-10 vote), Lord Vaea as Speaker, Lord Chief Justice Malcolm Bishop KC (term from September 2024), the unseating of Semisi Sika and Lata'ifaingata'a Tangimana on 3 August 2026, the by-elections on 8 October 2026 won by their relatives, and the swearing-in of the two new MPs on 23 November 2026. The search tool reached its usage limit, so these items keep their existing values without fresh confirmation: the new MPs' names, the Prime Minister's exact start date (2025-12-18), the 2025 turnout figure, the Crown Prince's portfolio, the non-elected Finance and Health appointees, the Pacific Rugby League Partnership, the 2026/27 budget and the 2029 election timing. The US visa restriction and committee quorum challenges were replaced with better-sourced items, and the COP31 reference was removed because it was not confirmed."
   },
   {
     "iso3": "TUV",
@@ -865,9 +876,9 @@
         "note": "Due by January 2028 (the IPU gives 31 January 2028 as the expected date); electoral law reforms are planned before the vote."
       }
     ],
-    "synopsis": "Tuvalu is a small Pacific atoll nation and Commonwealth realm with a 16-member parliament in which every MP is an independent. Prime Minister Feleti Teo has led the government since February 2024, after elections that ousted Kausea Natano. In September 2026 Temukisa Auina Penehuro Hauma became the country's first woman Governor-General.",
+    "synopsis": "Tuvalu is a small Pacific atoll nation and Commonwealth realm with a 16-member parliament in which every MP is an independent. Prime Minister Feleti Teo has led the government since February 2024, after elections that ousted Kausea Natano. On 30 September 2026 Temukisa Auina Penehuro Hauma was inaugurated as the country's first woman Governor-General.",
     "policies": [
-      "International climate advocacy, including at the UN General Assembly and COP31, with sea-level rise treated as an existential threat",
+      "International climate advocacy, including at the UN General Assembly and COP31, with sea-level rise treated as an existential threat and calls for a move away from fossil fuels and an end to fossil fuel subsidies",
       "Keeping Tuvalu's statehood and maritime boundaries regardless of physical changes from climate change",
       "Keeping diplomatic relations with Taiwan",
       "Reforming electoral laws before the 2028 general election"
@@ -878,7 +889,8 @@
       "Political instability built into a non-partisan parliament, where prime ministers depend on shifting MP support",
       "Balancing ties with Australia, Taiwan and other partners amid geopolitical competition in the Pacific"
     ],
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Feleti Teo is still Prime Minister (he was speaking for Tuvalu at COP31 in mid-November 2026), and Temukisa Auina Penehuro Hauma was inaugurated as the first woman Governor-General on 30 September 2026. No no-confidence vote or change of government was found. Not re-confirmed because the search limit was reached: whether Sir Iakoba Italeli is still Speaker, the progress of the electoral reforms, and the exact 2028 election date. The existing values are kept for these."
   },
   {
     "iso3": "VUT",
@@ -914,7 +926,7 @@
       {
         "name": "Parliament",
         "control": "Five-party coalition led by the Leaders Party of Vanuatu",
-        "detail": "52 seats. January 2025 election: Leaders Party 9, Vanua'aku Pati 7, Iauko Group 6, Union of Moderate Parties 6, Rural Development Party 6, Graon mo Jastis Pati 5, Reunification Movement for Change 5, and 8 seats held one each by other parties, custom movements and one independent. At the 9 November 2026 sitting, 40 MPs sat with the government and 12 with the opposition."
+        "detail": "52 seats. January 2025 election: Leaders Party 9, Vanua'aku Pati 7, Iauko Group 6, Union of Moderate Parties 6, Rural Development Party 6, Graon mo Jastis Pati 5, Reunification Movement for Change 5, and 8 seats held one each by other parties, custom movements and one independent. At the 9 November 2026 sitting, 40 MPs sat with the government and 12 with the opposition. Ishmael Kalsakau is Leader of the Opposition and Felix Stephen is Speaker."
       }
     ],
     "judiciary": "The Supreme Court is the superior court, made up of the Chief Justice and puisne judges, and appeals go to the Court of Appeal. In December 2025 the Court of Appeal ruled that the Speaker's decision to block a no-confidence motion against the prime minister was unconstitutional, so the motion went to a vote.",
@@ -923,7 +935,7 @@
         "name": "General election (snap)",
         "date": "2025-01-16",
         "status": "held",
-        "note": "No party won a majority. The Leaders Party won the most seats (9) of the 52. A coalition government formed and Parliament elected Jotham Napat prime minister in February 2025."
+        "note": "No party won a majority. The Leaders Party won the most seats (9) of the 52. A coalition government formed, and Parliament elected Jotham Napat prime minister unopposed on 11 February 2025."
       },
       {
         "name": "Presidential election (indirect, by electoral college)",
@@ -938,9 +950,10 @@
         "note": "Due by law at the end of Parliament's four-year term, unless Parliament is dissolved early."
       }
     ],
-    "synopsis": "Vanuatu is a parliamentary republic. Parliament elects the prime minister, and the president, chosen by an electoral college, is largely ceremonial. Prime Minister Jotham Napat of the Leaders Party has led a five-party coalition since the snap election of January 2025. He defeated a no-confidence motion in December 2025, and the opposition withdrew a second motion before it was voted on in November 2026.",
+    "synopsis": "Vanuatu is a parliamentary republic. Parliament elects the prime minister, and the president, chosen by an electoral college, is largely ceremonial. Prime Minister Jotham Napat of the Leaders Party has led a five-party coalition since the snap election of January 2025. He defeated a no-confidence motion in December 2025, and on 9 November 2026 the opposition withdrew a second motion before it was voted on.",
     "policies": [
       "The government calls economic transformation its central goal",
+      "The Nakamal Agreement on security and development with Australia, signed by Prime Minister Napat and Prime Minister Albanese",
       "Negotiations with France, which the prime minister has briefed independence pioneers on",
       "International advocacy on climate change and climate justice",
       "Reform of political stability after earlier frequent changes of government"
@@ -949,9 +962,9 @@
       "Repeated no-confidence motions and unstable coalitions, with five prime ministers in about five years",
       "Parliamentary inquiries into allegations that diplomatic passports were sold",
       "Scrutiny of public spending, including the purchase of a rebuilt Twin Otter aircraft",
-      "High exposure to cyclones, earthquakes and climate change"
+      "High exposure to cyclones, earthquakes and climate change, including a magnitude 7.3 earthquake in March 2026"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "The fifth coalition party, the Iauko Group, is named in the January 2025 coalition agreement; 2026 reports confirm five coalition parties but do not name them, so its continued membership was not confirmed by name."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Napat is still prime minister, and the opposition's November 2026 no-confidence motion (moved by Gracia Shadrack and seconded by Opposition Leader Ishmael Kalsakau) was withdrawn on 9 November 2026 before a vote. October 2026 reports confirm a five-party coalition but do not name the parties, so the Iauko Group's continued membership is still not confirmed by name. A search-tool limit stopped this review from rechecking the 40-12 seat split or finding news after mid-November 2026. Those values come from the previous record. The Nakamal Agreement's entry-into-force status could not be confirmed. In late November 2026, Australia's opposition Coalition said it would not support the agreement because of its climate clause."
   }
 ]

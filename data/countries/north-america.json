@@ -1,497 +1,1570 @@
 [
   {
-    "iso3": "USA", "iso2": "us", "numeric": "840", "name": "United States", "region": "North America",
-    "system": "Federal presidential constitutional republic", "systemType": "presidential", "status": "stable",
+    "iso3": "USA",
+    "iso2": "us",
+    "numeric": "840",
+    "name": "United States",
+    "region": "North America",
+    "system": "Federal presidential constitutional republic",
+    "systemType": "presidential",
+    "status": "stable",
     "executive": {
       "leader": "headOfState",
-      "headOfState": { "name": "Donald Trump", "title": "President", "party": "Republican", "since": "2025-01-20" },
-      "headOfGovernment": { "name": "Donald Trump", "title": "President (VP: JD Vance)", "party": "Republican", "since": "2025-01-20" },
-      "governingParties": ["Republican Party"]
+      "headOfState": {
+        "name": "Donald Trump",
+        "title": "President",
+        "party": "Republican",
+        "since": "2025-01-20"
+      },
+      "headOfGovernment": {
+        "name": "Donald Trump",
+        "title": "President (VP: JD Vance)",
+        "party": "Republican",
+        "since": "2025-01-20"
+      },
+      "governingParties": [
+        "Republican Party"
+      ]
     },
     "legislature": [
-      { "name": "House of Representatives (435)", "control": "Republican until January 2027; Democrats won a majority on 3 Nov 2026", "detail": "Speaker Mike Johnson until the new House sits. As of 24 Nov 2026 Democrats had won 259 seats and Republicans 173 (AP; NBC News), with three still open: MN-1 goes to a recount (30 Nov–3 Dec, certified on 8 Dec) and LA-5 and LA-6 to runoffs on 12 Dec. Hakeem Jeffries, the Democratic leader, is in line to be Speaker." },
-      { "name": "Senate (100)", "control": "Republican (53–47) until January 2027; Democrats won a 56–44 majority on 3 Nov 2026", "detail": "Majority Leader John Thune until the new Senate sits in January 2027. The 56 include two independents who caucus with the Democrats. Democrats flipped nine Republican seats; the last two races were called by the AP for Scott Colom in Mississippi (11 Nov) and Mary Peltola in Alaska (17 Nov)." }
+      {
+        "name": "House of Representatives (435)",
+        "control": "Republican until January 2027; Democrats won a majority on 3 Nov 2026",
+        "detail": "Speaker Mike Johnson until the new House sits. As of 30 Nov 2026 Democrats had won 259 seats and Republicans 173 (AP, via Cook Political Report; NBC News). This is the Democrats' largest House majority since 1992. Three seats are still open. In MN-1, Democrat Jake Johnson led Rep. Brad Finstad by 324 votes on the results certified on 19 Nov; a hand recount across 21 counties began on 30 Nov. LA-5 (Pat Moore vs Gabe Firment) and LA-6 (Chauna Banks vs Blake Miguez) go to runoffs on 12 Dec. Hakeem Jeffries, the Democratic leader, is in line to be Speaker."
+      },
+      {
+        "name": "Senate (100)",
+        "control": "Republican (53–47) until January 2027; Democrats won a 56–44 majority on 3 Nov 2026",
+        "detail": "Majority Leader John Thune until the new Senate sits in January 2027. The 56 include two independents who caucus with the Democrats. Democrats flipped nine Republican seats. The last two races were called for Scott Colom in Mississippi (11 Nov) and Mary Peltola in Alaska (17 Nov). Chuck Schumer leads the Democratic caucus; Senate Democrats have yet to choose their leader for the new Congress."
+      }
     ],
     "judiciary": "Supreme Court, 6–3 conservative majority (Chief Justice John Roberts); major rulings on executive power, tariffs and immigration pending or recent.",
     "elections": [
-      { "name": "Presidential & congressional elections", "date": "2024-11-05", "status": "held" },
-      { "name": "Midterm elections (House, 1/3 Senate, 36 governors)", "date": "2026-11-03", "status": "held", "note": "Democrats won both chambers: a 56–44 Senate majority (all races called by 17 Nov) and 259 House seats to the Republicans' 173, with three still open (AP and NBC News, 24 Nov). The new Congress sits in January 2027." },      { "name": "Presidential election", "date": "2028-11-07", "status": "upcoming" }
+      {
+        "name": "Presidential & congressional elections",
+        "date": "2024-11-05",
+        "status": "held"
+      },
+      {
+        "name": "Midterm elections (House, 1/3 Senate, 36 governors)",
+        "date": "2026-11-03",
+        "status": "held",
+        "note": "Democrats won both chambers. In the Senate they won 56–44 after flipping nine Republican seats; all races were called by 17 Nov. In the House they won 259 seats to the Republicans' 173, with three still open (AP, 30 Nov). The MN-1 recount began on 30 Nov, and the LA-5 and LA-6 runoffs are on 12 Dec. The new Congress sits in January 2027."
+      },
+      {
+        "name": "Presidential election",
+        "date": "2028-11-07",
+        "status": "upcoming"
+      }
     ],
-    "synopsis": "Republicans hold the White House, with an assertive use of executive authority. Democrats won both chambers of Congress in the 3 November 2026 midterms, with a 56–44 Senate majority, so unified Republican control ends when the new Congress sits in January 2027; only the final House seat count is pending.",
-    "policies": ["Broad tariffs and trade renegotiation", "Immigration enforcement and deportations", "Federal workforce and regulatory cuts", "Tax cuts extended via the 2025 budget reconciliation law"],
-    "challenges": ["Cost of living, inflation and tariff effects", "Legal battles over the limits of executive power", "Deficits and federal debt", "Polarisation and divided government from January 2027"],
-    "lastVerified": "2026-11-26",
-    "reviewNote": "Senate checked on 25 Nov 2026: the AP called the last two races for the Democrats, Mississippi on 11 Nov (Scott Colom; Cindy Hyde-Smith conceded) and Alaska on 17 Nov (Mary Peltola), giving a 56–44 majority; these are AP calls, not certified results. House checked on 26 Nov 2026: Democrats 259, Republicans 173 after the AP called TN-4 for Victoria Broderick on 24 Nov (Scott DesJarlais conceded on 16 Nov); these are AP calls, not certified results. MN-1 (Jake Johnson leads Rep. Brad Finstad by 324 votes on the results certified on 19 Nov) goes to a recount, certified on 8 Dec, and LA-5 and LA-6 go to runoffs on 12 Dec: look again after 8 and 12 Dec. Confirm the new Speaker and Senate Majority Leader in January 2027."
+    "synopsis": "Republicans hold the White House, and the president makes assertive use of executive authority. Democrats won both chambers of Congress in the 3 November 2026 midterms, with a 56–44 Senate majority and at least 259 House seats. Unified Republican control ends when the new Congress sits in January 2027; three House seats are still to be decided.",
+    "policies": [
+      "Broad tariffs and trade renegotiation",
+      "Immigration enforcement and deportations",
+      "Federal workforce and regulatory cuts",
+      "Tax cuts extended via the 2025 budget reconciliation law"
+    ],
+    "challenges": [
+      "Cost of living, inflation and tariff effects",
+      "Legal battles over the limits of executive power",
+      "Deficits and federal debt",
+      "Polarisation and divided government from January 2027"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Checked on 1 Dec 2026. Senate: 56–44 to the Democrats, with Colom (Mississippi) and Peltola (Alaska) confirmed by CBS, CNN, Axios and the Washington Post. These are media calls, not certified results. House: 259 D to 173 R as of 30 Nov (AP via Cook Political Report; NBC News), with three seats open. MN-1: the hand recount began on 30 Nov, with Johnson ahead by 324 votes; the existing record gives 8 Dec for state certification, which I did not re-confirm. LA-5 and LA-6: runoffs on 12 Dec. Check again after 8 and 12 Dec. Status stays 'stable' because the open seats cannot change control of either chamber and the executive is unchanged. I hit the search limit before I could re-verify the judiciary note (any Supreme Court tariff ruling or vacancies) and congressional leadership elections; those are kept unchanged. Confirm the new Speaker and Senate Majority Leader in January 2027."
   },
   {
-    "iso3": "CAN", "iso2": "ca", "numeric": "124", "name": "Canada", "region": "North America",
-    "system": "Federal parliamentary constitutional monarchy", "systemType": "parliamentary-monarchy", "status": "stable",
+    "iso3": "CAN",
+    "iso2": "ca",
+    "numeric": "124",
+    "name": "Canada",
+    "region": "North America",
+    "system": "Federal parliamentary constitutional monarchy",
+    "systemType": "parliamentary-monarchy",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Charles III (represented by Governor General Mary Simon)", "title": "Monarch", "since": "2022" },
-      "headOfGovernment": { "name": "Mark Carney", "title": "Prime Minister", "party": "Liberal", "since": "2025-03-14" },
-      "governingParties": ["Liberal Party"]
+      "headOfState": {
+        "name": "Charles III (represented by Governor General Louise Arbour)",
+        "title": "Monarch",
+        "since": "2022-09-08"
+      },
+      "headOfGovernment": {
+        "name": "Mark Carney",
+        "title": "Prime Minister",
+        "party": "Liberal",
+        "since": "2025-03-14"
+      },
+      "governingParties": [
+        "Liberal Party"
+      ]
     },
     "legislature": [
-      { "name": "House of Commons (343)", "control": "Liberal (majority)", "detail": "Won a minority in April 2025; reached a majority in April 2026 through floor-crossings and by-elections. Opposition leader: Pierre Poilievre (Conservative)." },
-      { "name": "Senate (105)", "control": "Non-partisan / Independent Senators Group plurality", "detail": "Appointed on the PM's advice." }
+      {
+        "name": "House of Commons (343)",
+        "control": "Liberal (majority)",
+        "detail": "The Liberals won a minority (169 seats) in April 2025. They reached a majority (174 of 343 seats) in April 2026 after Conservative MPs crossed the floor and the party won three by-elections. By-elections in six ridings (Brantford–Brant South, Laurier–Sainte-Marie, Rosemont–La Petite-Patrie, Saint-Hyacinthe–Bagot–Acton, Scarborough North, Yorkton–Melville) are set for 7 December 2026. Opposition leader: Pierre Poilievre (Conservative), who won a leadership review with 87.4% in January 2026."
+      },
+      {
+        "name": "Senate (105)",
+        "control": "Non-partisan / Independent Senators Group plurality",
+        "detail": "Appointed on the PM's advice."
+      }
     ],
-    "judiciary": "Independent Supreme Court of Canada (Chief Justice Richard Wagner).",
+    "judiciary": "Independent Supreme Court of Canada (Chief Justice Richard Wagner). Justice Glenn Joyal was appointed in 2026 to replace Justice Sheilah Martin, who retired in May 2026.",
     "elections": [
-      { "name": "Federal election", "date": "2025-04-28", "status": "held", "note": "Liberals won 169 seats (minority)." },
-      { "name": "Federal election (fixed date, latest)", "date": "2029-10-15", "status": "upcoming" }
+      {
+        "name": "Federal election",
+        "date": "2025-04-28",
+        "status": "held",
+        "note": "Liberals won 169 seats (minority), Conservatives 144, Bloc Québécois 22. The Liberals later reached a majority in April 2026 through floor-crossings and by-election wins."
+      },
+      {
+        "name": "Federal election (fixed date, latest)",
+        "date": "2029-10-15",
+        "status": "upcoming"
+      }
     ],
-    "synopsis": "Mark Carney's Liberals govern with a majority, focused on responding to US tariffs and building domestic economic resilience. Major projects, defence and housing are central themes.",
-    "policies": ["Response to US trade pressure and diversification of exports", "Fast-tracking 'nation-building' infrastructure and energy projects", "Raising defence spending toward NATO targets", "Housing construction programme"],
-    "challenges": ["US tariffs and CUSMA renegotiation", "Housing affordability", "Alberta and Quebec tensions over federalism", "Fiscal deficits"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "Mark Carney's Liberals govern with a majority won between elections through floor-crossings and by-election wins in April 2026. This is the first time a Canadian government has moved from minority to majority between general elections. The government is focused on responding to US tariffs after the CUSMA review deadline passed without a deal, on speeding up major projects, and on defence and housing.",
+    "policies": [
+      "Response to US trade pressure and diversification of exports",
+      "Fast-tracking 'nation-building' infrastructure and energy projects, including Bill C-39 to speed up federal project reviews",
+      "Raising defence spending toward NATO targets",
+      "Housing construction programme"
+    ],
+    "challenges": [
+      "US sectoral tariffs and an unresolved CUSMA review after the 1 July 2026 deadline passed without agreement",
+      "Housing affordability",
+      "Alberta and Quebec tensions over federalism",
+      "Fiscal deficits"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Carney is PM with a Liberal majority (174/343 after the April 2026 by-elections); Louise Arbour has been Governor General since 8 June 2026, replacing Mary Simon; Poilievre remains Conservative leader; six by-elections are called for 7 December 2026; the CUSMA review deadline passed without a deal; Glenn Joyal joined the Supreme Court. Not confirmed because the search limit was reached: Richard Wagner still being Chief Justice, the Senate group make-up, the exact current Commons seat count after vacancies, and the current state of Alberta/Quebec tensions and the fiscal position. These keep their existing values. Executive leader unchanged (parliamentary system; the PM governs)."
   },
   {
-    "iso3": "MEX", "iso2": "mx", "numeric": "484", "name": "Mexico", "region": "North America",
-    "system": "Federal presidential republic", "systemType": "presidential", "status": "stable",
+    "iso3": "MEX",
+    "iso2": "mx",
+    "numeric": "484",
+    "name": "Mexico",
+    "region": "North America",
+    "system": "Federal presidential republic",
+    "systemType": "presidential",
+    "status": "stable",
     "executive": {
       "leader": "headOfState",
-      "headOfState": { "name": "Claudia Sheinbaum", "title": "President", "party": "Morena", "since": "2024-10-01" },
-      "headOfGovernment": { "name": "Claudia Sheinbaum", "title": "President", "party": "Morena", "since": "2024-10-01" },
-      "governingParties": ["Morena", "Labour Party (PT)", "Green Party (PVEM)"]
+      "headOfState": {
+        "name": "Claudia Sheinbaum",
+        "title": "President",
+        "party": "Morena",
+        "since": "2024-10-01"
+      },
+      "headOfGovernment": {
+        "name": "Claudia Sheinbaum",
+        "title": "President",
+        "party": "Morena",
+        "since": "2024-10-01"
+      },
+      "governingParties": [
+        "Morena",
+        "Labour Party (PT)",
+        "Green Party (PVEM)"
+      ]
     },
     "legislature": [
-      { "name": "Chamber of Deputies (500)", "control": "Morena-led coalition (supermajority)" },
-      { "name": "Senate (128)", "control": "Morena-led coalition (supermajority)" }
+      {
+        "name": "Chamber of Deputies (500)",
+        "control": "Morena-led coalition (supermajority)",
+        "detail": "Morena, PT and PVEM won 364 seats in 2024, above the two-thirds threshold of 334. All 500 seats are up for election on 6 June 2027."
+      },
+      {
+        "name": "Senate (128)",
+        "control": "Morena-led coalition (supermajority)",
+        "detail": "The coalition won 83 seats in 2024 and reached two-thirds through opposition defections in August–September 2024."
+      }
     ],
-    "judiciary": "Supreme Court elected by popular vote for the first time in June 2025 after a constitutional overhaul; new justices took office Sept 2025.",
+    "judiciary": "The Supreme Court and other federal judges were elected by popular vote for the first time in June 2025 under the 2024 constitutional overhaul, and the new justices took office in September 2025. A 2026 constitutional amendment, published 2 June 2026, postponed the second judicial election from 2027 to June 2028, reduced the number of candidacies and tightened candidate screening.",
     "elections": [
-      { "name": "General election", "date": "2024-06-02", "status": "held" },
-      { "name": "First judicial election", "date": "2025-06-01", "status": "held", "note": "Low turnout (~13%)." },
-      { "name": "Midterm federal elections (+ second judicial election)", "date": "2027-06-06", "status": "upcoming" },
-      { "name": "Presidential election", "date": "2030-06", "status": "upcoming" }
+      {
+        "name": "General election",
+        "date": "2024-06-02",
+        "status": "held",
+        "note": "Claudia Sheinbaum (Morena) elected president; the Morena-PT-PVEM alliance won a supermajority in the Chamber of Deputies and 83 of 128 Senate seats."
+      },
+      {
+        "name": "First judicial election",
+        "date": "2025-06-01",
+        "status": "held",
+        "note": "Low turnout (~13%)."
+      },
+      {
+        "name": "Midterm federal elections (Chamber of Deputies, plus concurrent state elections)",
+        "date": "2027-06-06",
+        "status": "upcoming",
+        "note": "All 500 deputies to be elected. The INE opened the 2026–2027 electoral process on 10 September 2026 and approved the ballot, including two new parties, on 5 November 2026."
+      },
+      {
+        "name": "Second judicial election",
+        "date": "2028-06",
+        "status": "upcoming",
+        "note": "Moved from 2027 to 2028 by a 2026 constitutional amendment."
+      },
+      {
+        "name": "Presidential election",
+        "date": "2030-06",
+        "status": "upcoming"
+      }
     ],
-    "synopsis": "Sheinbaum governs with large majorities, continuing the 'Fourth Transformation' project of her predecessor López Obrador. Relations with the US over trade, migration and cartels dominate.",
-    "policies": ["Social programmes and minimum-wage increases", "Judicial reform with elected judges", "Security strategy against cartels and fentanyl trafficking", "'Plan México' industrial and nearshoring policy"],
-    "challenges": ["US tariffs and USMCA review in 2026", "Organised crime violence", "Low growth and fiscal pressure (Pemex debt)", "Concerns over checks and balances"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "Sheinbaum governs with two-thirds majorities in both chambers, continuing the 'Fourth Transformation' project of her predecessor López Obrador. Congress has passed a series of constitutional reforms, including a 2026 electoral overhaul and a delay of the second judicial election to 2028. Relations with the US over trade, migration and cartels dominate, and the June 2027 midterms will decide the balance of power for the second half of her term.",
+    "policies": [
+      "Social programmes and minimum-wage increases",
+      "Elected judiciary, with the 2026 amendment tightening candidate screening",
+      "'Plan B' electoral reform reshaping the INE, party financing and electoral costs",
+      "Security strategy against cartels and fentanyl trafficking",
+      "'Plan México' industrial, infrastructure and nearshoring policy"
+    ],
+    "challenges": [
+      "US tariffs and the ongoing USMCA review and trade talks",
+      "Organised crime violence",
+      "Low growth and fiscal pressure (Pemex debt)",
+      "Keeping PT and PVEM allies on board ahead of the 2027 midterms",
+      "Concerns over checks and balances and electoral independence"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "A search tool limit stopped verification of three items, which keep their existing values: current seat counts in each chamber (only the 2024 results and the Senate defections were confirmed), the outcome of the 2026 USMCA joint review (reports from November 2026 describe US–Mexico trade talks as still ongoing), and whether Morena, PT and PVEM will run as an alliance in 2027. Executive leader unchanged: Sheinbaum remains president."
   },
   {
-    "iso3": "GTM", "iso2": "gt", "numeric": "320", "name": "Guatemala", "region": "North America",
-    "system": "Unitary presidential republic", "systemType": "presidential", "status": "stable",
+    "iso3": "GTM",
+    "iso2": "gt",
+    "numeric": "320",
+    "name": "Guatemala",
+    "region": "North America",
+    "system": "Unitary presidential republic",
+    "systemType": "presidential",
+    "status": "stable",
     "executive": {
       "leader": "headOfState",
-      "headOfState": { "name": "Bernardo Arévalo", "title": "President", "party": "Movimiento Semilla (successor movement Raíces)", "since": "2024-01-14" },
-      "headOfGovernment": { "name": "Bernardo Arévalo", "title": "President", "since": "2024-01-14" },
-      "governingParties": ["Semilla / Raíces (minority)"]
+      "headOfState": {
+        "name": "Bernardo Arévalo",
+        "title": "President",
+        "party": "Movimiento Semilla (successor movement Raíces)",
+        "since": "2024-01-14"
+      },
+      "headOfGovernment": {
+        "name": "Bernardo Arévalo",
+        "title": "President",
+        "since": "2024-01-14"
+      },
+      "governingParties": [
+        "Semilla / Raíces (minority)"
+      ]
     },
-    "legislature": [{ "name": "Congress (160)", "control": "Opposition-leaning, fragmented", "detail": "The president's party holds a small minority." }],
-    "judiciary": "Constitutional Court and Public Ministry; the Attorney General's office was in long conflict with the president (Consuelo Porras's term ended May 2026).",
-    "elections": [
-      { "name": "General election", "date": "2023-08-20", "status": "held" },
-      { "name": "General election", "date": "2027-06", "status": "upcoming" }
+    "legislature": [
+      {
+        "name": "Congress (160)",
+        "control": "Opposition-leaning, fragmented",
+        "detail": "The president's party holds a small minority. Majorities are built issue by issue among several parties."
+      }
     ],
-    "synopsis": "Anti-corruption reformer Arévalo governs with a weak position in Congress. Selection of a new attorney general and top judges in 2026 has been pivotal.",
-    "policies": ["Anti-corruption and institutional reform", "Infrastructure investment", "Migration cooperation with the US"],
-    "challenges": ["Hostile congress and entrenched elites", "Gang violence and prison security", "Poverty and emigration"],
-    "lastVerified": "2026-10-25"
+    "judiciary": "Constitutional Court and Public Ministry. Attorney General Consuelo Porras, who had long been in conflict with the president, left office at the end of her term in May 2026. President Arévalo named Gabriel Estuardo García Luna as Attorney General on 5 May 2026, for a term running from 17 May 2026 to 17 May 2030.",
+    "elections": [
+      {
+        "name": "General election",
+        "date": "2023-08-20",
+        "status": "held",
+        "note": "Bernardo Arévalo (Semilla) won the presidential runoff against Sandra Torres (UNE). He took office on 14 January 2024."
+      },
+      {
+        "name": "General election",
+        "date": "2027-06",
+        "status": "upcoming",
+        "note": "First round for the presidency, Congress and local offices. A runoff would follow, expected in August 2027. The next president takes office on 14 January 2028. Arévalo cannot run again because the constitution bars re-election."
+      }
+    ],
+    "synopsis": "Anti-corruption reformer Bernardo Arévalo governs with a weak position in a fragmented Congress. In 2026 he appointed a new attorney general, Gabriel García Luna, replacing Consuelo Porras after a long conflict with her office. Attention is turning to the June 2027 general election, in which Arévalo cannot stand.",
+    "policies": [
+      "Anti-corruption and institutional reform, including changes at the Public Ministry",
+      "Infrastructure investment",
+      "Security operations against gangs and tighter prison control",
+      "Migration cooperation with the US"
+    ],
+    "challenges": [
+      "Hostile Congress and entrenched elites",
+      "Gang violence and prison security",
+      "Poverty and emigration",
+      "Political polarisation ahead of the 2027 general election"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Search access was limited during this review. Confirmed: Gabriel Estuardo García Luna was named Attorney General on 5 May 2026 (term 17 May 2026 to 17 May 2030). Still to check: the exact 2027 election date, which the electoral tribunal (TSE) normally sets when it calls the election in January; the current Congress seat counts and leadership; whether Raíces is registered as a party; and who sits on the 2026-2031 Constitutional Court. Existing values were kept for these. The executive leader stays headOfState because Guatemala is a presidential system."
   },
   {
-    "iso3": "BLZ", "iso2": "bz", "numeric": "084", "name": "Belize", "region": "North America",
-    "system": "Parliamentary constitutional monarchy", "systemType": "parliamentary-monarchy", "status": "stable",
+    "iso3": "BLZ",
+    "iso2": "bz",
+    "numeric": "084",
+    "name": "Belize",
+    "region": "North America",
+    "system": "Parliamentary constitutional monarchy",
+    "systemType": "parliamentary-monarchy",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Charles III (Governor-General Froyla Tzalam)", "title": "Monarch" },
-      "headOfGovernment": { "name": "John Briceño", "title": "Prime Minister", "party": "People's United Party (PUP)", "since": "2020" },
-      "governingParties": ["People's United Party"]
+      "headOfState": {
+        "name": "Charles III (Governor-General Dame Froyla Tzalam)",
+        "title": "Monarch"
+      },
+      "headOfGovernment": {
+        "name": "John Briceño",
+        "title": "Prime Minister",
+        "party": "People's United Party (PUP)",
+        "since": "2020"
+      },
+      "governingParties": [
+        "People's United Party"
+      ]
     },
     "legislature": [
-      { "name": "House of Representatives (31)", "control": "PUP (large majority)" },
-      { "name": "Senate", "control": "Appointed; government majority" }
+      {
+        "name": "House of Representatives (31)",
+        "control": "PUP (large majority)",
+        "detail": "PUP 26, UDP 5 after the March 2025 election. Leader of the Opposition: Tracy Panton (UDP), since March 2025."
+      },
+      {
+        "name": "Senate",
+        "control": "Appointed; government majority"
+      }
     ],
     "judiciary": "Supreme Court and Court of Appeal; Caribbean Court of Justice is final appellate court.",
     "elections": [
-      { "name": "General election", "date": "2025-03-12", "status": "held", "note": "PUP re-elected in a landslide." },
-      { "name": "General election (due)", "date": "2030", "status": "upcoming" }
+      {
+        "name": "General election",
+        "date": "2025-03-12",
+        "status": "held",
+        "note": "PUP re-elected in a landslide, winning 26 of 31 seats with about 58.8% of the vote; the divided UDP won 5 (about 38.3%). UDP leader Moses 'Shyne' Barrow lost his seat, and Tracy Panton became Leader of the Opposition."
+      },
+      {
+        "name": "General election (due)",
+        "date": "2030",
+        "status": "upcoming"
+      }
     ],
-    "synopsis": "Briceño's PUP won a second consecutive landslide in 2025. Economic recovery and the Guatemala territorial dispute at the ICJ are key issues.",
-    "policies": ["Tourism and agriculture-led growth", "Social programmes and debt management", "ICJ case on Guatemala's territorial claim"],
-    "challenges": ["Crime", "Cost of living", "Climate vulnerability"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "Prime Minister John Briceño's People's United Party won a second consecutive landslide in March 2025, keeping 26 of 31 House seats against a divided United Democratic Party, now led by Tracy Panton. In 2026 the government's main issues were violent crime, including a state of emergency in parts of Belize City from May, cost-of-living relief, and territorial cases at the International Court of Justice.",
+    "policies": [
+      "#planBelize 2.0 Medium-Term Development Strategy 2026–2030, guiding public investment and policy priorities",
+      "Cost-of-living relief measures passed in November 2026, with cuts to government spending",
+      "Tourism- and agriculture-led growth, with debt management",
+      "Belize Sustainable Ocean Plan, with protection for 30% of Belize's ocean",
+      "ICJ cases on Guatemala's territorial claim and on the Sapodilla Cayes (Belize v. Honduras), in which Guatemala was allowed to intervene in March 2026"
+    ],
+    "challenges": [
+      "Violent crime and gang activity, including a 2026 state of emergency in Belize City",
+      "High cost of living",
+      "Public debt and limited fiscal space",
+      "Climate vulnerability and hurricane exposure"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Briceño is still PM and Dame Froyla Tzalam is still Governor-General; 2025 election result PUP 26, UDP 5; Panton is opposition leader; ICJ judgment of 19 March 2026 allowing Guatemala to intervene in Belize v. Honduras; November 2026 cost-of-living measures and planBelize 2.0. Not re-checked this round (search limit reached), so existing values kept: the current procedural stage of the main Guatemala/Belize territorial case at the ICJ, and the Senate's exact composition. The leader stays headOfGovernment; power has not moved."
   },
   {
-    "iso3": "HND", "iso2": "hn", "numeric": "340", "name": "Honduras", "region": "North America",
-    "system": "Unitary presidential republic", "systemType": "presidential", "status": "stable",
+    "iso3": "HND",
+    "iso2": "hn",
+    "numeric": "340",
+    "name": "Honduras",
+    "region": "North America",
+    "system": "Unitary presidential republic",
+    "systemType": "presidential",
+    "status": "stable",
     "executive": {
       "leader": "headOfState",
-      "headOfState": { "name": "Nasry Asfura", "title": "President", "party": "National Party", "since": "2026-01-27" },
-      "headOfGovernment": { "name": "Nasry Asfura", "title": "President", "party": "National Party", "since": "2026-01-27" },
-      "governingParties": ["National Party"]
+      "headOfState": {
+        "name": "Nasry Asfura",
+        "title": "President",
+        "party": "National Party",
+        "since": "2026-01-27"
+      },
+      "headOfGovernment": {
+        "name": "Nasry Asfura",
+        "title": "President",
+        "party": "National Party",
+        "since": "2026-01-27"
+      },
+      "governingParties": [
+        "National Party"
+      ]
     },
-    "legislature": [{ "name": "National Congress (128)", "control": "No single-party majority", "detail": "National and Liberal parties dominate; LIBRE lost ground in 2025." }],
+    "legislature": [
+      {
+        "name": "National Congress (128)",
+        "control": "No single-party majority; National Party plurality",
+        "detail": "National 49, Liberal 41, Libre 35, PINU-SD 2, Christian Democrats 1 (65 needed for a majority). Tomás Zambrano (National) was confirmed as President of Congress in January 2026 with 87 votes, which required support from outside his party."
+      }
+    ],
     "judiciary": "Supreme Court of Justice; politicised appointments and weak independence.",
     "elections": [
-      { "name": "General election", "date": "2025-11-30", "status": "held", "note": "Asfura narrowly beat Salvador Nasralla after a contested count; endorsed by Donald Trump." },
-      { "name": "General election", "date": "2029-11", "status": "upcoming" }
+      {
+        "name": "General election",
+        "date": "2025-11-30",
+        "status": "held",
+        "note": "Asfura (National) narrowly beat Salvador Nasralla (Liberal) after a contested count; he was endorsed by Donald Trump. Congress: National 49 seats (35.3%), Liberal 41 (34.6%), Libre 35 (24.3%), PINU-SD 2, Christian Democrats 1."
+      },
+      {
+        "name": "General election",
+        "date": "2029-11",
+        "status": "upcoming",
+        "note": "Presidential, congressional and municipal elections due by late November 2029."
+      }
     ],
-    "synopsis": "Conservative Asfura took office in January 2026 after a disputed, razor-thin election that ended the left-wing LIBRE government. He has realigned Honduras with the US and Taiwan-friendly positions.",
-    "policies": ["Closer alignment with the United States", "Security crackdown on gangs", "Investment-friendly economic policy"],
-    "challenges": ["Legitimacy questions after a contested count", "Gang violence and drug trafficking", "Poverty and migration"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "Conservative Nasry Asfura of the National Party took office in January 2026 after a razor-thin, disputed election that ended the left-wing LIBRE government. His party holds a plurality but not a majority in Congress. He has aligned Honduras more closely with the United States and is reviewing his predecessor's agreements with China, including whether to restore ties with Taiwan.",
+    "policies": [
+      "Closer alignment with the United States",
+      "Review of agreements with China and possible restoration of ties with Taiwan",
+      "Security crackdown on gangs",
+      "Investment-friendly economic policy focused on economic recovery and jobs"
+    ],
+    "challenges": [
+      "Legitimacy questions after a contested count",
+      "Passing laws without a majority in Congress",
+      "Gang violence and drug trafficking",
+      "Poverty, unemployment and migration"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Asfura is President (in office since 27 January 2026) and on 30 November 2026 said he will keep running the Health Ministry himself. Confirmed: seat counts in Congress and Tomás Zambrano as President of Congress. Not confirmed: whether Honduras has actually restored diplomatic ties with Taiwan. The latest source found (about May 2026) says only that it is considering it, so the synopsis says 'reviewing'. Kept without fresh confirmation because the search limit was reached: the judiciary note, the gang-crackdown policy and the 2029 election month. The leader is unchanged, since in this presidential system the President directs the government."
   },
   {
-    "iso3": "SLV", "iso2": "sv", "numeric": "222", "name": "El Salvador", "region": "North America",
-    "system": "Unitary presidential republic (dominant-party)", "systemType": "presidential", "status": "stable",
+    "iso3": "SLV",
+    "iso2": "sv",
+    "numeric": "222",
+    "name": "El Salvador",
+    "region": "North America",
+    "system": "Unitary presidential republic (dominant-party)",
+    "systemType": "presidential",
+    "status": "stable",
     "executive": {
       "leader": "headOfState",
-      "headOfState": { "name": "Nayib Bukele", "title": "President", "party": "Nuevas Ideas", "since": "2019" },
-      "headOfGovernment": { "name": "Nayib Bukele", "title": "President", "party": "Nuevas Ideas", "since": "2019" },
-      "governingParties": ["Nuevas Ideas"]
+      "headOfState": {
+        "name": "Nayib Bukele",
+        "title": "President",
+        "party": "Nuevas Ideas",
+        "since": "2019-06-01"
+      },
+      "headOfGovernment": {
+        "name": "Nayib Bukele",
+        "title": "President",
+        "party": "Nuevas Ideas",
+        "since": "2019-06-01"
+      },
+      "governingParties": [
+        "Nuevas Ideas"
+      ]
     },
-    "legislature": [{ "name": "Legislative Assembly (60)", "control": "Nuevas Ideas supermajority (54 seats)" }],
-    "judiciary": "Supreme Court reshaped by the governing party since 2021; limited independence.",
+    "legislature": [
+      {
+        "name": "Legislative Assembly (60)",
+        "control": "Nuevas Ideas supermajority (54 seats)",
+        "detail": "Members elected in 2024 serve until 30 April 2027. Small allied parties often vote with Nuevas Ideas; for example, the October 2026 extension of the state of exception passed with 57 votes."
+      }
+    ],
+    "judiciary": "The Supreme Court has been reshaped by the governing party since 2021, when the Assembly replaced the Constitutional Chamber judges. Courts have limited independence from the executive.",
     "elections": [
-      { "name": "General election", "date": "2024-02-04", "status": "held" },
-      { "name": "General election (presidential, legislative, municipal)", "date": "2027-02", "status": "upcoming", "note": "2025 reform allows indefinite re-election and moved the presidential vote to 2027." }
+      {
+        "name": "General election (presidential and legislative)",
+        "date": "2024-02-04",
+        "status": "held",
+        "note": "Bukele was re-elected with about 85% of the vote. Nuevas Ideas won 54 of the 60 Assembly seats."
+      },
+      {
+        "name": "General election (presidential, legislative, municipal)",
+        "date": "2027-02-28",
+        "status": "upcoming",
+        "note": "This is the first general election held under the 2025 constitutional reform, which allows indefinite re-election. On 19 November 2026 Bukele registered with the electoral tribunal (TSE) to run for a third consecutive term, with Félix Ulloa as his running mate. Nuevas Ideas has registered candidates for all 60 Assembly seats."
+      }
     ],
-    "synopsis": "Bukele remains highly popular for a security crackdown that sharply cut homicides, under an extended state of exception. Constitutional changes in 2025 allow indefinite re-election.",
-    "policies": ["State of exception and mass incarceration of gang members", "Cooperation with the US on deportee detention", "Scaled-back Bitcoin policy under IMF deal"],
-    "challenges": ["Human rights and rule-of-law concerns", "Public debt", "Low investment and growth"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "President Nayib Bukele and his Nuevas Ideas party control the executive and hold a supermajority in the Legislative Assembly. A gang crackdown under a state of exception in place since March 2022 has sharply cut homicides and keeps him popular. After the 2025 constitutional reform allowed indefinite re-election, Bukele registered in November 2026 to run for a third term in the general election of 28 February 2027.",
+    "policies": [
+      "State of exception, extended monthly since March 2022, with more than 93,000 arrests and mass imprisonment of suspected gang members",
+      "Close alignment and cooperation with the United States, including the detention of deportees",
+      "IMF Extended Fund Facility programme, which requires fiscal consolidation and an end to buying Bitcoin with public funds",
+      "Chivo state Bitcoin wallet transferred to private majority ownership"
+    ],
+    "challenges": [
+      "Human rights, due process and rule-of-law concerns linked to the state of exception and the concentration of power",
+      "High public debt and meeting the IMF programme's targets, including pension reform",
+      "Low investment and economic growth",
+      "Weak and fragmented opposition ahead of the 2027 election"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Most facts were confirmed against current reporting: the 28 February 2027 election date (TSE), Bukele's registration on 19 November 2026, the November 2026 extension of the state of exception, the IMF reviews in October 2026 and Nuevas Ideas' candidate registration. My search limit ran out before I could check two things against a source. First, the exact 2024 vote share: about 85% comes from memory and still needs a source. Second, how the 2025 reform changed the presidential term (term length and end date). The 54-seat count is taken from the published 2024–2027 deputies list. The leader setting is unchanged: Bukele is president, head of state and head of government."
   },
   {
-    "iso3": "NIC", "iso2": "ni", "numeric": "558", "name": "Nicaragua", "region": "North America",
-    "system": "Presidential republic (authoritarian, co-presidency since 2025)", "systemType": "presidential", "status": "stable",
+    "iso3": "NIC",
+    "iso2": "ni",
+    "numeric": "558",
+    "name": "Nicaragua",
+    "region": "North America",
+    "system": "Presidential republic (authoritarian, co-presidency since 2025)",
+    "systemType": "presidential",
+    "status": "stable",
     "executive": {
       "leader": "headOfState",
-      "headOfState": { "name": "Daniel Ortega and Rosario Murillo", "title": "Co-Presidents", "party": "Sandinista National Liberation Front (FSLN)", "since": "2007 / co-presidency 2025" },
-      "headOfGovernment": { "name": "Daniel Ortega and Rosario Murillo", "title": "Co-Presidents", "party": "FSLN" },
-      "governingParties": ["FSLN"]
+      "headOfState": {
+        "name": "Daniel Ortega and Rosario Murillo",
+        "title": "Co-Presidents",
+        "party": "Sandinista National Liberation Front (FSLN)",
+        "since": "2007-01-10 (Ortega) / 2025-02-18 (Murillo as co-president)"
+      },
+      "headOfGovernment": {
+        "name": "Daniel Ortega and Rosario Murillo",
+        "title": "Co-Presidents",
+        "party": "FSLN"
+      },
+      "governingParties": [
+        "FSLN"
+      ]
     },
-    "legislature": [{ "name": "National Assembly (91)", "control": "FSLN supermajority" }],
-    "judiciary": "Courts controlled by the governing party.",
+    "legislature": [
+      {
+        "name": "National Assembly (91)",
+        "control": "FSLN supermajority",
+        "detail": "FSLN holds 76 seats (October 2026); the remaining seats belong to small parties that cooperate with the government, such as the PLC and PLI. Gustavo Porras (FSLN) is Assembly president."
+      }
+    ],
+    "judiciary": "Since the 2025 constitutional reform, the courts are formally under the co-presidency's coordination, and in practice they are controlled by the governing party.",
     "elections": [
-      { "name": "General election", "date": "2021-11-07", "status": "held", "note": "Widely condemned; main challengers jailed." },
-      { "name": "General election", "date": "2027-11", "status": "upcoming", "note": "Term extended to six years by 2025 constitutional reform." }
+      {
+        "name": "General election",
+        "date": "2021-11-07",
+        "status": "held",
+        "note": "Ortega re-elected and FSLN won 75 Assembly seats. The vote was widely condemned because the main challengers had been jailed."
+      },
+      {
+        "name": "General election",
+        "date": "2027-11",
+        "status": "upcoming",
+        "note": "The 2025 constitutional reform extended the term to six years, which put this election in November 2027. On 19 July 2026 Ortega said there would be no more elections and announced legal changes. No legal change cancelling the vote has been confirmed."
+      }
     ],
-    "synopsis": "Ortega and his wife Murillo formalised a co-presidency in a 2025 constitutional overhaul. Opposition, NGOs and the Church face sweeping repression.",
-    "policies": ["Consolidation of family/party control", "Ties with Russia, China and Iran"],
-    "challenges": ["International sanctions and isolation", "Emigration", "Succession"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "Daniel Ortega and his wife Rosario Murillo have ruled as co-presidents since a 2025 constitutional overhaul that put all branches of the state under the presidency. In July 2026 Ortega said Nicaragua would hold no more elections, and his long public absences have raised questions about his health and who will succeed him. The opposition, NGOs, independent media and the Catholic Church face sweeping restrictions.",
+    "policies": [
+      "Concentration of state power in the co-presidency and the FSLN",
+      "Stated plan to end competitive national elections (July 2026)",
+      "Stripping critics of nationality and confiscating their property",
+      "Close ties with Russia, China and Iran; cutting diplomatic ties with Western states such as Italy (July 2026)"
+    ],
+    "challenges": [
+      "International sanctions and diplomatic isolation",
+      "Large-scale emigration",
+      "Succession amid Ortega's declining health (68-day absence until 9 November 2026)",
+      "Human rights criticism from the UN and OAS"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Executive leader unchanged: Ortega and Murillo still jointly direct the government. Not confirmed because the search limit was reached: (1) whether a law or constitutional amendment formally cancelled the November 2027 election after Ortega's 19 July 2026 announcement; (2) the exact current seat totals for parties other than the FSLN, so the stated total of 91 is kept; (3) any sanctions announced in October or November 2026."
   },
   {
-    "iso3": "CRI", "iso2": "cr", "numeric": "188", "name": "Costa Rica", "region": "North America",
-    "system": "Unitary presidential republic", "systemType": "presidential", "status": "stable",
+    "iso3": "CRI",
+    "iso2": "cr",
+    "numeric": "188",
+    "name": "Costa Rica",
+    "region": "North America",
+    "system": "Unitary presidential republic",
+    "systemType": "presidential",
+    "status": "stable",
     "executive": {
       "leader": "headOfState",
-      "headOfState": { "name": "Laura Fernández", "title": "President", "party": "Pueblo Soberano", "since": "2026-05-08" },
-      "headOfGovernment": { "name": "Laura Fernández", "title": "President", "party": "Pueblo Soberano", "since": "2026-05-08" },
-      "governingParties": ["Pueblo Soberano"]
+      "headOfState": {
+        "name": "Laura Fernández",
+        "title": "President",
+        "party": "Pueblo Soberano",
+        "since": "2026-05-08"
+      },
+      "headOfGovernment": {
+        "name": "Laura Fernández",
+        "title": "President",
+        "party": "Pueblo Soberano",
+        "since": "2026-05-08"
+      },
+      "governingParties": [
+        "Pueblo Soberano"
+      ]
     },
-    "legislature": [{ "name": "Legislative Assembly (57)", "control": "Pueblo Soberano absolute majority, with 31 of 57 seats won in the election of 1 February 2026; Assembly President Yara Jiménez (Pueblo Soberano) since 2026-05-01" }],
-    "judiciary": "Independent Supreme Court; Constitutional Chamber (Sala IV) is a strong check.",
+    "legislature": [
+      {
+        "name": "Legislative Assembly (57)",
+        "control": "Pueblo Soberano absolute majority (31 of 57 seats; 29 needed for a majority, 38 for constitutional reforms)",
+        "detail": "Seats from the 1 February 2026 election: Pueblo Soberano 31, Liberación Nacional 17, Frente Amplio 7, Unidad Social Cristiana 1, Coalición Agenda Ciudadana 1. Assembly President Yara Jiménez (Pueblo Soberano) since 2026-05-01; Pueblo Soberano holds every seat on the Assembly's governing board."
+      }
+    ],
+    "judiciary": "Independent Supreme Court; Constitutional Chamber (Sala IV) is a strong check and has questioned provisions of the government's budget bills.",
     "elections": [
-      { "name": "General election", "date": "2026-02-01", "status": "held", "note": "Fernández, Rodrigo Chaves's chosen successor, won in the first round. Pueblo Soberano won 31 of the 57 Assembly seats." },
-      { "name": "General election", "date": "2030-02", "status": "upcoming" }
+      {
+        "name": "General election",
+        "date": "2026-02-01",
+        "status": "held",
+        "note": "Laura Fernández (Pueblo Soberano), Rodrigo Chaves's chosen successor, won in the first round and was declared elected by the TSE on 3 March 2026. Pueblo Soberano won 31 of the 57 Assembly seats, the largest single-party total since 1982."
+      },
+      {
+        "name": "General election",
+        "date": "2030-02-03",
+        "status": "upcoming",
+        "note": "President, two vice-presidents and all 57 Assembly seats. Under the current constitution a president cannot run for a second consecutive term."
+      }
     ],
-    "synopsis": "Laura Fernández continues outgoing president Chaves's populist, security-focused agenda with a much stronger legislative position.",
-    "policies": ["Tough-on-crime measures and prison expansion", "Institutional reforms to reduce checks on the executive", "Investment attraction (semiconductors, medical devices)"],
-    "challenges": ["Rising drug-related homicides", "Tension with courts and auditors", "Fiscal consolidation"],
-    "lastVerified": "2026-11-25"
+    "synopsis": "Laura Fernández took office on 8 May 2026 and is continuing Rodrigo Chaves's populist, security-focused agenda. Chaves stays in the government as Minister of the Presidency and Finance. Her party, Pueblo Soberano, holds an absolute majority in the Legislative Assembly but is seven seats short of the 38 needed to amend the constitution.",
+    "policies": [
+      "Tough measures against organised crime and drug trafficking, including tougher prison rules",
+      "Reforms of state institutions, including a constitutional amendment (filed in October 2026) to allow consecutive presidential re-election",
+      "Attracting investment in high-tech manufacturing such as semiconductors and medical devices",
+      "Close alignment with the United States and a hard line on Cuba's government"
+    ],
+    "challenges": [
+      "Rising homicides linked to drug trafficking",
+      "Disputes with the courts, the comptroller and the opposition over the limits of executive power",
+      "The Assembly rejected the 2027 national budget on 29 November 2026 (38 votes to 15), leaving the budget in constitutional uncertainty",
+      "Getting the 38 votes needed for constitutional reforms; polls show most Costa Ricans oppose consecutive re-election",
+      "Fiscal consolidation and public debt"
+    ],
+    "lastVerified": "2026-12-01"
   },
   {
-    "iso3": "PAN", "iso2": "pa", "numeric": "591", "name": "Panama", "region": "North America",
-    "system": "Unitary presidential republic", "systemType": "presidential", "status": "stable",
+    "iso3": "PAN",
+    "iso2": "pa",
+    "numeric": "591",
+    "name": "Panama",
+    "region": "North America",
+    "system": "Unitary presidential republic",
+    "systemType": "presidential",
+    "status": "stable",
     "executive": {
       "leader": "headOfState",
-      "headOfState": { "name": "José Raúl Mulino", "title": "President", "party": "Realizando Metas (RM)", "since": "2024-07-01" },
-      "headOfGovernment": { "name": "José Raúl Mulino", "title": "President", "party": "RM", "since": "2024-07-01" },
-      "governingParties": ["Realizando Metas"]
+      "headOfState": {
+        "name": "José Raúl Mulino",
+        "title": "President",
+        "party": "Realizando Metas (RM)",
+        "since": "2024-07-01"
+      },
+      "headOfGovernment": {
+        "name": "José Raúl Mulino",
+        "title": "President",
+        "party": "Realizando Metas (RM)",
+        "since": "2024-07-01"
+      },
+      "governingParties": [
+        "Realizando Metas"
+      ]
     },
-    "legislature": [{ "name": "National Assembly (71)", "control": "Fragmented; large independent (Vamos) bloc" }],
-    "judiciary": "Supreme Court of Justice.",
+    "legislature": [
+      {
+        "name": "National Assembly (71)",
+        "control": "Fragmented; no single-party majority; large independent (Vamos) bloc",
+        "detail": "President: Shirley Castañedas (RM) since 1 July 2026, elected with 42 votes for the 2026–2027 session; first VP Manuel Cohen (CD), second VP Manuel Cheng (independent). Term 2024–2029."
+      }
+    ],
+    "judiciary": "Supreme Court of Justice (nine magistrates); presided by María Cristina Chen Stanziola since 2 January 2026 (2026–2027 term). In January 2026 the Court ruled CK Hutchison's Panama Ports concession at the canal unconstitutional; it voided the Cobre Panamá mining contract in 2023.",
     "elections": [
-      { "name": "General election", "date": "2024-05-05", "status": "held" },
-      { "name": "General election", "date": "2029-05", "status": "upcoming" }
+      {
+        "name": "General election",
+        "date": "2024-05-05",
+        "status": "held",
+        "note": "José Raúl Mulino (RM) won the presidency as a stand-in for disqualified ex-president Ricardo Martinelli; a fragmented National Assembly was elected with a large independent bloc."
+      },
+      {
+        "name": "General election",
+        "date": "2029-05",
+        "status": "upcoming",
+        "note": "Presidential, National Assembly and local elections; constitutionally held on the first Sunday of May (expected 6 May 2029)."
+      }
     ],
-    "synopsis": "Mulino has navigated US pressure over the Panama Canal while pushing unpopular pension reform and fiscal tightening.",
-    "policies": ["Defending canal sovereignty while cooperating with the US", "Social security (CSS) reform", "Fiscal consolidation and investment-grade recovery"],
-    "challenges": ["Protests over pension reform and mining", "Canal water shortages", "Darién migration route"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "President José Raúl Mulino has rebuilt ties with the United States after tensions over the Panama Canal in 2025; in January 2026 the Supreme Court annulled CK Hutchison's canal port concession, which China protested. His government has pushed social security reform and fiscal tightening, and is weighing the future of the closed Cobre Panamá copper mine after a government commission recommended an orderly closure in September 2026.",
+    "policies": [
+      "Defending canal sovereignty while cooperating with the US on security",
+      "Social security (CSS) reform",
+      "Fiscal consolidation and investment-grade recovery",
+      "Deciding the future of the Cobre Panamá mine following the September 2026 interministerial report"
+    ],
+    "challenges": [
+      "Social unrest over pension reform and mining",
+      "Fallout from the canal ports ruling, including China's response and Hutchison's damages claims",
+      "Canal water shortages",
+      "Darién migration route"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Mulino is still president (state visit to Singapore in October 2026; Chatham House event on 3 December 2026); Assembly and Supreme Court leaders; Hutchison ruling; Cobre Panamá commission report (30 September 2026, recommending orderly closure). Unconfirmed because the search limit was reached: current seat counts by party, any final presidential decision on Cobre Panamá after the report, and the exact 2029 election date (2029-05 kept; 6 May is the first Sunday by constitutional rule). Leader unchanged: presidential system."
   },
   {
-    "iso3": "CUB", "iso2": "cu", "numeric": "192", "name": "Cuba", "region": "North America",
-    "system": "Unitary one-party socialist republic", "systemType": "one-party", "status": "stable",
+    "iso3": "CUB",
+    "iso2": "cu",
+    "numeric": "192",
+    "name": "Cuba",
+    "region": "North America",
+    "system": "Unitary one-party socialist republic",
+    "systemType": "one-party",
+    "status": "stable",
     "executive": {
       "leader": "headOfState",
-      "headOfState": { "name": "Miguel Díaz-Canel", "title": "President; First Secretary of the Communist Party", "party": "Communist Party of Cuba", "since": "2018 / 2021" },
-      "headOfGovernment": { "name": "Manuel Marrero Cruz", "title": "Prime Minister", "party": "Communist Party of Cuba", "since": "2019" },
-      "governingParties": ["Communist Party of Cuba"]
+      "headOfState": {
+        "name": "Miguel Díaz-Canel",
+        "title": "President; First Secretary of the Communist Party",
+        "party": "Communist Party of Cuba",
+        "since": "2018 / 2021"
+      },
+      "headOfGovernment": {
+        "name": "Manuel Marrero Cruz",
+        "title": "Prime Minister",
+        "party": "Communist Party of Cuba",
+        "since": "2019"
+      },
+      "governingParties": [
+        "Communist Party of Cuba"
+      ]
     },
-    "legislature": [{ "name": "National Assembly of People's Power (470)", "control": "Communist Party (single-list elections)" }],
+    "legislature": [
+      {
+        "name": "National Assembly of People's Power (470)",
+        "control": "Communist Party (single-list elections)",
+        "detail": "10th Legislature; its seventh ordinary session was held on 29–30 July 2026 in Havana and seated ten new deputies."
+      }
+    ],
     "judiciary": "People's Supreme Court, subordinate to the National Assembly.",
     "elections": [
-      { "name": "National Assembly election", "date": "2023-03-26", "status": "held" },
-      { "name": "National Assembly election", "date": "2028", "status": "upcoming" }
+      {
+        "name": "National Assembly election",
+        "date": "2023-03-26",
+        "status": "held",
+        "note": "All 470 seats were filled from a single list of candidates. The candidates were chosen by the National Candidature Commission, with one candidate per seat."
+      },
+      {
+        "name": "National Assembly election",
+        "date": "2028-03",
+        "status": "upcoming",
+        "note": "Due by March 2028 for all 470 seats."
+      }
     ],
-    "synopsis": "Cuba faces its deepest economic crisis since the 1990s, with chronic blackouts and mass emigration. The Party maintains tight political control.",
-    "policies": ["Limited opening to private small businesses (MSMEs)", "Partial dollarisation measures", "Close ties with Russia and China"],
-    "challenges": ["Energy grid collapse and blackouts", "Food and medicine shortages", "Tightened US sanctions", "Emigration"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "Cuba is in its deepest economic crisis since the 1990s. A US oil blockade in 2026 has led to several nationwide grid collapses, along with shortages and large-scale emigration. Washington under Trump has increased pressure, including reported plans for military options, while President Díaz-Canel has said publicly that he will not step down. The Communist Party keeps tight political control.",
+    "policies": [
+      "Market-oriented reforms, including a limited opening to private small and medium-sized businesses (MSMEs)",
+      "Partial dollarisation measures",
+      "Close ties with Russia and China",
+      "Rejecting US demands for political change and citing national sovereignty"
+    ],
+    "challenges": [
+      "Fuel shortages under the US oil blockade, repeated nationwide blackouts and grid collapses",
+      "Food and medicine shortages and high inflation",
+      "Tougher US sanctions and threats of possible US military action",
+      "Mass emigration and a shrinking population"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed in November 2026: Díaz-Canel is still president and is refusing US calls to resign. The US oil blockade and the 2026 grid collapses are confirmed. The National Assembly's July 2026 session is confirmed, and the next Assembly election is due by March 2028. The search tool ran out of uses before I could confirm that Manuel Marrero Cruz is still prime minister as of late 2026. No source found reports him being replaced, so I kept him. I also couldn't check whether the Communist Party's Ninth Congress has been held, any changes at the People's Supreme Court, or recent emigration figures. Existing values are kept for all of these."
   },
   {
-    "iso3": "HTI", "iso2": "ht", "numeric": "332", "name": "Haiti", "region": "North America",
-    "system": "Transitional arrangement (presidency vacant)", "systemType": "transitional", "status": "in-flux",
+    "iso3": "HTI",
+    "iso2": "ht",
+    "numeric": "332",
+    "name": "Haiti",
+    "region": "North America",
+    "system": "Transitional arrangement (presidency vacant)",
+    "systemType": "transitional",
+    "status": "in-flux",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Vacant", "title": "President" },
-      "headOfGovernment": { "name": "Alix Didier Fils-Aimé", "title": "Prime Minister (sole executive)", "since": "2024-11; sole executive since 2026-02-07" },
-      "governingParties": ["Non-partisan transitional government"]
+      "headOfState": {
+        "name": "Vacant",
+        "title": "President"
+      },
+      "headOfGovernment": {
+        "name": "Alix Didier Fils-Aimé",
+        "title": "Prime Minister (sole executive)",
+        "since": "2024-11; sole executive since 2026-02-07"
+      },
+      "governingParties": [
+        "Non-partisan transitional government"
+      ]
     },
-    "legislature": [{ "name": "Parliament", "control": "Not functioning", "detail": "No sitting legislature since January 2023." }],
+    "legislature": [
+      {
+        "name": "Parliament",
+        "control": "Not functioning",
+        "detail": "No sitting legislature since January 2023."
+      }
+    ],
     "judiciary": "Court of Cassation; justice system severely weakened by gang violence.",
     "elections": [
-      { "name": "General election (first round: presidential and legislative)", "date": "2027-07-18", "status": "upcoming", "note": "Set by the Provisional Electoral Council (CEP) in its calendar of 28 October 2026, after the 30 August and 13 December 2026 dates were dropped; no vote was held in 2026." },
-      { "name": "General election (second round, with local elections)", "date": "2027-10-04", "status": "upcoming", "note": "CEP calendar of 28 October 2026; final second-round results due 20–23 October 2027." }
+      {
+        "name": "General election (first round: presidential and legislative)",
+        "date": "2027-07-18",
+        "status": "upcoming",
+        "note": "Set by the Provisional Electoral Council (CEP) in its revised calendar of 28 October 2026, after the 30 August and 13 December 2026 dates were dropped; no vote was held in 2026. More than 7,300 candidates have registered."
+      },
+      {
+        "name": "General election (second round, with local elections)",
+        "date": "2027-10-04",
+        "status": "upcoming",
+        "note": "CEP calendar of 28 October 2026; final second-round results due 20–23 October 2027."
+      }
     ],
-    "synopsis": "After the Transitional Presidential Council's mandate ended in February 2026, PM Fils-Aimé governs alone with US backing. Gangs control much of Port-au-Prince and an international Gang Suppression Force is deploying.",
-    "policies": ["Restoring security with the UN-authorised Gang Suppression Force", "Organising first elections since 2016", "Humanitarian response"],
-    "challenges": ["Gang control and mass displacement", "Lack of elected institutions", "Food insecurity"],
-    "lastVerified": "2026-11-25",
-    "reviewNote": "CEP calendar of 28 October 2026 sets the first round for 18 July 2027 and the second for 4 October 2027; dates have slipped repeatedly."
+    "synopsis": "After the Transitional Presidential Council's mandate ended in February 2026, PM Fils-Aimé governs alone with US backing, and elections have been postponed to July 2027. Gangs control much of Port-au-Prince, and the UN-authorised Gang Suppression Force, whose mandate runs to 31 March 2027, is still deploying.",
+    "policies": [
+      "Restoring security with the UN-authorised Gang Suppression Force",
+      "Organising first elections since 2016",
+      "Voter and candidate registration under the revised electoral calendar",
+      "Humanitarian response"
+    ],
+    "challenges": [
+      "Gang control and mass displacement",
+      "Lack of elected institutions",
+      "Repeated election delays",
+      "Food insecurity"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Leadership, the 18 July 2027 first round and the 4 October 2027 second round are confirmed against the CEP calendar of 28 October 2026. The 20–23 October 2027 window for final second-round results could not be confirmed independently, so it is kept as it was."
   },
   {
-    "iso3": "DOM", "iso2": "do", "numeric": "214", "name": "Dominican Republic", "region": "North America",
-    "system": "Unitary presidential republic", "systemType": "presidential", "status": "stable",
+    "iso3": "DOM",
+    "iso2": "do",
+    "numeric": "214",
+    "name": "Dominican Republic",
+    "region": "North America",
+    "system": "Unitary presidential republic",
+    "systemType": "presidential",
+    "status": "stable",
     "executive": {
       "leader": "headOfState",
-      "headOfState": { "name": "Luis Abinader", "title": "President", "party": "Modern Revolutionary Party (PRM)", "since": "2020" },
-      "headOfGovernment": { "name": "Luis Abinader", "title": "President", "party": "PRM", "since": "2020" },
-      "governingParties": ["PRM"]
+      "headOfState": {
+        "name": "Luis Abinader",
+        "title": "President",
+        "party": "Modern Revolutionary Party (PRM)",
+        "since": "2020-08-16"
+      },
+      "headOfGovernment": {
+        "name": "Luis Abinader",
+        "title": "President",
+        "party": "PRM",
+        "since": "2020-08-16"
+      },
+      "governingParties": [
+        "PRM",
+        "PRM-allied minor parties (PRSC, PPG, PRI, PLR, APD and others)"
+      ]
     },
     "legislature": [
-      { "name": "Chamber of Deputies (190)", "control": "PRM supermajority" },
-      { "name": "Senate (32)", "control": "PRM supermajority" }
+      {
+        "name": "Chamber of Deputies (190)",
+        "control": "PRM supermajority",
+        "detail": "PRM won 146 of 190 seats in May 2024. Fuerza del Pueblo (FP) is the largest opposition party. Chamber president: Alfredo Pacheco (PRM)."
+      },
+      {
+        "name": "Senate (32)",
+        "control": "PRM supermajority",
+        "detail": "PRM and allies hold 29 of 32 seats (24 PRM). The remaining 3 seats belong to the FP opposition. Majority leader: Cristóbal Venerado Castillo (PRM). Minority leader: Omar Fernández (FP)."
+      }
     ],
-    "judiciary": "Supreme Court and Constitutional Tribunal.",
+    "judiciary": "Supreme Court of Justice and Constitutional Tribunal. Judges are appointed by the National Council of the Magistracy.",
     "elections": [
-      { "name": "General election", "date": "2024-05-19", "status": "held" },
-      { "name": "General election", "date": "2028-05", "status": "upcoming", "note": "Abinader term-limited." }
+      {
+        "name": "General election (president and Congress)",
+        "date": "2024-05-19",
+        "status": "held",
+        "note": "Abinader (PRM) was re-elected in the first round with about 57% of the vote. Leonel Fernández (FP) came second and Abel Martínez (PLD) third. PRM and allies won 29 of 32 Senate seats and the PRM won 146 of 190 deputies. Turnout was about 54%."
+      },
+      {
+        "name": "General election (president and Congress)",
+        "date": "2028-05-21",
+        "status": "upcoming",
+        "note": "Abinader is barred from running again by the two-term limit. Declared PRM hopefuls include David Collado, Carolina Mejía, Raquel Peña, Wellington Arnaud and Guido Gómez Mazara."
+      }
     ],
-    "synopsis": "Abinader's second and final term focuses on growth, tourism and a hard line on Haitian migration. The PRM succession race for 2028 is under way.",
-    "policies": ["Mass deportations and border wall with Haiti", "Tourism and infrastructure investment", "Anti-corruption push"],
-    "challenges": ["Haiti crisis spillover", "Electricity sector losses", "Tax reform resistance"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "Luis Abinader is serving his second and final term. His PRM controls the presidency and both chambers of Congress by large majorities. The government focuses on growth, tourism and a strict policy on Haitian migration, while candidates inside the PRM compete to succeed him in 2028.",
+    "policies": [
+      "Large-scale deportation of undocumented Haitians and a stronger border, including a border wall",
+      "Tourism, logistics and infrastructure investment to diversify the economy",
+      "Pursuit of an investment-grade credit rating",
+      "Security and intelligence cooperation on the Haiti crisis, including support for the Salvadoran deployment"
+    ],
+    "challenges": [
+      "Spillover from Haiti's gang violence and humanitarian crisis",
+      "Losses in the electricity sector and unreliable power supply",
+      "Resistance to tax reform and limited tax revenue",
+      "Managing the PRM's 2028 succession contest without splitting the party"
+    ],
+    "lastVerified": "2026-12-01"
   },
   {
-    "iso3": "JAM", "iso2": "jm", "numeric": "388", "name": "Jamaica", "region": "North America",
-    "system": "Parliamentary constitutional monarchy", "systemType": "parliamentary-monarchy", "status": "stable",
+    "iso3": "JAM",
+    "iso2": "jm",
+    "numeric": "388",
+    "name": "Jamaica",
+    "region": "North America",
+    "system": "Parliamentary constitutional monarchy (Commonwealth realm)",
+    "systemType": "parliamentary-monarchy",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Charles III (Governor-General Patrick Allen)", "title": "Monarch" },
-      "headOfGovernment": { "name": "Andrew Holness", "title": "Prime Minister", "party": "Jamaica Labour Party (JLP)", "since": "2016" },
-      "governingParties": ["JLP"]
+      "headOfState": {
+        "name": "Charles III (represented by Governor-General Sir Patrick Allen)",
+        "title": "Monarch"
+      },
+      "headOfGovernment": {
+        "name": "Andrew Holness",
+        "title": "Prime Minister",
+        "party": "Jamaica Labour Party (JLP)",
+        "since": "2016-03-03"
+      },
+      "governingParties": [
+        "JLP"
+      ]
     },
     "legislature": [
-      { "name": "House of Representatives (63)", "control": "JLP majority" },
-      { "name": "Senate (21)", "control": "Appointed; government majority" }
+      {
+        "name": "House of Representatives (63)",
+        "control": "JLP majority",
+        "detail": "Official results reported JLP 35, PNP 28 after the 3 September 2025 election; some sources give JLP 34, PNP 29 after recounts. Opposition: People's National Party (PNP), led by Mark Golding."
+      },
+      {
+        "name": "Senate (21)",
+        "control": "Appointed; government majority",
+        "detail": "13 government senators (appointed on the Prime Minister's advice) and 8 opposition senators (appointed on the Opposition Leader's advice); sworn in September 2025."
+      }
     ],
-    "judiciary": "Supreme Court and Court of Appeal; Privy Council final appellate court.",
+    "judiciary": "Independent judiciary: Supreme Court and Court of Appeal; the Judicial Committee of the Privy Council in London remains the final appellate court. Replacing it with the Caribbean Court of Justice is part of the constitutional reform debate.",
     "elections": [
-      { "name": "General election", "date": "2025-09-03", "status": "held", "note": "JLP won a third consecutive term." },
-      { "name": "General election (due)", "date": "2030", "status": "upcoming" }
+      {
+        "name": "General election",
+        "date": "2025-09-03",
+        "status": "held",
+        "note": "JLP won a third consecutive term with a reduced majority (about 34-35 of 63 seats); PNP gained about 14 seats."
+      },
+      {
+        "name": "General election (due)",
+        "date": "2030",
+        "status": "upcoming"
+      }
     ],
-    "synopsis": "Holness won a third term in 2025, then faced reconstruction after Hurricane Melissa struck in October 2025. A move to become a republic remains on the agenda.",
-    "policies": ["Hurricane recovery and resilience", "Crime reduction strategy", "Constitutional reform toward a republic"],
-    "challenges": ["Hurricane Melissa damage", "Violent crime", "Debt and climate vulnerability"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "Prime Minister Andrew Holness's JLP won a third consecutive term in September 2025 with a narrowed majority over Mark Golding's PNP. The government has since focused on reconstruction after Hurricane Melissa struck in October 2025, and recovery was still under way a year later. A bill to make Jamaica a republic is before Parliament but has stalled amid disagreements with the opposition over a referendum and the final appellate court.",
+    "policies": [
+      "Hurricane Melissa reconstruction, relocation from climate-exposed areas and disaster-risk financing",
+      "Crime reduction and citizen security strategy",
+      "Constitutional reform toward a republic",
+      "Fiscal discipline and debt management alongside recovery spending"
+    ],
+    "challenges": [
+      "Hurricane Melissa damage to housing, schools, tourism and infrastructure, with a multi-year economic recovery expected",
+      "Violent crime",
+      "High public debt and climate vulnerability",
+      "Lack of cross-party agreement on republic reform and the final appellate court"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Final House seat split could not be confirmed: sources differ between JLP 35/PNP 28 and JLP 34/PNP 29 after recounts; JLP majority confirmed either way. Holness (PM), Governor-General Sir Patrick Allen and Senate 13-8 split confirmed as of late 2026."
   },
   {
-    "iso3": "BHS", "iso2": "bs", "numeric": "044", "name": "Bahamas", "region": "North America",
-    "system": "Parliamentary constitutional monarchy", "systemType": "parliamentary-monarchy", "status": "stable",
+    "iso3": "BHS",
+    "iso2": "bs",
+    "numeric": "044",
+    "name": "Bahamas",
+    "region": "North America",
+    "system": "Parliamentary constitutional monarchy (Commonwealth realm)",
+    "systemType": "parliamentary-monarchy",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Charles III (Governor-General Cynthia Pratt)", "title": "Monarch" },
-      "headOfGovernment": { "name": "Philip Davis", "title": "Prime Minister", "party": "Progressive Liberal Party (PLP)", "since": "2021" },
-      "governingParties": ["PLP"]
+      "headOfState": {
+        "name": "Charles III (Governor-General Dame Cynthia Pratt)",
+        "title": "Monarch",
+        "since": "2022-09-08"
+      },
+      "headOfGovernment": {
+        "name": "Philip Davis",
+        "title": "Prime Minister",
+        "party": "Progressive Liberal Party (PLP)",
+        "since": "2021-09-17"
+      },
+      "governingParties": [
+        "PLP"
+      ]
     },
     "legislature": [
-      { "name": "House of Assembly (41)", "control": "PLP (~33 seats)" },
-      { "name": "Senate (16)", "control": "Appointed; government majority" }
+      {
+        "name": "House of Assembly (41)",
+        "control": "PLP majority (33 of 41 seats)",
+        "detail": "15th Parliament, elected 12 May 2026; the Free National Movement (FNM) won 8 seats and leads the opposition."
+      },
+      {
+        "name": "Senate (16)",
+        "control": "Appointed; government majority",
+        "detail": "The Governor-General appoints all 16 senators: 9 on the Prime Minister's advice, 4 on the Opposition Leader's advice and 3 on the Prime Minister's advice after consulting the Opposition Leader."
+      }
     ],
-    "judiciary": "Supreme Court and Court of Appeal; Privy Council final appeal.",
+    "judiciary": "Independent common-law judiciary: Supreme Court and Court of Appeal, with final appeal to the Judicial Committee of the Privy Council in London.",
     "elections": [
-      { "name": "General election", "date": "2026-05-12", "status": "held", "note": "PLP re-elected — first back-to-back term for a Bahamian government since 1997." },
-      { "name": "General election (due)", "date": "2031", "status": "upcoming" }
+      {
+        "name": "General election",
+        "date": "2026-05-12",
+        "status": "held",
+        "note": "This was a snap election; Parliament was dissolved on 8 April 2026. The PLP won 33 of the 41 seats and the FNM won 8. The Coalition of Independents won none. It was the first back-to-back term for a Bahamian governing party since 1997. The 15th Parliament first met on 20 May 2026."
+      },
+      {
+        "name": "General election (due)",
+        "date": "2031",
+        "status": "upcoming"
+      }
     ],
-    "synopsis": "Davis won a historic second consecutive term in a snap May 2026 election. Tourism, cost of living and climate finance are central.",
-    "policies": ["Tourism-led growth", "Climate finance and debt-for-nature swaps", "Cost-of-living measures"],
-    "challenges": ["Hurricane exposure", "Public debt", "Migration from Haiti"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "Prime Minister Philip Davis's PLP won a second consecutive term in a snap election on 12 May 2026, taking 33 of the 41 House of Assembly seats. The government is focused on tourism-led growth, cost of living and the revival of Grand Bahama, while the economy contracted in the first half of 2026.",
+    "policies": [
+      "Tourism-led growth and investment",
+      "New development framework and leadership for Grand Bahama",
+      "Cost-of-living measures and free workforce training (Upskill Bahamas)",
+      "Climate finance, debt-for-nature swaps and Commonwealth cooperation on digital and tech-company issues"
+    ],
+    "challenges": [
+      "Economic contraction (GDP fell 2.7% in the first half of 2026)",
+      "Hurricane and climate exposure",
+      "High public debt",
+      "Irregular migration from Haiti"
+    ],
+    "lastVerified": "2026-12-01"
   },
   {
-    "iso3": "BRB", "iso2": "bb", "numeric": "052", "name": "Barbados", "region": "North America",
-    "system": "Parliamentary republic", "systemType": "parliamentary-republic", "status": "stable",
+    "iso3": "BRB",
+    "iso2": "bb",
+    "numeric": "052",
+    "name": "Barbados",
+    "region": "North America",
+    "system": "Parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Jeffrey Bostic", "title": "President", "since": "2025-11" },
-      "headOfGovernment": { "name": "Mia Mottley", "title": "Prime Minister", "party": "Barbados Labour Party (BLP)", "since": "2018" },
-      "governingParties": ["BLP"]
+      "headOfState": {
+        "name": "Jeffrey Bostic",
+        "title": "President",
+        "since": "2025-11-30"
+      },
+      "headOfGovernment": {
+        "name": "Mia Mottley",
+        "title": "Prime Minister",
+        "party": "Barbados Labour Party (BLP)",
+        "since": "2018-05-25"
+      },
+      "governingParties": [
+        "BLP"
+      ]
     },
     "legislature": [
-      { "name": "House of Assembly (30)", "control": "BLP (near-total)" },
-      { "name": "Senate (21)", "control": "Appointed" }
+      {
+        "name": "House of Assembly (30)",
+        "control": "BLP (30 of 30 seats)",
+        "detail": "BLP won every seat for the third consecutive election (2018, 2022, 2026); the post of Leader of the Opposition has been vacant since 11 February 2026."
+      },
+      {
+        "name": "Senate (21)",
+        "control": "Appointed; government majority",
+        "detail": "All senators are appointed by the President. With no Leader of the Opposition, the President chose the opposition senators, including Friends of Democracy leader Karina Goodridge and the DLP's Ryan Walters (sworn in 20 February 2026)."
+      }
     ],
-    "judiciary": "Supreme Court; Caribbean Court of Justice is final court of appeal.",
+    "judiciary": "Supreme Court of Judicature (High Court and Court of Appeal); the Caribbean Court of Justice is the final court of appeal.",
     "elections": [
-      { "name": "General election", "date": "2026-02", "status": "held", "note": "Early election; BLP returned with a sweeping majority." },
-      { "name": "General election (due)", "date": "2031", "status": "upcoming" }
+      {
+        "name": "General election",
+        "date": "2026-02-11",
+        "status": "held",
+        "note": "Early election called on 17 January 2026. BLP won all 30 seats with about 70% of the vote; DLP about 27-28% and no seats; DLP leader Ralph Thorne lost his seat. Turnout about 40%. Mottley sworn in for a third term on 12 February 2026."
+      },
+      {
+        "name": "General election (due)",
+        "date": "2031",
+        "status": "upcoming"
+      }
     ],
-    "synopsis": "Mottley, a prominent global voice on climate finance (Bridgetown Initiative), leads a dominant BLP government in the republic established in 2021.",
-    "policies": ["Bridgetown Initiative on climate and development finance", "Economic recovery programme", "Renewable energy transition"],
-    "challenges": ["Climate vulnerability", "Debt servicing", "Cost of living"],
-    "lastVerified": "2026-10-25",
-    "reviewNote": "Verify 2026 election date/seat count and current president."
+    "synopsis": "Mia Mottley won a third term in February 2026 when her Barbados Labour Party again took all 30 House of Assembly seats, leaving the lower house with no opposition. Barbados became a republic in 2021, and Jeffrey Bostic became its second, largely ceremonial president in November 2025. Mottley is a prominent international advocate for climate-finance reform (the Bridgetown Initiative) and reparatory justice.",
+    "policies": [
+      "Bridgetown Initiative on climate and development finance reform",
+      "Fiscal consolidation, debt reduction and economic sovereignty",
+      "Renewable energy transition",
+      "Reparatory justice advocacy for the legacy of the transatlantic slave trade",
+      "Constitutional amendment to bar MPs from crossing the floor"
+    ],
+    "challenges": [
+      "Climate vulnerability and hurricane exposure",
+      "High public debt and debt-servicing costs",
+      "Cost of living",
+      "No elected opposition in the House of Assembly and low voter turnout"
+    ],
+    "lastVerified": "2026-12-01"
   },
   {
-    "iso3": "TTO", "iso2": "tt", "numeric": "780", "name": "Trinidad and Tobago", "region": "North America",
-    "system": "Parliamentary republic", "systemType": "parliamentary-republic", "status": "stable",
+    "iso3": "TTO",
+    "iso2": "tt",
+    "numeric": "780",
+    "name": "Trinidad and Tobago",
+    "region": "North America",
+    "system": "Parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Christine Kangaloo", "title": "President", "since": "2023" },
-      "headOfGovernment": { "name": "Kamla Persad-Bissessar", "title": "Prime Minister", "party": "United National Congress (UNC)", "since": "2025-05-01" },
-      "governingParties": ["UNC"]
+      "headOfState": {
+        "name": "Christine Kangaloo",
+        "title": "President",
+        "since": "2023-03-20"
+      },
+      "headOfGovernment": {
+        "name": "Kamla Persad-Bissessar",
+        "title": "Prime Minister",
+        "party": "United National Congress (UNC)",
+        "since": "2025-05-01"
+      },
+      "governingParties": [
+        "UNC"
+      ]
     },
     "legislature": [
-      { "name": "House of Representatives (41)", "control": "UNC majority" },
-      { "name": "Senate (31)", "control": "Appointed; government majority" }
+      {
+        "name": "House of Representatives (41)",
+        "control": "UNC majority",
+        "detail": "UNC 26, PNM 13, Tobago People's Party (TPP) 2 after the April 2025 election; the TPP, which holds both Tobago seats, is generally described as a partner of the government"
+      },
+      {
+        "name": "Senate (31)",
+        "control": "Appointed; government majority",
+        "detail": "16 government, 6 opposition and 9 independent senators appointed by the President"
+      }
     ],
-    "judiciary": "Supreme Court; Privy Council final appeal.",
+    "judiciary": "Supreme Court (High Court and Court of Appeal); the Judicial Committee of the Privy Council is the final court of appeal.",
     "elections": [
-      { "name": "General election", "date": "2025-04-28", "status": "held" },
-      { "name": "General election (due)", "date": "2030", "status": "upcoming" }
+      {
+        "name": "General election",
+        "date": "2025-04-28",
+        "status": "held",
+        "note": "UNC won 26 of 41 seats, PNM 13 and Tobago People's Party 2; Kamla Persad-Bissessar was sworn in as Prime Minister on 1 May 2025."
+      },
+      {
+        "name": "Tobago House of Assembly election",
+        "date": "2026-01-12",
+        "status": "held",
+        "note": "Regional election for Tobago. The Tobago People's Party won all 15 seats, and Farley Augustine stayed on as Chief Secretary."
+      },
+      {
+        "name": "Presidential election (electoral college)",
+        "date": "2028",
+        "status": "upcoming",
+        "note": "Indirect election by both houses of Parliament, due when President Kangaloo's five-year term ends in March 2028."
+      },
+      {
+        "name": "General election (due)",
+        "date": "2030",
+        "status": "upcoming"
+      }
     ],
-    "synopsis": "Persad-Bissessar returned to power in 2025 and has aligned closely with US policy on Venezuela and drug trafficking.",
-    "policies": ["Support for US anti-narcotics operations in the Caribbean", "Crime and state of emergency measures", "Energy-sector revival (Dragon gas field)"],
-    "challenges": ["Violent crime", "Declining oil and gas output", "Venezuela tensions"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "Kamla Persad-Bissessar's UNC returned to power in the April 2025 general election, and the Tobago People's Party took both Tobago seats and then all 15 Tobago House of Assembly seats in January 2026. The government has aligned closely with US security policy in the Caribbean and governed under states of emergency against violent crime for much of 2025-2026, ending the last one in September 2026 amid criticism of mass arrests. The country marked 50 years as a republic in 2026.",
+    "policies": [
+      "Close security cooperation with the United States, including support for US anti-narcotics operations in the Caribbean",
+      "Anti-crime measures, including nationwide states of emergency from July 2025 until September 2026",
+      "Revival of the energy sector, including cross-border gas projects such as Dragon",
+      "Economic diversification, including new industries such as sargassum processing"
+    ],
+    "challenges": [
+      "High levels of violent and gang-related crime",
+      "Declining oil and gas output and pressure on public finances",
+      "Criticism of mass arrests and civil-liberties concerns after the long state of emergency",
+      "Tensions with Venezuela and the regional effects of US policy",
+      "Tobago autonomy demands and the government's relations with the Tobago House of Assembly"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Persad-Bissessar is still Prime Minister (Nov 2026); Kangaloo is still President (since 20 March 2023); the 2025 seat result; the states of emergency (declared July 2025, new one March 2026, extended June 2026, ended 17 Sept 2026); the January 2026 Tobago House of Assembly result. Search limits stopped me confirming the following, so they are kept or summarised: whether the TPP is a formal coalition partner (so it is left out of governingParties), the current state of relations with Venezuela, the status of the Dragon gas licence, and any changes to House seats through defections or by-elections in 2026. The Senate split and the 2028 presidential election date come from the constitution rather than a source checked this time."
   },
   {
-    "iso3": "ATG", "iso2": "ag", "numeric": "028", "name": "Antigua and Barbuda", "region": "North America",
-    "system": "Parliamentary constitutional monarchy", "systemType": "parliamentary-monarchy", "status": "stable",
+    "iso3": "ATG",
+    "iso2": "ag",
+    "numeric": "028",
+    "name": "Antigua and Barbuda",
+    "region": "North America",
+    "system": "Parliamentary constitutional monarchy",
+    "systemType": "parliamentary-monarchy",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Charles III (Governor-General Rodney Williams)", "title": "Monarch" },
-      "headOfGovernment": { "name": "Gaston Browne", "title": "Prime Minister", "party": "Antigua and Barbuda Labour Party (ABLP)", "since": "2014" },
-      "governingParties": ["ABLP"]
+      "headOfState": {
+        "name": "Charles III (Governor-General Rodney Williams)",
+        "title": "Monarch"
+      },
+      "headOfGovernment": {
+        "name": "Gaston Browne",
+        "title": "Prime Minister",
+        "party": "Antigua and Barbuda Labour Party (ABLP)",
+        "since": "2014"
+      },
+      "governingParties": [
+        "ABLP"
+      ]
     },
-    "legislature": [{ "name": "House of Representatives (19)", "control": "ABLP majority" }, { "name": "Senate (17)", "control": "Appointed" }],
+    "legislature": [
+      {
+        "name": "House of Representatives (19)",
+        "control": "ABLP majority",
+        "detail": "17 elected seats plus the Speaker and Attorney-General. After the 30 April 2026 election: ABLP 15, UPP 1, BPM 1. Opposition leader: Jamale Pringle (UPP)."
+      },
+      {
+        "name": "Senate (17)",
+        "control": "Appointed",
+        "detail": "Appointed by the Governor-General, mostly on the advice of the Prime Minister and the Opposition Leader; government senators were sworn in on 8 May 2026."
+      }
+    ],
     "judiciary": "Eastern Caribbean Supreme Court; Privy Council.",
     "elections": [
-      { "name": "General election", "date": "2023-01-18", "status": "held" },
-      { "name": "General election (due)", "date": "2028", "status": "upcoming" }
+      {
+        "name": "General election",
+        "date": "2026-04-30",
+        "status": "held",
+        "note": "Snap election called after Parliament was dissolved on 1 April 2026. ABLP won 15 of 17 seats (about 60.8% of the vote), UPP 1 (about 37.3%), BPM 1 (Barbuda). Gaston Browne was sworn in for a fourth consecutive term on 1 May 2026."
+      },
+      {
+        "name": "General election (due)",
+        "date": "2031",
+        "status": "upcoming"
+      }
     ],
-    "synopsis": "Browne's ABLP has governed since 2014, focusing on tourism, citizenship-by-investment and debt.",
-    "policies": ["Tourism development", "Citizenship-by-investment programme", "Republic debate"],
-    "challenges": ["Debt", "Climate vulnerability", "Scrutiny of investment-citizenship schemes"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "Gaston Browne's ABLP has governed since 2014 and won a fourth consecutive term in a snap election on 30 April 2026, taking 15 of 17 seats. The opposition UPP was reduced to a single seat after defections and internal divisions. Antigua and Barbuda hosted the Commonwealth Heads of Government Meeting in November 2026, chaired by Browne.",
+    "policies": [
+      "Tourism development and marketing",
+      "Citizenship-by-investment programme",
+      "Debt management and fiscal consolidation",
+      "Climate resilience and advocacy for small island states",
+      "Republic debate"
+    ],
+    "challenges": [
+      "High public debt",
+      "Climate vulnerability and hurricane exposure",
+      "International scrutiny of investment-citizenship schemes",
+      "Weak parliamentary opposition after the 2026 landslide"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Kept unchanged because I could not confirm them before reaching the search limit: (1) Rodney Williams is still Governor-General; (2) the exact Senate composition, and whether the House still has 19 members including ex officio ones. The 2031 date for the next election is estimated from the normal five-year term, not from an official source. Seat totals come from secondary sources (news reports and Wikipedia); I could not check them against the Electoral Commission's official results."
   },
   {
-    "iso3": "DMA", "iso2": "dm", "numeric": "212", "name": "Dominica", "region": "North America",
-    "system": "Parliamentary republic", "systemType": "parliamentary-republic", "status": "in-flux",
+    "iso3": "DMA",
+    "iso2": "dm",
+    "numeric": "212",
+    "name": "Dominica",
+    "region": "North America",
+    "system": "Parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "in-flux",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Sylvanie Burton", "title": "President", "since": "2023" },
-      "headOfGovernment": { "name": "Roosevelt Skerrit", "title": "Prime Minister", "party": "Dominica Labour Party (DLP)", "since": "2004" },
-      "governingParties": ["DLP"]
+      "headOfState": {
+        "name": "Sylvanie Burton",
+        "title": "President",
+        "since": "2023"
+      },
+      "headOfGovernment": {
+        "name": "Roosevelt Skerrit",
+        "title": "Prime Minister",
+        "party": "Dominica Labour Party (DLP)",
+        "since": "2004"
+      },
+      "governingParties": [
+        "DLP"
+      ]
     },
-    "legislature": [{ "name": "House of Assembly", "control": "DLP (19 of 21 elected seats); dissolved 18 Nov 2026 for the 16 Dec 2026 election" }],
+    "legislature": [
+      {
+        "name": "House of Assembly",
+        "control": "DLP (19 of 21 elected seats at dissolution); dissolved 18 Nov 2026 for the 16 Dec 2026 election",
+        "detail": "21 members are elected in single-member constituencies by first-past-the-post. Senators are appointed separately."
+      }
+    ],
     "judiciary": "Eastern Caribbean Supreme Court; Caribbean Court of Justice.",
     "elections": [
-      { "name": "General election", "date": "2022-12-06", "status": "held", "note": "Boycotted by the main opposition." },
-      { "name": "General election", "date": "2026-12-16", "status": "upcoming", "note": "Snap election called by Prime Minister Roosevelt Skerrit in an address to the nation on 18 Nov 2026; the President has issued the writs; nomination day 30 Nov 2026." }
+      {
+        "name": "General election",
+        "date": "2022-12-06",
+        "status": "held",
+        "note": "Snap election, boycotted by the main opposition United Workers' Party (UWP). The DLP won 19 of 21 seats and Skerrit stayed on as Prime Minister."
+      },
+      {
+        "name": "General election",
+        "date": "2026-12-16",
+        "status": "upcoming",
+        "note": "Snap election called by Prime Minister Roosevelt Skerrit in an address to the nation on 18 Nov 2026, more than a year before the constitutional deadline in 2027. He advised President Burton to issue a proclamation dissolving Parliament with effect from that day. Nomination day was 30 Nov 2026."
+      }
     ],
-    "synopsis": "Skerrit is the Caribbean's longest-serving leader, positioning Dominica as a 'climate-resilient nation'. He called a snap general election for 16 December 2026, and the House of Assembly was dissolved on 18 November; he remains Prime Minister through the campaign.",
-    "policies": ["Climate resilience", "Geothermal energy and international airport", "Citizenship-by-investment"],
-    "challenges": ["Hurricane exposure", "Electoral reform demands", "US visa restrictions linked to CBI"],
-    "lastVerified": "2026-11-25",
-    "reviewNote": "Snap general election on 16 Dec 2026 (nomination day 30 Nov): update the result. Dissolution with effect from 18 Nov is from the Prime Minister's address and press reports; the proclamation in the Official Gazette was not read."
+    "synopsis": "Roosevelt Skerrit has been Prime Minister since January 2004, making him the Caribbean's longest-serving head of government, and he presents Dominica as a 'climate-resilient nation'. He called a snap general election for 16 December 2026, more than a year early, and Parliament was dissolved on 18 November. He remains Prime Minister during the campaign.",
+    "policies": [
+      "Climate resilience and post-hurricane reconstruction",
+      "Geothermal energy development",
+      "Construction of a new international airport",
+      "Citizenship-by-investment programme to fund development"
+    ],
+    "challenges": [
+      "Exposure to hurricanes and natural disasters",
+      "Long-running opposition demands for electoral reform, including a clean voters list",
+      "US visa restrictions and international scrutiny linked to citizenship-by-investment"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: the election date of 16 Dec 2026, nomination day of 30 Nov, and dissolution with effect from 18 Nov 2026 on the Prime Minister's advice (Gleaner/CMC, SKNVibes, Dominica News Online, Barbados Today, IFES ElectionGuide, all 18-19 Nov 2026). Not confirmed, because the search limit was reached: the nomination day results (number of candidates, whether the UWP is contesting or boycotting, any unopposed seats); the Gazette proclamation and writ issuance; and the current dates for Burton (in office since Oct 2023). Existing values are kept. Update with the 16 Dec result and the formation of the new government."
   },
   {
-    "iso3": "GRD", "iso2": "gd", "numeric": "308", "name": "Grenada", "region": "North America",
-    "system": "Parliamentary constitutional monarchy", "systemType": "parliamentary-monarchy", "status": "stable",
+    "iso3": "GRD",
+    "iso2": "gd",
+    "numeric": "308",
+    "name": "Grenada",
+    "region": "North America",
+    "system": "Parliamentary constitutional monarchy",
+    "systemType": "parliamentary-monarchy",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Charles III (Governor-General Cécile La Grenade)", "title": "Monarch" },
-      "headOfGovernment": { "name": "Dickon Mitchell", "title": "Prime Minister", "party": "National Democratic Congress (NDC)", "since": "2022" },
-      "governingParties": ["NDC"]
+      "headOfState": {
+        "name": "Charles III (Governor-General Dame Cécile La Grenade)",
+        "title": "Monarch"
+      },
+      "headOfGovernment": {
+        "name": "Dickon Mitchell",
+        "title": "Prime Minister",
+        "party": "National Democratic Congress (NDC)",
+        "since": "2022-06-24"
+      },
+      "governingParties": [
+        "NDC"
+      ]
     },
-    "legislature": [{ "name": "House of Representatives (15)", "control": "NDC (14 seats; provisional)", "detail": "The NNP holds the other seat, St George North-West. Provisional results of the 5 November 2026 election, not yet certified by the Parliamentary Elections Office." }, { "name": "Senate (13)", "control": "Appointed" }],
-    "judiciary": "Eastern Caribbean Supreme Court; Privy Council.",
-    "elections": [
-      { "name": "General election", "date": "2022-06-23", "status": "held" },
-      { "name": "General election", "date": "2026-11-05", "status": "held", "note": "Early election. NDC re-elected with 14 of 15 seats on provisional results (NDC 60.95%, NNP 36.89%); NNP leader Emmalin Pierre lost St Andrew South-East. Turnout about 63% (provisional)." },
-      { "name": "General election (due)", "date": "2031", "status": "upcoming" }
+    "legislature": [
+      {
+        "name": "House of Representatives (15)",
+        "control": "NDC (14 seats; provisional)",
+        "detail": "The NNP holds the other seat, St George North-West (Adrian Joseph, Leader of the Opposition since 17 November 2026). The First Session of the Twelfth Parliament opened on 30 November 2026. Seat counts come from provisional results of the 5 November 2026 election."
+      },
+      {
+        "name": "Senate (13)",
+        "control": "Appointed (government majority)",
+        "detail": "Appointed by the Governor-General: 7 on the Prime Minister's advice, 3 on the Leader of the Opposition's advice, and 3 on the Prime Minister's advice after consultation with interest groups."
+      }
     ],
-    "synopsis": "Mitchell's NDC won a second consecutive term in the early election of 5 November 2026, taking 14 of 15 seats on provisional results, and leads recovery from 2024's Hurricane Beryl, which devastated Carriacou and Petite Martinique.",
-    "policies": ["Hurricane reconstruction", "Youth employment", "Tourism"],
-    "challenges": ["Climate damage", "Debt", "Cost of living"],
-    "lastVerified": "2026-11-25",
-    "reviewNote": "Results of the 5 Nov 2026 election are provisional until certified by the Parliamentary Elections Office: confirm the final count. The 2031 date follows from the five-year term, not from an announced date."
+    "judiciary": "Eastern Caribbean Supreme Court; final appeal to the Judicial Committee of the Privy Council.",
+    "elections": [
+      {
+        "name": "General election",
+        "date": "2022-06-23",
+        "status": "held",
+        "note": "NDC won 9 of 15 seats (51.8%), defeating the NNP government of Keith Mitchell."
+      },
+      {
+        "name": "General election",
+        "date": "2026-11-05",
+        "status": "held",
+        "note": "Early election. NDC re-elected with 14 of 15 seats on provisional results (NDC 60.95%, NNP 36.89%); NNP leader Emmalin Pierre lost St Andrew South-East to David Andrew. Turnout about 63% (provisional). Mitchell sworn in for a second term on 8 November 2026."
+      },
+      {
+        "name": "General election (due)",
+        "date": "2031",
+        "status": "upcoming"
+      }
+    ],
+    "synopsis": "Prime Minister Dickon Mitchell's NDC won a second consecutive term in the early election of 5 November 2026, taking 14 of 15 seats on provisional results, its largest-ever victory; the NNP's sole MP, Adrian Joseph, became Leader of the Opposition. The government continues recovery from 2024's Hurricane Beryl, which devastated Carriacou and Petite Martinique.",
+    "policies": [
+      "Hurricane reconstruction and climate resilience",
+      "Youth employment",
+      "Tourism",
+      "Agriculture and fisheries"
+    ],
+    "challenges": [
+      "Climate damage",
+      "Public debt",
+      "Cost of living"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "No certified final results of the 5 Nov 2026 election were found; seat and vote figures are from the provisional count (reported turnout 63.3%-63.5%). Confirm once the Parliamentary Elections Office publishes certified results. The 2031 date follows from the five-year parliamentary term, not from an announced date. The new Senate's appointments for the Twelfth Parliament were not individually confirmed."
   },
   {
-    "iso3": "KNA", "iso2": "kn", "numeric": "659", "name": "Saint Kitts and Nevis", "region": "North America",
-    "system": "Federal parliamentary constitutional monarchy", "systemType": "parliamentary-monarchy", "status": "stable",
+    "iso3": "KNA",
+    "iso2": "kn",
+    "numeric": "659",
+    "name": "Saint Kitts and Nevis",
+    "region": "North America",
+    "system": "Federal parliamentary constitutional monarchy",
+    "systemType": "parliamentary-monarchy",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Charles III (Governor-General Marcella Liburd)", "title": "Monarch" },
-      "headOfGovernment": { "name": "Terrance Drew", "title": "Prime Minister", "party": "Saint Kitts and Nevis Labour Party (SKNLP)", "since": "2022" },
-      "governingParties": ["SKNLP"]
+      "headOfState": {
+        "name": "Charles III (Governor-General Marcella Liburd)",
+        "title": "Monarch"
+      },
+      "headOfGovernment": {
+        "name": "Terrance Drew",
+        "title": "Prime Minister",
+        "party": "Saint Kitts and Nevis Labour Party (SKNLP)",
+        "since": "2022-08-06"
+      },
+      "governingParties": [
+        "SKNLP"
+      ]
     },
-    "legislature": [{ "name": "National Assembly", "control": "SKNLP (6 of 11 elected seats)" }],
+    "legislature": [
+      {
+        "name": "National Assembly",
+        "control": "SKNLP (6 of 11 elected seats)",
+        "detail": "Unicameral; 11 elected constituency seats (8 St Kitts, 3 Nevis) plus appointed senators. In the 2022 election the Concerned Citizens' Movement (CCM) won all three Nevis seats."
+      }
+    ],
     "judiciary": "Eastern Caribbean Supreme Court; Privy Council.",
     "elections": [
-      { "name": "General election", "date": "2022-08-05", "status": "held" },
-      { "name": "General election (due)", "date": "2027", "status": "upcoming" }
+      {
+        "name": "General election",
+        "date": "2022-08-05",
+        "status": "held",
+        "note": "Snap election called by then-PM Timothy Harris. SKNLP won 6 of 11 seats and ended seven years in opposition; CCM won all three Nevis seats. Terrance Drew was sworn in as Prime Minister on 6 August 2022."
+      },
+      {
+        "name": "General election (due)",
+        "date": "2027",
+        "status": "upcoming",
+        "note": "Constitutionally due in 2027; an early election is possible. As of November 2026 parties were selecting candidates, but no date had been announced."
+      }
     ],
-    "synopsis": "Drew's government is pursuing a 'sustainable island state' agenda while reforming the citizenship-by-investment programme.",
-    "policies": ["Sustainable island state agenda (renewables, food security)", "Citizenship-by-investment reform"],
-    "challenges": ["CBI reputational risk", "Climate vulnerability"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "Prime Minister Terrance Drew's SKNLP government, in office since the August 2022 snap election, is pursuing a 'sustainable island state' agenda. In November 2026 it agreed with the European Union on an extended timeline to wind down the citizenship-by-investment programme by 2030. The next general election is due in 2027.",
+    "policies": [
+      "Sustainable island state agenda (renewables, food security)",
+      "Phased wind-down of citizenship-by-investment by 2030 under an agreement with the EU",
+      "Active regional and multilateral diplomacy (e.g. election to the UN Committee for Programme and Coordination, November 2026)"
+    ],
+    "challenges": [
+      "Replacing citizenship-by-investment revenue as the programme winds down",
+      "Economic pressure and rising fuel and import costs",
+      "Climate vulnerability",
+      "Polarised campaigning ahead of the election due in 2027"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Search usage limit cut verification short. Confirmed: Drew remains PM, the SKNLP won 6 of 11 seats in 2022 (CCM won all Nevis seats), no general election had been held as of late November 2026, and a November 2026 agreement with the EU sets a CBI wind-down by 2030. Not confirmed this cycle: Governor-General Dame Marcella Liburd (kept), seat breakdown of the two remaining St Kitts opposition seats, sustainable-island-state agenda details, the judiciary entry (kept), and Drew's health after his reported hospitalisation on 31 August 2026 (no evidence of an acting or replacement PM found)."
   },
   {
-    "iso3": "LCA", "iso2": "lc", "numeric": "662", "name": "Saint Lucia", "region": "North America",
-    "system": "Parliamentary constitutional monarchy", "systemType": "parliamentary-monarchy", "status": "stable",
+    "iso3": "LCA",
+    "iso2": "lc",
+    "numeric": "662",
+    "name": "Saint Lucia",
+    "region": "North America",
+    "system": "Parliamentary constitutional monarchy within the Commonwealth realm; the King is represented by a Governor-General, and executive power is exercised by the Prime Minister and Cabinet, who answer to the elected House of Assembly",
+    "systemType": "parliamentary-monarchy",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Charles III (Governor-General Errol Charles, acting)", "title": "Monarch" },
-      "headOfGovernment": { "name": "Philip J. Pierre", "title": "Prime Minister", "party": "Saint Lucia Labour Party (SLP)", "since": "2021" },
-      "governingParties": ["SLP"]
+      "headOfState": {
+        "name": "Charles III (represented by Acting Governor-General Felix Finisterre)",
+        "title": "Monarch",
+        "since": "2022-09-08"
+      },
+      "headOfGovernment": {
+        "name": "Philip J. Pierre",
+        "title": "Prime Minister",
+        "party": "Saint Lucia Labour Party (SLP)",
+        "since": "2021-07-28"
+      },
+      "governingParties": [
+        "SLP"
+      ]
     },
-    "legislature": [{ "name": "House of Assembly (17)", "control": "SLP large majority" }, { "name": "Senate (11)", "control": "Appointed" }],
-    "judiciary": "Eastern Caribbean Supreme Court; Privy Council.",
-    "elections": [
-      { "name": "General election", "date": "2025-12-01", "status": "held", "note": "SLP re-elected." },
-      { "name": "General election (due)", "date": "2030", "status": "upcoming" }
+    "legislature": [
+      {
+        "name": "House of Assembly (17)",
+        "control": "SLP large majority",
+        "detail": "Result of the 1 December 2025 election: SLP 14, independents 2, United Workers Party (UWP) 1. Allen Chastanet (UWP, Micoud South) is Leader of the Opposition."
+      },
+      {
+        "name": "Senate (11)",
+        "control": "Appointed; government majority",
+        "detail": "The Governor-General appoints all senators: 6 on the Prime Minister's advice, 3 on the Opposition Leader's advice and 2 at their own discretion. Senators for the current Parliament were sworn in on 16 December 2025."
+      }
     ],
-    "synopsis": "Pierre's SLP won a second term in December 2025, with crime and cost of living as top concerns.",
-    "policies": ["Crime reduction", "Infrastructure (hospital, roads)", "Tourism"],
-    "challenges": ["Rising violent crime", "Cost of living", "Climate risk"],
-    "lastVerified": "2026-10-25"
+    "judiciary": "Eastern Caribbean Supreme Court (High Court and Court of Appeal); the Judicial Committee of the Privy Council in London is the final court of appeal.",
+    "elections": [
+      {
+        "name": "General election",
+        "date": "2025-12-01",
+        "status": "held",
+        "note": "SLP re-elected for a second term with 14 of 17 seats, up from 13 in 2021. Independents won 2 seats and the UWP won 1. Philip J. Pierre stayed on as Prime Minister."
+      },
+      {
+        "name": "General election (due)",
+        "date": "2031",
+        "status": "upcoming",
+        "note": "Parliament first met on 16 December 2025. It dissolves automatically five years after that first sitting unless dissolved earlier, and an election must follow within three months, so the latest date is around early 2031. An earlier election can be called."
+      }
+    ],
+    "synopsis": "Prime Minister Philip J. Pierre's Saint Lucia Labour Party won a second term on 1 December 2025, taking 14 of the 17 House seats, while the opposition United Workers Party was reduced to one seat. Pierre chairs CARICOM from July to December 2026. Top issues include violent crime, the cost of living (including electricity prices), health and justice infrastructure, and the future of the citizenship-by-investment programme.",
+    "policies": [
+      "Crime reduction and justice-sector investment, including the new Halls of Justice",
+      "Health infrastructure, including completing St Jude Hospital",
+      "Record 2026/27 budget focused on infrastructure and growth",
+      "Tourism-led growth and the citizenship-by-investment programme",
+      "Regional integration as CARICOM chair (July–December 2026)"
+    ],
+    "challenges": [
+      "Rising violent crime",
+      "Cost of living and high electricity costs",
+      "Uncertainty over citizenship-by-investment revenue under international scrutiny",
+      "Climate and hurricane risk",
+      "Public debt and fiscal pressure"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Governor-General: Sir Errol Charles left office on 31 July 2026, and Felix Finisterre was appointed Acting Governor-General (The Voice, August 2026). I could not confirm whether a permanent Governor-General has been appointed since then, so the acting holder is recorded. The upcoming election date is worked out from the constitution's dissolution rules; no date has been announced. Seat counts and the Senate sitting were confirmed. The names of the two independent MPs were not checked, so they are left out."
   },
   {
-    "iso3": "VCT", "iso2": "vc", "numeric": "670", "name": "Saint Vincent and the Grenadines", "region": "North America",
-    "system": "Parliamentary constitutional monarchy", "systemType": "parliamentary-monarchy", "status": "stable",
+    "iso3": "VCT",
+    "iso2": "vc",
+    "numeric": "670",
+    "name": "Saint Vincent and the Grenadines",
+    "region": "North America",
+    "system": "Parliamentary constitutional monarchy (Commonwealth realm) with a unicameral House of Assembly",
+    "systemType": "parliamentary-monarchy",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Charles III (Governor-General Susan Dougan)", "title": "Monarch" },
-      "headOfGovernment": { "name": "Godwin Friday", "title": "Prime Minister", "party": "New Democratic Party (NDP)", "since": "2025-11" },
-      "governingParties": ["NDP"]
+      "headOfState": {
+        "name": "Charles III (Governor-General Sir Stanley John)",
+        "title": "Monarch",
+        "since": "2022-09-08"
+      },
+      "headOfGovernment": {
+        "name": "Godwin Friday",
+        "title": "Prime Minister",
+        "party": "New Democratic Party (NDP)",
+        "since": "2025-11-28"
+      },
+      "governingParties": [
+        "NDP"
+      ]
     },
-    "legislature": [{ "name": "House of Assembly", "control": "NDP majority" }],
-    "judiciary": "Eastern Caribbean Supreme Court; Privy Council.",
-    "elections": [
-      { "name": "General election", "date": "2025-11-27", "status": "held", "note": "NDP ended Ralph Gonsalves's 24-year rule." },
-      { "name": "General election (due)", "date": "2030", "status": "upcoming" }
+    "legislature": [
+      {
+        "name": "House of Assembly",
+        "control": "NDP supermajority",
+        "detail": "23 members: 15 elected (NDP 14, ULP 1) plus 6 appointed senators (4 government, 2 opposition) and ex officio members. Speaker Ronnia Durham-Balcombe (since 23 Dec 2025); Leader of the Opposition Ralph Gonsalves (ULP)."
+      }
     ],
-    "synopsis": "Godwin Friday's NDP took power in November 2025, ending the ULP's long rule. Hurricane Beryl recovery and economic revival are priorities.",
-    "policies": ["Economic revival and job creation", "Hurricane reconstruction", "Review of predecessor's policies (e.g. citizenship programme)"],
-    "challenges": ["Hurricane damage", "Unemployment", "Debt"],
-    "lastVerified": "2026-10-25"
+    "judiciary": "Eastern Caribbean Supreme Court (High Court and Court of Appeal); final appeal to the Judicial Committee of the Privy Council.",
+    "elections": [
+      {
+        "name": "General election",
+        "date": "2025-11-27",
+        "status": "held",
+        "note": "NDP won 14 of 15 elected seats, ULP 1; ended Ralph Gonsalves's ULP government in office since 2001. Godwin Friday sworn in as PM on 28 Nov 2025."
+      },
+      {
+        "name": "General election (due)",
+        "date": "2030",
+        "status": "upcoming"
+      }
+    ],
+    "synopsis": "Godwin Friday's New Democratic Party won 14 of 15 elected seats in November 2025, ending 24 years of Unity Labour Party government under Ralph Gonsalves. Sir Stanley John became Governor-General in January 2026. The government's priorities include economic revival, fiscal consolidation and recovery from Hurricane Beryl.",
+    "policies": [
+      "Economic revival and job creation",
+      "Fiscal consolidation (central government deficit narrowed in 2026)",
+      "Hurricane Beryl reconstruction and climate resilience",
+      "Review of predecessor's policies (e.g. citizenship-by-investment programme)",
+      "Continued diplomatic ties with Taiwan"
+    ],
+    "challenges": [
+      "Lasting damage from Hurricane Beryl and climate vulnerability",
+      "Unemployment",
+      "High public debt",
+      "Crime and public security"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Governor-General updated: Sir Stanley John replaced Susan Dougan (sources give 5 or 6 January 2026; 6 January used). Election results, PM, Speaker and opposition leader confirmed. Not independently confirmed in this review: specific policy items (citizenship-by-investment review, hurricane reconstruction programmes) and challenge items, retained from the previous record."
   }
 ]

@@ -30,15 +30,15 @@
       {
         "name": "Chamber of Deputies",
         "control": "No majority; La Libertad Avanza is the largest bloc and relies on allied and provincial blocs to pass legislation",
-        "detail": "257 seats. In the October 2025 midterm, La Libertad Avanza won about 40.8% and 64 of the 127 seats contested, and Fuerza Patria won about 24.5% and 31 seats. When the new chamber was sworn in in December 2025, La Libertad Avanza had 95 seats and Unión por la Patria 93."
+        "detail": "257 seats. In the October 2025 midterm, La Libertad Avanza won about 40.8% and 64 of the 127 seats contested, and Fuerza Patria won about 24.5% and 31 seats. When the new chamber was sworn in in December 2025, La Libertad Avanza had 95 seats and Unión por la Patria 93. On 27 November 2026 the governing bloc and its allies passed the 2027 budget bill in the chamber, and the opposition added extra funding for universities."
       },
       {
         "name": "Senate",
         "control": "No majority; the Peronist interbloc remains the largest group, but in February 2026 a La Libertad Avanza-led alliance with the UCR, PRO and provincial senators won 45 votes to fill the chamber's leadership posts, leaving the Peronist interbloc without any",
-        "detail": "72 seats. Since February 2026: Peronist interbloc 25, La Libertad Avanza 21, UCR 10, the Impulso País interbloc (PRO, Provincias Unidas and provincial senators) 7, and Convicción Federal 3, formed by senators who left the Peronist interbloc; the rest sit in provincial blocs."
+        "detail": "72 seats. Since February 2026: Peronist interbloc 25, La Libertad Avanza 21, UCR 10, the Impulso País interbloc (PRO, Provincias Unidas and provincial senators) 7, and Convicción Federal 3, formed by senators who left the Peronist interbloc; the rest sit in provincial blocs. In late November 2026 the Senate voted 43 to 29 for the government's electoral reform, which suspends the PASO primaries for 2027."
       }
     ],
-    "judiciary": "The Supreme Court of Justice is the highest court. Only three of its five seats are filled, by Horacio Rosatti, Carlos Rosenkrantz and Ricardo Lorenzetti. In 2026 President Milei put off nominating anyone to the two vacancies, and many lower federal judgeships are also vacant.",
+    "judiciary": "The Supreme Court of Justice is the highest court. Only three of its five seats are filled, by Horacio Rosatti, Carlos Rosenkrantz and Ricardo Lorenzetti. In 2026 the government chose to fill lower-court vacancies first, sending about 200 nominations for judges, prosecutors and public defenders to the Senate, and put off nominating anyone to the two Supreme Court vacancies.",
     "elections": [
       {
         "name": "Legislative midterm election (half of the Chamber of Deputies, one-third of the Senate)",
@@ -50,25 +50,26 @@
         "name": "General election (president, vice-president and partial renewal of Congress)",
         "date": "2027-10-24",
         "status": "upcoming",
-        "note": "Under current law the election falls on the fourth Sunday of October, with a runoff in November if needed. The government is seeking to suspend the PASO primaries."
+        "note": "Under current law the election falls on the fourth Sunday of October, with a runoff in November if needed. In November 2026 the Senate passed, 43 votes to 29, an electoral reform that suspends the PASO primaries for 2027 only and adds 'Ficha Limpia' candidate-eligibility rules. The reform now goes to the Chamber of Deputies and is on the agenda for the extraordinary sessions from 1 to 31 December 2026."
       }
     ],
-    "synopsis": "Libertarian economist Javier Milei of La Libertad Avanza has been president since December 2023. He has pursued deep spending cuts, deregulation and disinflation. His party became the largest bloc in the Chamber of Deputies after winning the October 2025 midterms but still needs allies to pass laws, and Diego Santilli has been Chief of the Cabinet of Ministers since June 2026.",
+    "synopsis": "Libertarian economist Javier Milei of La Libertad Avanza has been president since December 2023 and has pursued deep spending cuts, deregulation and disinflation. His party became the largest bloc in the Chamber of Deputies after the October 2025 midterms but still needs allies to pass laws. Diego Santilli, who is also Interior Minister, replaced Manuel Adorni as Chief of the Cabinet of Ministers on 30 June 2026.",
     "policies": [
-      "Fiscal austerity and a balanced-budget target, set out in the 2027 budget bill now before Congress",
+      "Fiscal austerity and a balanced-budget target, set out in the 2027 budget, which passed the Chamber of Deputies in November 2026 and is now before the Senate",
       "Disinflation and reform of the Central Bank",
       "Labour market reform (Labour Modernisation Law passed in February 2026)",
-      "Deregulation and incentives for large investments, including data centres and AI",
-      "Changes to electoral rules, including suspending the PASO primaries"
+      "Deregulation and incentives for large investments, including data centres, AI and technology",
+      "Electoral reform: suspending the PASO primaries for 2027 and adding Ficha Limpia rules (passed by the Senate, pending in the Chamber of Deputies)"
     ],
     "challenges": [
-      "Inflation remains persistent: 2.2% month-on-month and 33.1% year-on-year in October 2026",
-      "Building legislative majorities with governors and allied blocs for the 2027 budget",
+      "Inflation remains persistent: 2.2% month-on-month and 33.1% year-on-year in October 2026, the highest monthly rate since April",
+      "Building majorities with governors and allied blocs to pass the budget and electoral reform in December's extraordinary sessions",
       "Social pressure over spending cuts to universities, disability programmes and transport subsidies",
       "Vacancies on the Supreme Court and throughout the federal judiciary",
-      "Corruption investigations touching officials, including the inquiry that preceded Chief of Cabinet Manuel Adorni's resignation in June 2026"
+      "Corruption investigations touching officials, including the illicit-enrichment inquiry that preceded Chief of Cabinet Manuel Adorni's resignation in June 2026"
     ],
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed as of 2026-12-01: Milei is still president; Santilli became Chief of Cabinet on 30 June 2026, replacing Adorni (Decree 548/2026); October 2026 inflation was 2.2% m/m and 33.1% y/y (INDEC); the 2027 budget passed the Chamber of Deputies on 27 November 2026; the Senate voted 43-29 to suspend the PASO; the Supreme Court still has two vacancies (latest reports from August 2026). Sources disagree on the budget vote count (136-111-3 or 137-11-3), so it is left out. Not rechecked: the seat counts for each bloc in both chambers and the October 2025 midterm figures, kept as before."
   },
   {
     "iso3": "BOL",
@@ -101,12 +102,12 @@
       {
         "name": "Chamber of Deputies",
         "control": "No majority; the PDC is the largest group. The Unidad alliance ended its relationship with the government in July 2026 and calls itself a constructive opposition",
-        "detail": "130 seats (2025 election): PDC 49, Libre 39, Unidad 26, Alianza Popular 8, APB Súmate 5, MAS-IPSP 2, BIA-YUQUI 1; 66 needed for a majority. President: Roberto Castro (PDC)"
+        "detail": "130 seats (2025 election): PDC 49, Libre 39, Unidad 26, Alianza Popular 8, APB Súmate 5, MAS-IPSP 2, BIA-YUQUI 1; 66 needed for a majority. President: Roberto Castro (PDC), re-elected on 30 October 2026 for the 2026-2027 session in a disputed vote and sworn in on 5 November 2026"
       },
       {
         "name": "Chamber of Senators",
         "control": "No majority; the PDC is the largest group",
-        "detail": "36 seats (2025 election): PDC 16, Libre 12, Unidad 7, APB Súmate 1. President: Diego Ávila (PDC), re-elected for the 2026-2027 session"
+        "detail": "36 seats (2025 election): PDC 16, Libre 12, Unidad 7, APB Súmate 1. President: Diego Ávila (PDC), re-elected on 29 October 2026 for the 2026-2027 session with 28 of 36 votes"
       }
     ],
     "judiciary": "The highest courts are the Supreme Court of Justice and the Plurinational Constitutional Tribunal, whose judges are chosen by popular vote; the partial 2024 judicial elections left seats empty that have still not been filled. In its first year the Paz government also faced challenges over judicial matters.",
@@ -130,22 +131,22 @@
         "note": "Due by law at the end of the five-year term"
       }
     ],
-    "synopsis": "Rodrigo Paz of the centrist Christian Democratic Party took office on 8 November 2025 after winning Bolivia's first presidential runoff, ending nearly two decades of MAS rule. His government does not have a majority in the legislature. It came through weeks of road blockades and protests, including calls for the president's resignation, in May and June 2026, and has had a long public falling-out with Vice President Edmand Lara.",
+    "synopsis": "Rodrigo Paz of the centrist Christian Democratic Party took office on 8 November 2025 after winning Bolivia's first presidential runoff, ending nearly two decades of MAS rule. His government does not have a majority in the legislature. It came through weeks of road blockades and protests in May and June 2026, and marked its first year in November 2026 promising economic recovery by 2028, amid a continuing public falling-out with Vice President Edmand Lara.",
     "policies": [
       "Measures to stabilise the economy and address shortages of fuel and foreign currency",
-      "Austerity and fiscal adjustment measures",
+      "Austerity and fiscal adjustment measures, including the removal of fuel subsidies",
       "Moving the economy away from the state-led model of the MAS years",
       "A nationwide state of emergency in June 2026 that let the armed forces clear road blockades"
     ],
     "challenges": [
       "Economic crisis, with high living costs and an unfinished economic stabilisation",
-      "Social unrest: about 50 days of blockades and calls for the president to resign in May and June 2026",
-      "Open conflict between President Paz and Vice President Lara, who presides over the legislature",
+      "Social unrest: blockades and calls for the president to resign in May and June 2026, ended by a deal with the Bolivian Workers' Center (COB)",
+      "Open conflict between President Paz and Vice President Lara, who presides over the legislature, including disputes over the opening of the 2026-2027 session and allegations about the sale of public posts",
       "No legislative majority after the Unidad alliance broke with the government in July 2026",
       "Empty seats on the top courts and delays to new judicial elections"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "The official runoff percentage could not be confirmed: sources give between 54.4% and 54.96% for Paz, so the record says about 55%. Roberto Castro as president of the Chamber of Deputies for 2026-2027 rests on one report (Opinión) of the opening of the session on 11 November 2026, which does not give his party. AP described Paz in April 2026 as having no party of his own; the record keeps the PDC, on whose ticket he was elected, as his party and the governing party, which needs checking. The date of any judicial election in late 2026 was not confirmed."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed on 2026-12-01: Roberto Castro (PDC) re-elected president of the Chamber of Deputies on 30 October 2026 and sworn in on 5 November; Diego Ávila re-elected Senate president on 29 October 2026; Lara still Vice President. Not confirmed (search limit reached): the official runoff percentage (sources give 54.4%-54.96% for Paz, so the record says about 55%); whether Paz is still counted as a PDC member (AP described him in April 2026 as having no party of his own); the date of any judicial election, which was expected in late 2026 but had not been confirmed as called; the Unidad break of July 2026 and the subnational election details, which were kept from the earlier record without being checked again."
   },
   {
     "iso3": "BRA",
@@ -198,13 +199,13 @@
         "name": "General election (first round: president, Congress, governors)",
         "date": "2026-10-04",
         "status": "held",
-        "note": "Flávio Bolsonaro (PL) led the presidential vote with 47.03% to Lula's 45.16%. The PL won 121 Chamber seats and 19 of the 54 Senate seats contested."
+        "note": "Flávio Bolsonaro (PL) led the presidential vote with 47.03% (56,104,503 votes) to Lula's 45.16% (53,879,538). The PL won 121 Chamber seats and 19 of the 54 Senate seats contested."
       },
       {
         "name": "Presidential runoff",
         "date": "2026-10-25",
         "status": "held",
-        "note": "Lula (PT) won a fourth, non-consecutive term with about 51.8% of valid votes to Flávio Bolsonaro's 48.2%. It is the first time a first-round runner-up has won a Brazilian presidential election. Bolsonaro refused to concede and said he would seek annulment; the next day he dropped that plan in favour of electoral-court actions seeking to remove Lula's ticket, and the PL accepted the TSE-certified result. The inauguration is scheduled for 5 January 2027."
+        "note": "Lula (PT) won a fourth, non-consecutive term with 51.79% of valid votes (64,256,232) to Flávio Bolsonaro's 48.21% (59,826,041), according to the TSE's final count. It is the first time a first-round runner-up has won a Brazilian presidential election. Bolsonaro refused to concede and said he would seek annulment; the next day he dropped that plan in favour of electoral-court actions seeking to remove Lula's ticket, and the PL accepted the TSE-certified result. The inauguration is scheduled for 5 January 2027."
       },
       {
         "name": "General election (president, Congress, governors)",
@@ -226,8 +227,8 @@
       "An internal crisis at the Supreme Federal Court linked to the Banco Master fraud scandal",
       "Strained relations with the United States after the 2025–2026 diplomatic dispute"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Not confirmed: which centrist parties (MDB, PSD, União Brasil, PP, Republicanos) still hold ministries in the current cabinet. governingParties lists only the PT and the left-wing parties sources describe as government members. The PL's Senate total from February 2027 is reported as 28 in some sources and 29 in others. The outcome of the electoral-court actions Flávio Bolsonaro's campaign filed against Lula's ticket was not found."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed on 2026-12-01: the first-round and runoff results, using the TSE's final counts as reported by AP, Bloomberg and others. The search tool reached its usage limit after one query, so other facts were not checked again and keep their 2026-11-13 values. Still not confirmed: whether the centrist parties (MDB, PSD, União Brasil, PP, Republicanos) hold ministries or have agreed to join the cabinet (governingParties lists only the PT and its left-wing allies); the PL's Senate total from February 2027 (28 or 29); the outcome of the electoral-court actions Flávio Bolsonaro's campaign filed against Lula's ticket; whether Flávio Bolsonaro is still in the United States; and whether the STF and TSE leadership and the Banco Master situation have changed."
   },
   {
     "iso3": "CHL",
@@ -264,13 +265,13 @@
     "legislature": [
       {
         "name": "Chamber of Deputies",
-        "control": "No single bloc has a majority. The left-wing Unidad por Chile is the largest bloc, and the right-wing blocs Cambio por Chile and Chile Grande y Unido together hold about half the seats.",
+        "control": "No single bloc has a majority. The left-wing Unidad por Chile is the largest bloc, and the right-wing blocs Cambio por Chile and Chile Grande y Unido together hold about half the seats. The National Libertarian Party, part of Cambio por Chile, stays outside the government.",
         "detail": "155 seats (November 2025): Unidad por Chile 61, Cambio por Chile 42, Chile Grande y Unido 34, Party of the People 14, Greens, Regionalists and Humanists 3, independent 1. Largest party: Republican Party with 31."
       },
       {
         "name": "Senate",
         "control": "Evenly split. The right-wing blocs hold 25 of the 50 seats; Unidad por Chile and allied or independent senators hold the other 25.",
-        "detail": "50 seats (after the November 2025 partial renewal): Chile Grande y Unido 18, Cambio por Chile 7, Unidad por Chile 20, Greens, Regionalists and Humanists 3, independents 2. Senate President: Paulina Núñez (National Renewal), elected March 2026."
+        "detail": "50 seats (after the November 2025 partial renewal): Chile Grande y Unido 18, Cambio por Chile 7, Unidad por Chile 20, Greens, Regionalists and Humanists 3, independents 2. Senate President: Paulina Núñez (National Renewal), elected 11 March 2026 for 2026-2027 with 39 votes; Vice-President: Iván Moreira (UDI)."
       }
     ],
     "judiciary": "The Supreme Court heads the ordinary judiciary, and a separate Constitutional Court reviews whether laws are constitutional.",
@@ -279,7 +280,7 @@
         "name": "Presidential election (runoff)",
         "date": "2025-12-14",
         "status": "held",
-        "note": "José Antonio Kast (Republican Party) defeated Jeannette Jara (Unidad por Chile) with about 58% of the vote to about 42%. He took office on 11 March 2026 for the 2026-2030 term."
+        "note": "José Antonio Kast (Republican Party) defeated Jeannette Jara (Unidad por Chile) with about 58% of the vote to about 42%. He left the Republican Party on 11 March 2026 and took office the same day for the 2026-2030 term."
       },
       {
         "name": "General election (presidential first round, Chamber of Deputies and partial Senate)",
@@ -299,21 +300,21 @@
         "note": "A possible presidential runoff would follow in December 2029."
       }
     ],
-    "synopsis": "José Antonio Kast, who founded the right-wing Republican Party and left it on taking office, won the December 2025 runoff and took office on 11 March 2026. He calls his administration an emergency government, and its cabinet is mostly independents, together with ministers from the Republicans and the traditional right. Congress is closely divided: the left-wing Unidad por Chile is the largest bloc in the Chamber of Deputies, and the Senate is split evenly between right and left.",
+    "synopsis": "José Antonio Kast founded the right-wing Republican Party and left it on taking office. He won the December 2025 runoff and took office on 11 March 2026, leading what he calls an emergency government whose cabinet is mostly independents, together with ministers from the Republicans, UDI, RN, Evópoli and smaller right-wing parties. Congress is closely divided: the left-wing Unidad por Chile is the largest bloc in the Chamber of Deputies, the Senate is split evenly, and Johannes Kaiser's National Libertarian Party backs the right from outside the government.",
     "policies": [
       "Priority on immigration control and border security",
       "Public security and crime reduction under an 'emergency government' agenda",
       "Corporate tax cuts and lighter regulation to revive growth",
-      "A broad cabinet of independents and ministers from several parties, presented as national unity"
+      "A broad cabinet of independents and ministers from several right-wing parties, presented as national unity"
     ],
     "challenges": [
-      "A contracting economy in 2026, driven mainly by falling copper mining output",
+      "Weak and uneven economic activity in 2026, with copper mining output falling sharply in several months",
       "Passing legislation without a clear majority in either chamber",
-      "Keeping together a coalition that runs from the far right to the centre-right",
+      "Keeping the right-wing camp together, including coalition parties' demands over the cabinet and criticism from the National Libertarian Party, which is outside the government",
       "Public concern over crime and irregular migration"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Not confirmed: (1) which parties are in the cabinet after the May 2026 reshuffle and any later changes, including whether Evópoli is still represented. A Radical Party member was also in the cabinet, but it is unclear whether the party itself is in government. (2) Whether the National Libertarian Party, which is part of Cambio por Chile, is in government. (3) Seat counts are the November 2025 election results and do not reflect later defections. Sources also disagree on whether the right-wing blocs won 76 or 77 Chamber seats."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Search limits stopped some checks, so these existing values are kept but not confirmed: (1) Cabinet changes after early November 2026. On 5 November Kast publicly ruled out a reshuffle, but there were reports that a wider one was being prepared, including the departure of Justice Minister Fernando Rabat. It is not confirmed whether that happened. (2) Whether the Radical Party itself is in government. (3) Chamber and Senate seat counts. These are the November 2025 results and do not reflect later defections; sources also disagree on whether the right won 76 or 77 Chamber seats. (4) Whether the economy is contracting for 2026 as a whole. Monthly data are mixed (+2.4% in June, -1.0% in August), so the challenge was reworded. (5) The date of the 2028 municipal and regional elections. Confirmed: Kast left the Republican Party on 11 March 2026; the National Libertarian Party is outside the government; Evópoli was still in the cabinet after the May 2026 reshuffle; Paulina Núñez is Senate President."
   },
   {
     "iso3": "COL",
@@ -413,8 +414,8 @@
       "Keeping a fragmented congressional coalition together; in July 2026 Historic Pact and Democratic Centre senators backed Honorio Henríquez (Democratic Centre), who defeated the president-elect's preferred candidate for Senate president",
       "Deep political polarisation after the narrowest presidential runoff result on record"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Seat counts in the Chamber of Representatives differ between sources (for example, Liberal Party 24 or 26 seats; one Cundinamarca seat was still disputed in July 2026), so only the largest parties are named. Smaller parties that also declared for the government in September 2026 (among them ASI, the Democratic Party, Liga de Gobernantes Anticorrupción and Colombia Justa Libres) are not listed, and their seats are not confirmed. De la Espriella ran for president through the Defensores de la Patria signature movement, with the National Salvation Movement as co-endorser."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Partial verification on 2026-12-01: the search tool hit its usage limit after one query. That query (Britannica) confirmed only that Abelardo de la Espriella became president in August 2026. Everything else is carried over unchanged from the 2026-11-13 review and needs rechecking: Congress seat counts and coalition membership, the Constitutional Court ruling on the earthquake emergency, the status of the Submission Law and Economic Rescue Bill, the runoff percentages, and any events in late November 2026. No election dates passed since the previous review. Earlier caveats still apply. Seat counts in the Chamber of Representatives differ between sources (for example, Liberal Party 24 or 26 seats; one Cundinamarca seat was still disputed in July 2026). Smaller parties that also declared for the government in September 2026 (ASI, the Democratic Party, Liga de Gobernantes Anticorrupción, Colombia Justa Libres) are not listed. De la Espriella ran through the Defensores de la Patria signature movement, with the National Salvation Movement as co-endorser."
   },
   {
     "iso3": "ECU",
@@ -474,7 +475,7 @@
         "name": "Local (sectional) elections and Citizen Participation and Social Control Council (CPCCS) election",
         "date": "2026-11-29",
         "status": "held",
-        "note": "Brought forward from 14 February 2027 and held on 29 November 2026 for 23 prefects, 222 mayors, councillors, parish boards and seven CPCCS councillors. The results are the National Electoral Council's (CNE) preliminary count: by mid-morning on 30 November it had processed 89.69% of the tally sheets nationally, and the official count may take up to ten days. No quick count was run. The CNE president, José Cabrera, said turnout was above 80%. In Quito the mayor, Pabel Muñoz, was re-elected with 39.87% (99.25% counted), and Harold Burbano of ADN (21.14%) conceded. Guayaquil was undecided: Cynthia Viteri of ADN had 36.29% and Fiorella Icaza 35.97% with 97.96% counted, and the Guayas provincial electoral board paused its review of the remaining tally sheets on 30 November. In Cuenca Juan Cristóbal Lloret led with 39.79% (99.63% counted). ADN led in seven of the 23 prefectures, including Guayas (Andrés Guschmer, 39.68%), Azuay and Manabí; in Pichincha Alexandro Tonello led Giovanna Ubidia of ADN. The seven CPCCS councillors had not been decided."
+        "note": "Brought forward from 14 February 2027 and held on 29 November 2026 to elect local authorities for 2027–2031 (23 prefects, 222 mayors, councillors and parish boards) and seven CPCCS councillors. The results below are the National Electoral Council's (CNE) preliminary count. Provincial electoral boards have up to ten days to finish the official count. The CNE president, José Cabrera, said turnout was above 80%. Prefectures: ADN, standing in its first local elections, won 7 of 23: Azuay, El Oro, Guayas (Andrés Guschmer), Loja, Manabí, Napo and Tungurahua. Correísta candidates won three, and local groups won the rest. In Pichincha, Alexandro Tonello (Alianza Ciudadana, backed by Citizen Revolution) beat Giovanna Ubidia of ADN by 35.17% to 30.02%, with 99.17% counted. Quito: the mayor, Pabel Muñoz, was re-elected with about 39.9%, and Harold Burbano of ADN (about 21%) conceded. Guayaquil was still too close to call on the night of 30 November: with about 98.3% counted, Cynthia Viteri of ADN had 36.29% and Fiorella Ycaza (Ecuadorian Socialist Party, backed by Citizen Revolution) had 35.97%, a gap of about 4,000 votes. Ycaza asked for tally sheets to be reviewed. In Cuenca, Juan Cristóbal Lloret led with 39.79%. The former Assembly president Niels Olsen of ADN won the mayoralty of Samborondón. CPCCS, with about 94–96% counted: Abigail Padilla, Michelle Garzón and Ana Bastidas led the women's list (Bastidas was only 964 votes ahead of Isabela Barreiro for third place), and Darko Espín, Cristian León and Ramiro Rivera led the men's list. The councillor for peoples and nationalities was not yet clear."
       },
       {
         "name": "General election (president and National Assembly)",
@@ -483,7 +484,7 @@
         "note": "Next presidential and legislative election due by law at the end of the 2025–2029 term."
       }
     ],
-    "synopsis": "Daniel Noboa of National Democratic Action, first elected in a 2023 snap election, won a full term in April 2025 and governs with a working majority in the National Assembly. His government has focused on a militarized response to organized crime, including repeated states of exception, but voters rejected all four of his referendum questions in November 2025, including a call for a new constitution. In the local elections of 29 November 2026, on the preliminary count, ADN led in seven of the 23 prefectures, Pabel Muñoz was re-elected mayor of Quito, and the race for mayor of Guayaquil was too close to call.",
+    "synopsis": "Daniel Noboa of National Democratic Action, first elected in a 2023 snap election, won a full term in April 2025 and governs with a working majority in the National Assembly. His government has focused on a militarized response to organized crime, including repeated states of exception, but voters rejected all four of his referendum questions in November 2025, including a call for a new constitution. In the local elections of 29 November 2026, on the preliminary count, ADN won 7 of the 23 prefectures, including Guayas and Manabí, but lost Pichincha and Quito to opposition candidates, and the race for mayor of Guayaquil was still undecided.",
     "policies": [
       "Militarized security policy against organized crime and drug-trafficking gangs, including repeated states of exception, curfews and a larger military role in internal security",
       "Building new maximum-security prisons, such as El Encuentro in Santa Elena, which began receiving prisoners in November 2025",
@@ -495,10 +496,10 @@
       "Legal disputes with the Constitutional Court over security measures and urgent laws",
       "Voters' rejection of the government's November 2025 referendum proposals, including a new constitution",
       "Human rights concerns raised about the use of the military in internal security",
-      "Frequent elections: the November 2026 local vote was the sixth electoral process in less than four years"
+      "Frequent elections, and a close, contested count for mayor of Guayaquil after the November 2026 local vote, the sixth electoral process in less than four years"
     ],
-    "lastVerified": "2026-11-30",
-    "reviewNote": "Not confirmed: the Social Christian Party's February 2025 seat count (4 on its own, 5 with an allied list in some sources), and the current size of the pro-government bloc (about 78 members, from a single source). The 29 Nov 2026 local results are the CNE's preliminary count as reported by Primicias, El Comercio, Vistazo and Bloomberg Línea on 30 Nov; the CNE's own site refused access and was not read. Turnout 'above 80%' is the CNE president's statement on 29 Nov, not a published figure. Guayaquil's mayor, the seven CPCCS councillors and results by party for the 222 mayors had not been published; check the CNE's official count and proclamations."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Status left as 'stable': the national government was not up for election. The official local and CPCCS count was still running on 1 Dec, but within the CNE's legal 10-day window. The 29 Nov 2026 results are the CNE's preliminary figures as reported by Primicias, El Comercio, Vistazo, Ecuavisa, Extra, El Diario and EFE on 30 Nov–1 Dec; the CNE site was not read directly. Guayaquil is not settled: Viteri led by 0.32 points with about 98.3% counted, and Ycaza asked for tally sheets to be reviewed. El Universo's headline counts Guayaquil as an ADN win, but other outlets call the race still disputed. The earlier claim that the Guayas electoral board paused its review on 30 Nov could not be checked again and was removed. Turnout 'above 80%' is the CNE president's statement, not a published figure. The CPCCS winners, including the peoples-and-nationalities seat, and mayoral results by party are still to be proclaimed. Also not confirmed: the Social Christian Party's February 2025 seat count (4 on its own, 5 with an allied list in some sources) and the current size of the pro-government bloc (about 78 members, from a single source). The search limit was reached before these could be checked further."
   },
   {
     "iso3": "GUY",
@@ -534,7 +535,7 @@
         "detail": "65 seats after the 1 September 2025 election: PPP/C 36, We Invest in Nationhood (WIN) 16, A Partnership for National Unity (APNU) 12, Forward Guyana Movement (FGM) 1. WIN leader Azruddin Mohamed has been Leader of the Opposition since 26 January 2026."
       }
     ],
-    "judiciary": "The Court of Appeal and the High Court make up the Supreme Court of Judicature, and the Caribbean Court of Justice is the final court of appeal. Roxane George-Wiltshire (acting Chancellor) and Navindra Singh (acting Chief Justice) have led the judiciary in acting roles since August 2025. In July 2026 the Caribbean Court of Justice dismissed an appeal by Opposition Leader Azruddin Mohamed and allowed US extradition proceedings against him to continue.",
+    "judiciary": "The Court of Appeal and the High Court make up the Supreme Court of Judicature, and the Caribbean Court of Justice is the final court of appeal. Roxane George-Wiltshire (acting Chancellor) and Navindra Singh (acting Chief Justice) have led the judiciary in acting roles since August 2025. In July 2026 the Caribbean Court of Justice dismissed an appeal by Opposition Leader Azruddin Mohamed and allowed US extradition proceedings against him to continue. In November 2026 the High Court dismissed his application for judicial review of a magistrate's refusal of bail on a cybercrime charge.",
     "elections": [
       {
         "name": "General and regional elections",
@@ -549,7 +550,7 @@
         "note": "Due by law; presidential and legislative terms are five years."
       }
     ],
-    "synopsis": "Guyana is a presidential republic. President Irfaan Ali of the People's Progressive Party/Civic won a second five-year term in September 2025 with a majority in the National Assembly. The new We Invest in Nationhood party replaced APNU as the main opposition. Its leader, Azruddin Mohamed, faces US extradition proceedings and has been held on remand since 30 October 2026 on a separate cybercrime charge. The economy is being reshaped by fast-growing offshore oil production, while the long-running border case with Venezuela over the Essequibo region awaits a final judgment from the International Court of Justice.",
+    "synopsis": "Guyana is a presidential republic in which President Irfaan Ali of the People's Progressive Party/Civic won a second five-year term in September 2025 with a majority in the National Assembly. The new We Invest in Nationhood party replaced APNU as the main opposition; its leader, Azruddin Mohamed, faces US extradition proceedings and has been held on remand since 30 October 2026 on a separate cybercrime charge. Fast-growing offshore oil production is reshaping the economy, while the border case with Venezuela over the Essequibo region awaits a final International Court of Justice judgment.",
     "policies": [
       "Using offshore oil revenue to fund infrastructure, housing and public services",
       "Expanding power generation, including the Wales gas-to-energy project",
@@ -560,11 +561,12 @@
     "challenges": [
       "The territorial claim by Venezuela to the Essequibo region, with the ICJ judgment, which Guyana's government expects between November 2026 and January 2027, still pending",
       "Political tension over the arrest, remand and US extradition proceedings against Opposition Leader Azruddin Mohamed",
-      "Deadlock over the make-up of the Guyana Elections Commission, which puts the statutory local government elections at risk",
+      "Deadlock over opposition representation on the Guyana Elections Commission, which is holding up the overdue local government elections",
       "Managing rapid oil-driven growth and electricity supply that falls short of peak demand",
       "Illegal gold mining and security incidents along the borders"
     ],
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Search limits stopped me from confirming two items, so they keep their existing values: (1) whether the ICJ has given its final judgment in Guyana v. Venezuela (it is recorded as pending); (2) whether Roxane George-Wiltshire and Navindra Singh are still acting Chancellor and acting Chief Justice, or have been confirmed. Confirmed: Mohamed remanded on 30 October 2026, the High Court dismissed his bail review in November 2026, and local government elections are stalled by the GECOM representation dispute. Executive leader unchanged (headOfState)."
   },
   {
     "iso3": "PER",
@@ -623,13 +625,13 @@
         "name": "Regional and municipal elections (regional governors and councils, provincial and district mayors and councils)",
         "date": "2026-10-04",
         "status": "held",
-        "note": "Nationwide local elections for the 2027–2030 term. Turnout was 74.5% in the regional vote and 75.3% in the municipal vote (ONPE final count, completed 23 November 2026). Governors and vice-governors were elected outright in 10 of the 25 regions (Callao, Ica, San Martín, Huánuco, Ucayali, Huancavelica, Ayacucho, Apurímac, Cusco and Madre de Dios); in the other 15 no ticket reached the 30% of valid votes the law requires, so they go to a second round on 6 December. In Lima Metropolitana, Popular Renewal won with 27.685% of valid votes, ahead of Avanza País (26.811%), Somos Perú (15.088%) and Podemos Perú (8.023%), and holds 21 of the 39 seats on the metropolitan council. On 25 November 2026 the Lima Centro special electoral jury (JEE) proclaimed Jeanette Alonzo (Popular Renewal) mayor-elect of Lima; Rafael López Aliaga, who headed the list, was proclaimed first councillor, being barred from the mayoralty under the JNE's ruling against the re-election of mayors who served in 2023–2026. Popular Renewal is preparing a further legal challenge."
+        "note": "Nationwide local elections for the 2027–2030 term. Turnout was 74.5% in the regional vote and 75.3% in the municipal vote (ONPE final count, completed 23 November 2026). Governors and vice-governors were elected outright in 10 of the 25 regions (Callao, Ica, San Martín, Huánuco, Ucayali, Huancavelica, Ayacucho, Apurímac, Cusco and Madre de Dios); in the other 15 no ticket reached the 30% of valid votes the law requires, so they go to a second round on 6 December. In Lima Metropolitana, Popular Renewal won with 27.685% of valid votes, ahead of Avanza País (26.811%), Somos Perú (15.088%) and Podemos Perú (8.023%), and holds 21 of the 39 seats on the metropolitan council. On 25 November 2026 the Lima Centro special electoral jury (JEE) proclaimed Jeanette Alonzo (Popular Renewal) mayor of Lima for 2027–2030, taking office on 1 January 2027; Rafael López Aliaga, who headed the list, was proclaimed first councillor, being barred from the mayoralty under the JNE's ruling against the re-election of mayors who served in 2023–2026."
       },
       {
         "name": "Second regional election (governor and vice-governor runoff in 15 regions)",
         "date": "2026-12-06",
         "status": "upcoming",
-        "note": "Convened by Supreme Decree No. 150-2026-PCM (published 11 November 2026), signed by President Keiko Fujimori and Prime Minister Luis Galarreta, in the 15 regions where no ticket won 30% of valid votes on 4 October: Amazonas, Áncash, Arequipa, Cajamarca, Junín, La Libertad, Lambayeque, Lima Provinces, Loreto, Moquegua, Pasco, Piura, Puno, Tacna and Tumbes. Popular Force is in one runoff (Lambayeque, against Somos Perú)."
+        "note": "Convened by Supreme Decree No. 150-2026-PCM (published 11 November 2026), signed by President Keiko Fujimori and Prime Minister Luis Galarreta, in the 15 regions where no ticket won 30% of valid votes on 4 October: Amazonas, Áncash, Arequipa, Cajamarca, Junín, La Libertad, Lambayeque, Lima Provinces, Loreto, Moquegua, Pasco, Piura, Puno, Tacna and Tumbes. More than 12 million voters are called to vote. Popular Force is in one runoff (Lambayeque, against Somos Perú)."
       },
       {
         "name": "General election (president and Congress)",
@@ -638,22 +640,22 @@
         "note": "Due by law at the end of the five-year term."
       }
     ],
-    "synopsis": "Keiko Fujimori, leader of the conservative Popular Force, became president on 28 July 2026 after narrowly beating leftist Roberto Sánchez in the runoff. She is Peru's ninth president in a decade. The 2026 election also restored a two-chamber Congress, in which her party is the largest group but has no majority of its own. In the regional and municipal elections of 4 October 2026, Popular Renewal won the Lima mayoralty, and 15 regions hold governor runoffs on 6 December.",
+    "synopsis": "Keiko Fujimori, leader of the conservative Popular Force, became president on 28 July 2026 after narrowly beating leftist Roberto Sánchez in the runoff, making her Peru's ninth president in a decade. The 2026 election also restored a two-chamber Congress, in which her party is the largest group but has no majority of its own. Popular Renewal won the Lima mayoralty in the 4 October 2026 local elections, and 15 regions hold governor runoffs on 6 December amid El Niño-related flooding in the north.",
     "policies": [
       "A tough approach to crime and extortion, including a larger role for the armed forces in emergency zones",
-      "Promoting economic growth and investment, with economist Elmer Cuba as economy minister",
+      "Promoting economic growth and private investment, with economist Elmer Cuba as economy minister",
       "Closer security ties with the United States, including joining the US-led Shield of the Americas coalition against transnational crime in September 2026",
-      "Measures against crime and for the expected El Niño floods under legislative powers that Congress delegated to the executive in October 2026"
+      "Prevention and relief for El Niño floods, including river clearing, a review of stalled public works and earlier payments for affected families, partly under legislative powers that Congress delegated in October 2026"
     ],
     "challenges": [
       "High levels of crime and extortion",
+      "El Niño rains and flooding in northern regions such as Piura",
       "Long-running political instability and frequent clashes between the president and Congress",
-      "A society split by the very close 2026 runoff",
-      "A Congress where the government has no majority of its own",
+      "A Congress where the government has no majority of its own, and a society split by the very close 2026 runoff",
       "Falling public approval: in October 2026 Ipsos found 49% disapproval and 40% approval, down from 57% approval in August"
     ],
-    "lastVerified": "2026-11-25",
-    "reviewNote": "Luis Galarreta was still President of the Council of Ministers (prime minister) on 11 November 2026, when he co-signed the decree calling the second regional election (JNE, 11 Nov), after La República reported on 27 October 2026 that the President was considering replacing him; not confirmed for 12–25 November. The Lima mayor-elect was proclaimed on 25 November and Popular Renewal is preparing a further legal challenge (El Comercio). Seat counts are the 2026 election results and do not reflect later changes in parliamentary groups."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Luis Galarreta (also first vice-president) was confirmed as President of the Council of Ministers through mid-November 2026. On 10 November he dismissed reports that he would be replaced, and he met the Vatican Secretary of State during the papal visit of 11–16 November. No later change was found, but his status for 17 November–1 December was not confirmed. Not reverified: the October Ipsos approval figures (no newer poll checked), the Lambayeque runoff contenders and whether Popular Renewal has filed a further challenge over the Lima mayoralty. Seat counts are the 2026 election results and do not reflect later changes in parliamentary groups."
   },
   {
     "iso3": "PRY",
@@ -691,10 +693,10 @@
       {
         "name": "Chamber of Deputies",
         "control": "Colorado Party (ANR) majority, led by the Honor Colorado faction",
-        "detail": "80 seats, elected in April 2023. On 2026-11-05 it approved the impeachment charges against Peña by 78 votes."
+        "detail": "80 seats, elected in April 2023. Raúl Latorre (ANR) is president of the chamber for 2026–2027. On 2026-11-05 it approved the impeachment charges against Peña by 78 votes."
       }
     ],
-    "judiciary": "The Supreme Court of Justice is the highest court and also rules on constitutional challenges. The Superior Tribunal of Electoral Justice (TSJE) runs and adjudicates elections. After Santiago Peña was removed, prosecutors charged him over the Ueno Bank collapse and he was placed under house arrest.",
+    "judiciary": "The Supreme Court of Justice is the highest court, and its Constitutional Chamber rules on constitutional challenges. The Superior Tribunal of Electoral Justice (TSJE) runs and adjudicates elections. After Santiago Peña was removed, prosecutors charged him with breach of trust and administration for personal gain over the Ueno Bank collapse, and he was placed under house arrest. On 2026-11-23 he filed a challenge with the Supreme Court's Constitutional Chamber asking it to annul the Senate's decision to remove him.",
     "elections": [
       {
         "name": "General election (president, Congress, governors)",
@@ -710,9 +712,9 @@
       },
       {
         "name": "Simultaneous party primaries for the 2028 general election",
-        "date": "2027",
+        "date": "2027-12",
         "status": "upcoming",
-        "note": "Legally due between 2027-12-12 and 2028-02-13. The TSJE has not yet set the exact date."
+        "note": "Legally due between 2027-12-12 and 2028-02-13. The TSJE had not set the exact date by late November 2026 and was expected to call the primaries in early December 2026. Colorado Party officials have mentioned 12 or 19 December 2027 as possible dates, and 25 internal Colorado factions have already registered."
       },
       {
         "name": "General election (president, Congress, governors)",
@@ -721,22 +723,22 @@
         "note": "Due between mid-April and mid-May 2028. The TSJE has not yet set the exact date. The new president takes office in August 2028."
       }
     ],
-    "synopsis": "Paraguay is a presidential republic long dominated by the conservative Colorado Party, which holds the presidency and majorities in both chambers of Congress. In November 2026, after the collapse of Ueno Bank, President Santiago Peña resigned. Congress impeached and removed him anyway, and Vice-President Pedro Alliana was sworn in on 6 November to finish the term to August 2028. Congress chose Senator Antonio Barrios as the new vice-president.",
+    "synopsis": "Paraguay is a presidential republic long dominated by the conservative Colorado Party, which holds the presidency and majorities in both chambers of Congress. In November 2026, after Ueno Bank collapsed, President Santiago Peña resigned. Congress impeached and removed him anyway, and Vice-President Pedro Alliana was sworn in on 6 November to finish the term to August 2028, with Senator Antonio Barrios as the new vice-president. Peña, who is under house arrest and facing criminal charges, has challenged his removal before the Supreme Court.",
     "policies": [
-      "Alliana has pledged to fully compensate savers affected by the Ueno Bank collapse",
-      "Rebuilding the cabinet with a mix of new appointees and members of the previous government, including a new interior minister and a new head of the Civil Cabinet",
-      "Promising institutional stability, transparency and a 'pacification' process after Peña's removal",
-      "Continuing the market-friendly economic approach of the Colorado governments and close ties with the United States"
+      "Alliana has pledged to compensate savers affected by the Ueno Bank collapse, and the government says it will ask allied countries for help tracing the bank's funds",
+      "Rebuilding the cabinet with a mix of new appointees and members of the previous government, and promising transparency, institutional stability and 'pacification' after Peña's removal",
+      "Early measures include enforcing prison rules 'without privileges', deploying the armed forces' logistics command to help affected families, and new central bank relief measures for small businesses",
+      "Continuing the market-friendly economic approach of the Colorado governments and strengthening the strategic alliance with the United States"
     ],
     "challenges": [
       "Fallout from the Ueno Bank collapse, which accusers in the impeachment trial said cost about 1.2 billion US dollars, and the recovery of savers' deposits",
-      "A criminal case against former president Peña over the collapse, with charges of breach of trust and influence peddling",
+      "Criminal proceedings against former president Peña over the collapse, and his pending Supreme Court challenge to his removal",
       "Allegations of conflicts of interest and of mismanaged funds at public bodies, including the social security institute (IPS)",
       "Factional splits within the Colorado Party in Congress, and opposition gains in the largest cities in the 2026 municipal elections",
       "Building political stability before the 2027–28 primary and general election cycle"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Not confirmed: the Colorado Party's 2023 seat total in the Chamber of Deputies (sources give 48 or 49 of 80), and developments after about 10 November 2026, including any court challenge to Peña's removal. On 5 November 2026 the Chamber of Deputies rejected impeachment charges against Alliana by 48 votes to 30."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Not confirmed this round because the search limit was reached: the Colorado Party's 2023 seat total in the Chamber of Deputies (sources give 48 or 49 of 80), the Supreme Court's response to Peña's 2026-11-23 challenge, and any cabinet changes after mid-November 2026. Corrected: the charges against Peña, which reporting from 2026-11-23 gives as breach of trust and administration for personal gain (not influence peddling). On 5 November 2026 the Chamber of Deputies rejected impeachment charges against Alliana by 48 votes to 30."
   },
   {
     "iso3": "SUR",
@@ -774,10 +776,10 @@
       {
         "name": "National Assembly (De Nationale Assemblée)",
         "control": "Six-party coalition led by the NDP (34 of 51 seats, a two-thirds majority); the Progressive Reform Party (VHP) is the only opposition party",
-        "detail": "51 seats after the 25 May 2025 election: NDP 18, VHP 17, ABOP 6, NPS 6, PL 2, BEP 1, A20 1. Chairman: Ashwin Adhin (NDP); vice-chairman: Ronnie Brunswijk (ABOP), both since 28 June 2025."
+        "detail": "51 seats after the 25 May 2025 election: NDP 18, VHP 17, ABOP 6, NPS 6, PL 2, BEP 1, A20 1. Chairman: Ashwin Adhin (NDP); vice-chairman: Ronnie Brunswijk (ABOP), both since 28 June 2025. After former president Chan Santokhi died in March 2026, his VHP seat went to Johnny Kasdjo."
       }
     ],
-    "judiciary": "The High Court of Justice (Hof van Justitie) heads the ordinary courts, and a Constitutional Court set up in 2019 reviews laws against the constitution. The terms of the Constitutional Court's chair and several members expired on 7 May 2025 without successors being appointed, which has left the court unable to work fully.",
+    "judiciary": "The High Court of Justice (Hof van Justitie) heads the ordinary courts, and a Constitutional Court set up in 2019 (members first sworn in on 7 May 2020) reviews laws against the constitution. The members' five-year terms ended on 7 May 2025 and no successors have been appointed, so the court has been largely unable to work since then. In November 2026 President Simons proposed changing the court's law so that its rulings could be appealed. Legal experts responded that the seven members should be appointed first.",
     "elections": [
       {
         "name": "General election (National Assembly)",
@@ -792,23 +794,23 @@
         "note": "Due by law in 2030, five years after the 2025 election; the Assembly then elects the president and vice-president."
       }
     ],
-    "synopsis": "Suriname is a republic whose 51-member National Assembly elects the president, who leads both the state and the government. Jennifer Geerlings-Simons of the NDP has been president since 16 July 2025 and leads a six-party coalition that holds exactly the two-thirds majority needed to elect a president. The VHP of former president Chan Santokhi, who died in March 2026, is the only opposition party. The government's main focus is preparing for expected offshore oil and gas revenue.",
+    "synopsis": "Suriname is a republic whose 51-member National Assembly elects the president, who leads both the state and the government. Jennifer Geerlings-Simons of the NDP has been president since 16 July 2025, with Gregory Rusland (NPS) as vice-president, and leads a six-party coalition that holds exactly the two-thirds majority needed to elect a president. The VHP, whose leader and former president Chan Santokhi died on 30 March 2026, is the only opposition party, and the government's main focus is preparing for expected offshore oil and gas revenue.",
     "policies": [
       "Preparing the state for offshore oil and gas production and planning how to use the revenue for long-term savings, national development, healthcare and housing",
       "Digitising government services, presented as a way to reduce corruption",
-      "Setting up a presidential working group on land rights and decentralisation affecting Indigenous and Maroon communities",
+      "Proposing changes to the Constitutional Court law, including a way to appeal its rulings",
       "Reforming tax collection and tightening regulation of the gold sector and its money flows",
       "Seeking investment through diplomacy and expanding regional and international partnerships"
     ],
     "challenges": [
-      "Keeping together a six-party coalition whose two-thirds margin is thin, after strains such as the October 2026 dispute over the head of the telecoms regulator",
-      "A Constitutional Court that cannot work fully because most of its members are serving on expired terms",
+      "Keeping together a six-party coalition whose two-thirds margin is thin, after strains such as the October 2026 dispute over the director of the Telecommunications Authority Suriname (TAS) and late-2026 tensions involving ABOP",
+      "A Constitutional Court that has had no sitting members since their terms ended in May 2025",
       "Power-generation shortfalls and financial pressure on state companies such as Surinam Airways",
       "Managing public finances and expectations ahead of oil income",
       "Crime, public security and informal gold mining in the interior"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Not confirmed: reports that President Simons called in November 2026 for the Constitutional Court to be re-staffed and for its law to be changed so that its rulings can be appealed."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Simons is still president (official activity on 20 November 2026); Rusland is vice-president; Santokhi died on 30 March 2026; the TAS dispute happened in October 2026; Simons called on 9 November 2026 for a way to appeal Constitutional Court rulings. Not re-checked because the search limit was reached, so existing values are kept: the seat breakdown and the Assembly chair and vice-chair. Not confirmed: reports from late November 2026 that ABOP leader Ronnie Brunswijk has not ruled himself out as a rival candidate for the vice-presidency, and of quorum or attendance problems in the National Assembly. Recheck both, and change the status if the coalition or the vice-presidency changes. Glenn Oehlers is reported to have succeeded Santokhi as VHP chairman, but sources disagree, so this is left out."
   },
   {
     "iso3": "URY",
@@ -876,7 +878,8 @@
       "No majority in the Chamber of Representatives, so laws need opposition support",
       "Financing defence purchases and other spending while keeping public finances under control"
     ],
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Only partly verified: the search tool hit its usage limit after one query. That query confirmed Yamandú Orsi was still President on 27 November 2026 (El Telégrafo, citing the Presidency). He named his government's priorities as faster economic growth, stronger social protection and better public security. Nothing else could be checked against sources on 2026-12-01, so all other values are kept as they were: Vice President Cosse, the seat counts, Álvaro França's 2026 Supreme Court appointment, the Solaria agreement, the CJPPU decree, the patrol vessel purchase and the November 2026 Opción poll. No national election took place between the last check and today, so the election list and status 'stable' are unchanged. Re-check the unconfirmed items when search is available."
   },
   {
     "iso3": "VEN",
@@ -912,7 +915,7 @@
         "detail": "Unicameral, 285 seats; elected 25 May 2025, when the main opposition faction led by María Corina Machado boycotted the vote. The current term began on 5 January 2026."
       }
     ],
-    "judiciary": "The Supreme Tribunal of Justice (TSJ, 32 seats) is the top court. It has long been seen as aligned with the chavista government, and a rival TSJ appointed by the opposition-led legislature in 2017 sits in exile. Under an August 2026 agreement between the government and part of the opposition, the National Assembly reformed the TSJ law, gave civil society a majority on the judicial nominations committee and began replacing all the justices; nominations close on 18 November 2026, and the US Secretary of State has said the new justices should be in place by mid-December.",
+    "judiciary": "The Supreme Tribunal of Justice (TSJ, 32 seats) is the top court. It has long been seen as aligned with the chavista government, and a rival TSJ appointed by the opposition-led legislature in 2017 sits in exile. Under an August 2026 agreement between the government and part of the opposition, the National Assembly reformed the TSJ law, gave civil society a majority on the judicial nominations committee and began replacing all the justices. More than 1,000 candidates applied, and the Assembly plans to appoint all 32 justices on 11 December 2026. The International Commission of Jurists has said the challenge period is too short and has called for a transparent process. A new National Electoral Council is due to follow.",
     "elections": [
       {
         "name": "National Assembly and regional elections",
@@ -924,7 +927,7 @@
         "name": "Presidential election",
         "date": "2027",
         "status": "upcoming",
-        "note": "Not yet scheduled. US Secretary of State Marco Rubio has said elections should ideally be held in 2027, after the Supreme Court and the National Electoral Council have been renewed. María Corina Machado is calling for elections in 2027."
+        "note": "Not yet scheduled. US Secretary of State Marco Rubio has said elections should ideally be held in 2027, after the Supreme Court and the National Electoral Council have been renewed. Machado's camp and US Senator Bernie Moreno have proposed 24 July 2027, Simón Bolívar's birthday."
       },
       {
         "name": "National Assembly election",
@@ -933,21 +936,21 @@
         "note": "Due by law at the end of the five-year term that began in January 2026; no date has been set."
       }
     ],
-    "synopsis": "Delcy Rodríguez, Nicolás Maduro's vice president, has been acting president since 5 January 2026, two days after US forces captured Maduro, and she continued past the 90-day limit the Supreme Tribunal set for her role. Her PSUV government is following a phased transition plan backed by the United States: an amnesty law, renewal of the Supreme Court and the electoral council, and then elections, for which no date has been set. Opposition leader María Corina Machado returned from exile in October 2026.",
+    "synopsis": "Delcy Rodríguez, Nicolás Maduro's vice president, has been acting president since 5 January 2026, two days after US forces captured Maduro. She has continued past the 90-day limit that the Supreme Tribunal set for her role. Her PSUV government is following a phased, US-backed transition: an amnesty law, new Supreme Court justices (to be appointed in December 2026), a new electoral council, and then elections, for which no date has been set. Opposition leader María Corina Machado returned from exile on 25 October 2026.",
     "policies": [
       "Opening the oil sector to US companies, including a non-binding memorandum of understanding signed with Exxon Mobil in November 2026 to assess oil projects",
       "Amnesty Law for Democratic Coexistence (February 2026) and the release of political prisoners",
-      "Replacing all Supreme Court justices and creating a new National Electoral Council under an August 2026 agreement between the government and part of the opposition",
+      "Replacing all 32 Supreme Court justices (appointment planned for 11 December 2026) and creating a new National Electoral Council under an August 2026 agreement between the government and part of the opposition",
       "Diplomatic and security cooperation with the United States, including the appointment of Oliver Blanco as foreign minister in October 2026"
     ],
     "challenges": [
-      "No date set for a presidential election, and disputes over the pace and legitimacy of the transition",
-      "Economic hardship and public-sector pay disputes, including a teachers' and health workers' strike called for 16 November 2026",
-      "Accountability for human rights abuses documented by the UN Fact-Finding Mission",
+      "No date set for a presidential election; opposition protests and disputes over the pace and legitimacy of the transition",
+      "Economic hardship and public-sector pay disputes: teachers, health workers and university staff held a 12-hour national strike on 16 November 2026, and unions have announced plans for a 24-hour strike and a march to Miraflores",
+      "Accountability for human rights abuses documented by the UN Fact-Finding Mission, including concerns about how the new justices are being chosen",
       "Rebuilding judicial and electoral independence after decades of political control",
       "Armed groups such as the ELN, and recovery from the June 2026 earthquakes"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "In flux: Delcy Rodríguez is serving as acting president after the US captured Nicolás Maduro in January 2026; a US-backed transition is under way, with the Supreme Court and electoral council being renewed and no election date set. Not confirmed: the seat counts from the 25 May 2025 National Assembly election; whether Rodríguez still holds the Vice Presidency or has named a new executive vice president; and whether she has formally become PSUV president."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "In flux: Delcy Rodríguez is acting president after the US captured Nicolás Maduro in January 2026. A US-backed transition is under way; the Supreme Court is being renewed, with the National Assembly planning to appoint 32 justices on 11 December 2026 (ICJ, 24 November 2026), and no election date has been set. Updated: the TSJ appointment timeline, the 16 November strike (held) and the unions' plans for a further strike, Machado's return date, and the proposed 24 July 2027 election date. Not confirmed (search limit reached), so existing values are kept: the seat counts from the 25 May 2025 National Assembly election; whether Rodríguez still holds the Vice Presidency or has named a new executive vice president; whether she has formally become PSUV president; and whether the TSJ reform changed the number of seats (the ICJ calls the court 'expanded' but still mentions 32 justices)."
   }
 ]

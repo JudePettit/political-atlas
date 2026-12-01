@@ -38,28 +38,35 @@
         "note": "Electoral colleges chose 20 of the 40 council members. The vote was held fully electronically, with turnout of about 44% of electoral college members. No parties took part."
       },
       {
+        "name": "Presidential election (by the Federal Supreme Council)",
+        "date": "2027",
+        "status": "upcoming",
+        "note": "The seven rulers elect the president for a renewable five-year term. Mohamed bin Zayed's current term, which began in May 2022, ends in May 2027."
+      },
+      {
         "name": "Federal National Council election (indirect, electoral college)",
         "date": "2027",
         "status": "upcoming",
-        "note": "The next election for the 20 elected seats is expected by October 2027."
+        "note": "The next election for the 20 elected seats is expected by October 2027, reportedly on 7 October 2027."
       }
     ],
-    "synopsis": "The United Arab Emirates is a federation of seven hereditary monarchies. Power rests with the rulers' Federal Supreme Council, led by President Mohamed bin Zayed Al Nahyan, the Ruler of Abu Dhabi. Dubai's ruler, Mohammed bin Rashid Al Maktoum, serves as vice president and prime minister and chairs the federal cabinet. In 2026 the country was drawn into the regional war that followed US-Israeli strikes on Iran, coming under Iranian missile and drone attacks.",
+    "synopsis": "The United Arab Emirates is a federation of seven hereditary monarchies in which power rests with the rulers' Federal Supreme Council, led by President Mohamed bin Zayed Al Nahyan, the Ruler of Abu Dhabi. Dubai's ruler, Mohammed bin Rashid Al Maktoum, serves as vice president and prime minister and chairs the federal cabinet. In 2026 the country was drawn into the regional war that followed US-Israeli strikes on Iran, coming under Iranian missile and drone attacks, and it left OPEC and OPEC+ in April 2026.",
     "policies": [
       "Diversifying the economy away from oil through trade, finance, tourism, technology and artificial intelligence",
-      "Long-term government development plans, reviewed at the annual UAE Government Meetings",
+      "An independent oil policy after leaving OPEC and OPEC+ in April 2026",
       "Building up air defence and national security after the Iranian attacks in 2026",
       "An active foreign policy built on close security and economic ties with the United States and other partners",
       "Limited, gradual political participation through partly elected Federal National Council seats"
     ],
     "challenges": [
-      "Iranian missile and drone attacks during the 2026 Iran war, including strikes after the 8 April 2026 ceasefire",
+      "Continuing Iranian and Iran-linked attacks during the 2026 Iran war, including after the 8 April 2026 ceasefire and an attack on a UAE-owned ship in November 2026",
       "International accusations, which the UAE denies, that it supports the Rapid Support Forces in Sudan's civil war",
-      "Growing rivalry with Saudi Arabia over Yemen, Sudan and the Red Sea",
+      "A deepening rivalry with Saudi Arabia over oil policy, Yemen, Sudan and the Red Sea",
       "Human rights groups' criticism of limits on political freedoms and free expression",
       "Exposure to regional instability and oil-market swings, including disruption around the Strait of Hormuz"
     ],
-    "lastVerified": "2026-11-12"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed as of late November 2026: Mohamed bin Zayed is president and Mohammed bin Rashid is vice president, prime minister and Ruler of Dubai; the UAE left OPEC and OPEC+ in April 2026; and Iran-linked attacks continued in November 2026. Not confirmed because the search limit was reached: (1) that Saqr Ghobash is still speaker, which was last confirmed when he was re-elected in November 2023; (2) the exact 7 October 2027 date for the Federal National Council election, which has no official announcement yet; (3) recent developments on Sudan. These existing values were kept. The 2027 presidential vote by the Federal Supreme Council was added because the five-year term that began in May 2022 ends in 2027."
   },
   {
     "iso3": "BHR",
@@ -88,7 +95,7 @@
       {
         "name": "Council of Representatives (Majlis an-Nuwab)",
         "control": "Mostly independents who back the government; the main opposition societies are dissolved and their members barred from running",
-        "detail": "40 seats elected in single-member constituencies by a two-round vote (12 and 19 November 2022); Speaker Ahmed bin Salman Al-Musallam. A royal order of 29 April 2026 extended the term by one year from 12 December 2026."
+        "detail": "40 seats elected in single-member constituencies by a two-round vote (12 and 19 November 2022); Speaker Ahmed bin Salman Al-Musallam. Royal Order No. 13 of 2026 (29 April 2026) extended the sixth legislative term by a fifth session of one year from 12 December 2026."
       },
       {
         "name": "Shura Council (Majlis ash-Shura)",
@@ -108,24 +115,26 @@
         "name": "Council of Representatives election",
         "date": "2027",
         "status": "upcoming",
-        "note": "Originally due in November 2026. Royal Order No. 13 of 29 April 2026 extended the sixth legislative term to December 2027, so the vote is expected in late 2027."
+        "note": "Originally due in November 2026 but not held. Royal Order No. 13 of 29 April 2026, issued under Article 58 of the Constitution and citing current circumstances, extended the sixth legislative term to December 2027. The vote is now expected in late 2027, and no date has been set yet."
       }
     ],
-    "synopsis": "Bahrain is a hereditary monarchy ruled by the Al Khalifa family. King Hamad bin Isa Al Khalifa holds wide powers, and his son, Crown Prince Salman bin Hamad, has run the government as Prime Minister since November 2020. In April 2026, citing the wartime situation, the King extended the elected parliament's term by one year and postponed the election due in November 2026 to late 2027. Iran struck Bahrain with missiles and drones during the 2026 Iran war.",
+    "synopsis": "Bahrain is a hereditary monarchy ruled by the Al Khalifa family. King Hamad bin Isa Al Khalifa holds wide powers, and his son, Crown Prince Salman bin Hamad, has run the government as Prime Minister since November 2020. In April 2026, with Iran attacking Bahrain during the 2026 Iran war, the King extended parliament's term by one year, which moved the election due in November 2026 to late 2027.",
     "policies": [
       "Close security partnership with the United States, which bases its Fifth Fleet naval headquarters in Bahrain",
       "Moving the economy away from oil under Economic Vision 2030, with a focus on finance, logistics and tourism",
       "Restoring the public finances and reducing public debt under a fiscal balance programme backed by Gulf partners",
-      "Normalised relations with Israel under the 2020 Abraham Accords"
+      "Normalised relations with Israel under the 2020 Abraham Accords",
+      "Closer Gulf defence cooperation, including GCC approval in November 2026 for a Unified Military Command headquarters in Kuwait"
     ],
     "challenges": [
-      "Iranian missile and drone strikes on Bahrain, including on US military sites and civilian infrastructure, during the 2026 Iran war",
+      "Iranian missile and drone attacks since 28 February 2026, on US military sites and civilian and industrial sites, which were still happening in November 2026",
       "High public debt and budget deficits that depend on oil prices",
-      "Long-running political tension with the opposition and the Shia community since the 2011 protests, including the ban on opposition societies",
+      "Long-running tension with the opposition and the Shia community since the 2011 protests, including the ban on opposition societies and a November 2026 mass trial that sentenced 64 Shia defendants to life in prison over an alleged Iran-linked militant group",
       "International criticism of the human rights record, including the treatment of political prisoners and revoked citizenship",
       "Delaying the parliamentary election beyond the normal four-year cycle"
     ],
-    "lastVerified": "2026-11-12"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Royal Order No. 13 of 2026 (29 April) extends both chambers by one year from 12 December 2026, and the election is postponed to late 2027 (GDN, IPU Parline, IFES ElectionGuide, International IDEA). Speaker Al-Musallam is still in office. Iranian attacks were still happening in November 2026, with more than 800 reported since 28 February (ORF, 24 November 2026). The 16 November 2026 mass sentencing and the 10 November GCC decision on a Unified Military Command come from secondary sources (Wikipedia's '2026 in Bahrain' page, backed up by ORF). The search limit was reached before I could check all fields directly. King Hamad and Crown Prince/PM Salman appear in office in sources from 2026, but I found no report of a change. I kept the existing text on the cabinet, fiscal programme, Israel ties and judiciary because I could not re-check it against sources from late 2026. I removed the synopsis sentence on Iranian strikes to keep it to three sentences and moved that point into the challenges."
   },
   {
     "iso3": "IRN",
@@ -178,23 +187,23 @@
         "note": "Due by law at the end of the four-year presidential term."
       }
     ],
-    "synopsis": "Iran is an Islamic republic where the Supreme Leader holds final authority over the armed forces, judiciary and state policy. The second Supreme Leader, Ali Khamenei, was killed on 28 February 2026, when the United States and Israel went to war with Iran. After a brief interim leadership council, the Assembly of Experts chose his son Mojtaba Khamenei as successor. A Pakistan-brokered ceasefire took effect in April 2026, but the dispute over the Strait of Hormuz and the US blockade remains unresolved, and talks continue only intermittently through mediators.",
+    "synopsis": "Iran is an Islamic republic where the Supreme Leader holds final authority over the armed forces, judiciary and state policy. Supreme Leader Ali Khamenei was killed on 28 February 2026 at the start of the war with the United States and Israel, and the Assembly of Experts chose his son Mojtaba Khamenei, who has rarely been seen in public since, to succeed him. A ceasefire in April and a memorandum of understanding in June were followed by renewed fighting from July. The Strait of Hormuz crisis and the US naval blockade are still unresolved, and indirect talks had stalled by late November 2026.",
     "policies": [
-      "Keeping the Strait of Hormuz closed until the United States accepts Iran's seven conditions for ending the war",
-      "Indirect negotiations with the United States through Pakistani and Qatari mediators, led by Parliament Speaker Ghalibaf",
-      "Standing orders from the Supreme Leader for an immediate and geographically unrestricted military response to any new attack",
+      "Restricting shipping through the Strait of Hormuz until the United States accepts Iran's seven conditions, including lifting the blockade, while offering to reopen the strait within days if those conditions are met",
+      "Indirect negotiations with the United States through mediators, with Supreme National Security Council secretary Mohsen Rezaei playing a growing role",
+      "Standing orders from the Supreme Leader for an immediate and geographically unrestricted military response to any new attack, and declared preparations to break the US blockade",
       "Seeking to return to talks on the nuclear programme as part of any settlement",
-      "Strengthening ties with China, including Ghalibaf's role as special envoy to Beijing"
+      "Keeping domestic production going under what President Pezeshkian calls a 'silent economic war'"
     ],
     "challenges": [
-      "Unresolved war with the United States and Israel under a fragile ceasefire, with continuing threats of renewed strikes",
+      "Unresolved war with the United States and Israel: the April ceasefire broke down in July, and intermittent US strikes and attacks on shipping in the Gulf continue",
       "US naval blockade and economic isolation campaign, deepening economic pressure and sanctions",
-      "Wartime losses among senior officials and commanders, including the Supreme Leader, the defence and intelligence ministers, and Supreme National Security Council secretary Ali Larijani",
+      "Wartime losses among senior officials and commanders, including the Supreme Leader, the defence and intelligence ministers, and Supreme National Security Council secretary Ali Larijani; Petroleum Minister Mohsen Paknejad resigned in October 2026",
       "Domestic unrest and rights concerns following the protests of early 2026",
-      "City and village council elections, due on 1 May 2026, were postponed because of the war; a plan to hold them in autumn 2026 was sent to the Supreme National Security Council, and no new date has been announced"
+      "City and village council elections, due on 1 May 2026, were postponed because of the war, and the Supreme National Security Council has the final say on a new date"
     ],
-    "lastVerified": "2026-11-12",
-    "reviewNote": "Seat counts by bloc in the Majlis from the 2024 election could not be confirmed. The new date for the postponed seventh city and village council elections is not known. Some reports give 9 March 2026 as the date of Mojtaba Khamenei's appointment because of when it was announced."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "I hit the search limit, so some checks weren't finished. Seat counts by bloc in the Majlis from the 2024 election could not be confirmed. Reports from late August 2026 said the postponed seventh city and village council elections still had no date, and no later date was found. Ghalibaf's current role in the talks and as envoy to China could not be re-checked, so those items were rewritten around Mohsen Rezaei's confirmed role. The judiciary details and Ghalibaf's re-election figures were kept from the previous record without being re-checked. Some reports give 9 March 2026 as the date of Mojtaba Khamenei's appointment because of when it was announced. The status is left as stable because no government formation or election is under way, even though fighting continues."
   },
   {
     "iso3": "IRQ",
@@ -235,7 +244,7 @@
         "detail": "329 seats (November 2025 election): Reconstruction and Development Coalition 46, State of Law 29, Sadiqoun 27, Taqaddum 27; 9 seats reserved for minorities"
       }
     ],
-    "judiciary": "The Federal Supreme Court interprets the constitution, rules on disputes between federal and regional authorities, and ratifies election results. The Supreme Judicial Council runs the courts. The Federal Supreme Court's rulings on the caretaker government's powers, parliament's power to oversee the executive, and the Kurdistan Region's salaries and finances and, in November 2026, federal authority over borders, border crossings and oil and gas fields have often shaped relations between Baghdad, Erbil and the other branches.",
+    "judiciary": "The Federal Supreme Court interprets the constitution, rules on disputes between federal and regional authorities, and ratifies election results. The Supreme Judicial Council runs the courts. The Federal Supreme Court's rulings have often shaped relations between Baghdad, Erbil and the other branches of government. They include rulings on the caretaker government's powers, on parliament's oversight of the executive, on the Kurdistan Region's salaries and finances, and on the 2022 finding that the Kurdistan Region's oil and gas law was unconstitutional. In November 2026 it upheld federal authority over all borders and border crossings and federal oversight of oil and gas operations, including in the Kurdistan Region.",
     "elections": [
       {
         "name": "Council of Representatives election",
@@ -247,7 +256,7 @@
         "name": "Presidential election (by the Council of Representatives)",
         "date": "2026-04-11",
         "status": "held",
-        "note": "Nizar Amidi (Patriotic Union of Kurdistan) was elected with 227 votes after five months of deadlock."
+        "note": "Nizar Amidi (Patriotic Union of Kurdistan) was elected with 227 votes after five months of deadlock. The Kurdistan Democratic Party then boycotted parliament for several weeks before returning in May 2026."
       },
       {
         "name": "Council of Representatives election",
@@ -256,22 +265,22 @@
         "note": "Due by law at the end of the four-year parliamentary term; no date set."
       }
     ],
-    "synopsis": "Iraq is governed by Prime Minister Ali al-Zaidi, a businessman with no party. The Shia Coordination Framework nominated him as a compromise candidate after the November 2025 election left no bloc with a majority. His government took office in May 2026 with only part of its cabinet, and parliament filled most of the rest, including defence and interior, in October 2026. It governs while trying to keep Iraq out of the conflict between the United States and Iran. On 24 November 2026, after an inquiry into oil smuggling at the state-run North Oil Company, al-Zaidi ordered federal authorities to take over the Kurdistan Region's border crossings. He also ordered the oil ministry to take charge of oilfields under Kurdish security control in Kirkuk, Nineveh, Salahaddin and Diyala, and barred the Kurdistan Regional Government from authorising oil exports except through the federal oil ministry. The next day the Federal Supreme Court, ruling at his request, upheld federal authority over all of Iraq's borders and crossings, including those in the Kurdistan Region, and federal oversight and audit of oil and gas fields. The Kurdistan Regional Government rejected the measures, and the Kurdistan Democratic Party and the Patriotic Union of Kurdistan, both in the governing coalition, issued a rare joint statement opposing any attempt to undermine the Region's constitutional rights.",
+    "synopsis": "Iraq is governed by Prime Minister Ali al-Zaidi, a businessman with no party. The Shia Coordination Framework nominated him as a compromise candidate after the November 2025 election left no bloc with a majority, and his government took office in May 2026 while trying to keep Iraq out of the conflict between the United States and Iran. In late November 2026 he ordered federal authorities to take over the Kurdistan Region's border crossings and oilfields under Kurdish security control after an inquiry into oil smuggling. The Federal Supreme Court upheld the orders, while the Kurdistan Regional Government and the main Kurdish parties rejected them.",
     "policies": [
       "Economic reform and attracting foreign investment under an 'Invest with Iraq' agenda",
-      "Fighting corruption and strengthening state institutions",
-      "Bringing Iran-aligned armed groups under state control step by step through dialogue, with a new target of June 2027",
+      "Fighting corruption and oil smuggling, including putting border crossings and oil exports under federal control",
+      "Bringing Iran-aligned armed groups under state control step by step through dialogue",
       "Stopping Iraqi territory from being used to launch attacks on neighbouring states"
     ],
     "challenges": [
       "Disarming or bringing in Iran-aligned armed factions, some of which now have cabinet posts",
-      "Fallout from the United States–Iran conflict and pressure from Washington, Tehran and Gulf states",
+      "Fallout from the United States–Iran conflict and pressure from Washington, Tehran and Gulf states, including Iranian warnings over the border crackdown",
       "An oil-dependent economy hit by regional instability",
       "Long-standing corruption and a quota-based system that slows forming governments",
-      "A confrontation with the Kurdistan Regional Government over control of the Region's border crossings and oilfields after the November 2026 federal orders and Federal Supreme Court ruling, on top of long-running disputes over budgets and powers"
+      "A confrontation with the Kurdistan Regional Government over border crossings and oilfields, on top of disputes over budgets and powers, while the Region's own government is strained after the Patriotic Union of Kurdistan withdrew from it in November 2026"
     ],
-    "lastVerified": "2026-11-26",
-    "reviewNote": "Sources disagree on some 2025 seat counts. The KDP is given 26 or 27, the PUK 15 to 18, and Taqaddum 27 or 30 (the record uses 27). The KDP and PUK figures are left out. Exactly which parties are in government could not be confirmed. As of October 2026, the vote on the migration and displacement minister was still postponed. The Kurdistan Democratic Party and the Patriotic Union of Kurdistan are still listed among the governing parties: no report found on 26 November 2026 said either had left the government after rejecting Baghdad's November 2026 orders."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Searches were cut short by a tool limit, so only some facts were rechecked. Confirmed: al-Zaidi has been prime minister since 2026-05-14; his 24 November 2026 orders and the Federal Supreme Court ruling that followed; unofficial crossings began closing on 26 November; the PUK said on 5 November 2026 that it was leaving the Kurdistan Regional Government (the regional cabinet, not the federal one). Not rechecked: 2025 seat counts; exactly which parties are in government; the status of the migration and displacement minister vote; and the June 2027 target for bringing armed groups under state control, which is left out of policies until confirmed. On seats, sources give the KDP 26 or 27 (a May 2026 KDP statement claimed 29), the PUK 15 to 18 and Taqaddum 27 or 30; the record uses 27 for Taqaddum and leaves out the KDP and PUK. The KDP and PUK stay listed as governing parties: no report found said either had left the federal government after rejecting Baghdad's November 2026 orders."
   },
   {
     "iso3": "JOR",
@@ -323,7 +332,7 @@
         "note": "Due by law at the end of the four-year term; the King may dissolve parliament earlier."
       }
     ],
-    "synopsis": "Jordan is a Hashemite monarchy in which King Abdullah II, on the throne since 1999, appoints the prime minister, the cabinet and the Senate and sets national policy. Prime Minister Jafar Hassan, a former chief of the Royal Court, has led an appointed government since September 2024. The 138-seat House of Representatives was elected in 2024 under reforms meant to expand party politics. The Islamist Islamic Action Front won the most seats in that election and was renamed the Umma Party in 2026.",
+    "synopsis": "Jordan is a Hashemite monarchy in which King Abdullah II, on the throne since 1999, appoints the prime minister, the cabinet and the Senate and sets national policy. Prime Minister Jafar Hassan, a former chief of the Royal Court, has led an appointed government since September 2024. The 138-seat House of Representatives was elected in 2024 under reforms meant to expand party politics; the Islamist Islamic Action Front, which won the most seats, was renamed the Umma Party in 2026.",
     "policies": [
       "Carrying out the Economic Modernisation Vision through its second executive programme (2026-2029), focused on megaprojects, investment and job creation",
       "Gradual political modernisation, with a growing share of parliamentary seats elected from national party lists",
@@ -338,7 +347,8 @@
       "Instability and smuggling along the Syrian border",
       "Hosting large refugee populations while water resources are scarce"
     ],
-    "lastVerified": "2026-11-12"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "NOT VERIFIED THIS CYCLE: the web search tool hit its usage limit after one query, which returned no relevant results. Because of that, none of the 2026 facts could be checked against current sources, and all existing values are kept as they were. lastVerified was set to 2026-12-01 because the task rules require it, but it does not mean these facts were confirmed. Facts that urgently need checking: (1) whether Jafar Hassan is still Prime Minister and whether there has been a reshuffle or new government since November 2026; (2) whether the Islamic Action Front was renamed the Umma Party in 2026; (3) whether Ibrahim Al-Tarawneh was elected Speaker in November 2026; (4) whether Faisal Al-Fayez was reappointed Senate President from 25 October 2026; (5) the 23 October 2026 Karak church funeral shooting and its death toll; (6) the second executive programme (2026-2029) of the Economic Modernisation Vision. Facts that match background knowledge up to 2025: the 2024 election date and seat counts, the April 2025 ban on the Muslim Brotherhood, King Abdullah II's accession on 7 February 1999, and Jafar Hassan's appointment in September 2024. The only edit was merging two synopsis sentences to meet the three-sentence limit; its content is unchanged. No change to executive.leader: the King still directs the government in practice."
   },
   {
     "iso3": "KWT",
@@ -366,7 +376,7 @@
     "legislature": [
       {
         "name": "National Assembly (Majlis al-Umma)",
-        "control": "Dissolved and suspended by emiri decree on 10 May 2024 for up to four years, along with several articles of the constitution. Laws are now issued as emiri decree-laws. Political parties are not legal, so all candidates run as independents.",
+        "control": "Dissolved and suspended by emiri decree on 10 May 2024 for up to four years, along with several articles of the constitution. Legislative authority rests with the emir and the Council of Ministers, and laws are issued as emiri decree-laws. Political parties are not legal, so all candidates run as independents.",
         "detail": "Last elected on 4 April 2024: 50 elected seats, plus cabinet ministers who sit ex officio. Opposition candidates won 29 of the 50 seats. Shia candidates won 8 seats and the Islamic Constitutional Movement won 1."
       }
     ],
@@ -381,9 +391,9 @@
     ],
     "synopsis": "Kuwait is a hereditary emirate ruled by the Al-Sabah family. Emir Mishal Al-Ahmad Al-Jaber Al-Sabah dissolved the elected National Assembly in May 2024 and suspended parts of the constitution for up to four years, and he has governed by decree since then through a cabinet led by Prime Minister Sheikh Ahmad Abdullah Al-Ahmad Al-Sabah. In 2026 the country faced Iranian missile and drone strikes during the regional Iran war, along with a widening budget deficit.",
     "policies": [
-      "Governing by emiri decree-law while parliament is suspended, including a February 2026 cabinet reshuffle that changed seven ministries",
+      "Governing by emiri decree-law while parliament is suspended, including a February 2026 cabinet reshuffle that replaced seven ministers and brought in new finance and foreign ministers",
       "A broad review of nationality that has stripped citizenship from thousands of people, with further revocation decrees through 2026",
-      "Speeding up major development and digital-government projects under a ministerial follow-up committee",
+      "Restructuring government institutions and speeding up development, AI and digital-government projects",
       "Increased government borrowing to cover budget deficits, with a projected deficit of about KD 9.8 billion for 2026-27",
       "Keeping a close security alliance with the United States, which has military bases in Kuwait"
     ],
@@ -392,9 +402,10 @@
       "Heavy reliance on oil revenue and growing fiscal deficits",
       "Uncertainty over whether and when the National Assembly will return; a promised constitutional review committee had not been formed as of late 2025",
       "Rights concerns over citizenship revocations and the prosecution of former MPs and critics",
-      "The health and age of the emir and the succession; the emir travelled to the United States for medical checkups in November 2026"
+      "The emir's age and health and the question of succession; he had routine medical checkups in the United States from 6 November 2026 and returned to Kuwait on 15 November"
     ],
-    "lastVerified": "2026-11-12"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Emir Mishal is in office and returned on 15 November 2026 after routine medical checkups in the US. Sheikh Ahmad Abdullah chaired cabinet meetings as prime minister through at least July 2026. The February 2026 reshuffle happened (7 ministers replaced). The Assembly and the constitutional articles were still suspended as of January 2026. Search limits stopped me from re-checking these items for November 2026, so the existing values are kept: whether the prime minister and cabinet are unchanged, the KD 9.8 billion projected 2026-27 deficit, the September 2026 Court of Cassation rulings, the current state of the Iran conflict, and the constitutional review committee."
   },
   {
     "iso3": "LBN",
@@ -429,10 +440,10 @@
       {
         "name": "Parliament (Majlis al-Nuwab)",
         "control": "No single party or bloc has a majority; parliament is split between groups. The Salam government kept its confidence on 16 September 2026 by 68 votes to 12, with 2 abstentions. Speaker: Nabih Berri (Amal Movement).",
-        "detail": "128 seats, elected 15 May 2022. Largest blocs: Strong Republic (Lebanese Forces-led) 19, Strong Lebanon (Free Patriotic Movement-led) 18, Development and Liberation (Amal) 15, Loyalty to the Resistance (Hezbollah) 15; the rest are smaller parties, reformist/civil-society MPs and independents. On 9 March 2026 parliament extended its own term by two years, to 31 May 2028 (76 for, 41 against, 4 abstentions)."
+        "detail": "128 seats, elected 15 May 2022. Largest blocs: Strong Republic (Lebanese Forces-led) 19, Strong Lebanon (Free Patriotic Movement-led) 18, Development and Liberation (Amal) 15, Loyalty to the Resistance (Hezbollah) 15; the rest are smaller parties, reformist/civil-society MPs and independents. On 9 March 2026 parliament extended its own term by two years, to 31 May 2028 (76 for, 41 against, 4 abstentions). In November 2026 parliament approved a $100 million loan for the electricity sector."
       }
     ],
-    "judiciary": "The Constitutional Council reviews whether laws are constitutional, the Court of Cassation is the highest ordinary court and the Council of State is the top administrative court. On 7 April 2026 the Constitutional Council rejected an appeal by Christian parties and upheld the law extending parliament's term, but said parliament has a duty to hold elections once the war conditions end.",
+    "judiciary": "The Constitutional Council reviews whether laws are constitutional, the Court of Cassation is the highest ordinary court and the Council of State is the top administrative court. On 7 April 2026 the Constitutional Council rejected an appeal by Christian parties and upheld the law extending parliament's term, but said parliament has a duty to hold elections once the war conditions end. The Lebanese Forces are demanding that the Dahr al-Baidar explosives case be referred to the Judicial Council.",
     "elections": [
       {
         "name": "Parliamentary election",
@@ -453,22 +464,23 @@
         "note": "Originally due in May 2026 but postponed when parliament extended its term to 31 May 2028 because of the war. No date has been set."
       }
     ],
-    "synopsis": "Lebanon is governed under a confessional power-sharing system. President Joseph Aoun, elected in January 2025, and Prime Minister Nawaf Salam, whose 24-minister cabinet was formed in February 2025, lead the state. Lebanon was drawn into the regional war in March 2026; a temporary Israel-Lebanon ceasefire has applied since 16 April 2026, though Israeli strikes continue and Israel occupies parts of the south. Parliament has postponed elections to 2028.",
+    "synopsis": "Lebanon is governed under a confessional power-sharing system, led by President Joseph Aoun (elected January 2025) and Prime Minister Nawaf Salam, whose 24-minister cabinet was formed in February 2025. Lebanon was drawn into the regional war in March 2026; a temporary ceasefire with Israel has applied since 16 April 2026, though Israeli strikes continue and Israel occupies parts of the south. Parliament has postponed elections to 2028, and UNIFIL's mandate is due to end on 31 December 2026.",
     "policies": [
-      "Bringing all weapons under state control: the cabinet approved a US-backed roadmap and welcomed an army plan to disarm Hezbollah",
-      "Direct US-mediated talks with Israel; the eighth round took place in the United States on 20 October 2026",
-      "Upholding the ceasefire of 16 April 2026 and the conditional ceasefire framework agreed in Washington in June 2026",
-      "Financial and administrative reform, including a forensic audit tied to the Finance Ministry, plus negotiations on the minimum wage"
+      "Bringing all weapons under state control through a US-backed roadmap and army plan to disarm Hezbollah, starting with pilot zones under exclusive army control; the defence minister suspended gun-carrying permits nationwide from 1 December 2026",
+      "Direct US-mediated talks with Israel and upholding the 16 April 2026 ceasefire and the June 2026 Washington framework",
+      "Seeking an extension of UNIFIL's role beyond its 31 December 2026 end date, with Resolution 1701 as the framework",
+      "Electricity reform: in November 2026 the cabinet approved Energy Minister Joe Saddi's plan, after parliament approved a $100 million loan",
+      "Financial and administrative reform, including a forensic audit tied to the Finance Ministry"
     ],
     "challenges": [
-      "Continuing Israeli air strikes and shelling, and Israel's occupation of parts of southern Lebanon",
-      "Hezbollah refuses to give up its weapons; Shia ministers have walked out of cabinet sessions on disarmament",
-      "Tension inside the cabinet: Energy Minister Joe Saddi of the Lebanese Forces has stayed away from cabinet meetings since early October 2026 over electricity funding, and the party's other ministers boycotted the session of 29 October 2026, citing electricity funding and the handling of the Dahr al-Baidar explosives case",
+      "Continuing Israeli air strikes and demolitions, and Israel's occupation of parts of southern Lebanon",
+      "Hezbollah refuses to disarm; a Washington Institute assessment from mid-November 2026 found that no pilot zone had yet been formally certified as disarmed",
+      "Tension inside the cabinet: Lebanese Forces ministers are boycotting sessions until the Dahr al-Baidar explosives case is referred to the Judicial Council (Energy Minister Saddi went back only for the electricity session in November)",
       "Disputed postponement of the 2026 parliamentary elections to 2028",
       "Economic and financial collapse since 2019, plus war damage, displacement and reconstruction needs"
     ],
-    "lastVerified": "2026-11-12",
-    "reviewNote": "Lebanese Forces ministers have boycotted cabinet sessions since October 2026 (Energy Minister Joe Saddi since early October, the party's other ministers on 29 October). Sources describe strained relations with PM Salam and possible reshuffle talk, but none say the party has left the government, so it is still listed as governing. Several ministers were nominated by parties but are presented as non-partisan technocrats."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Aoun and Salam are still in office. Mid-November reports say the Lebanese Forces boycott continues pending the Dahr al-Baidar case; Saddi attended only the electricity session. No source says the party has left the government, so it is still listed as governing. A cabinet session was set for 1 December 2026 at Baabda, and its result could not be checked. I hit the search limit before I could re-check the 16 September confidence-vote figures, any Israel-Lebanon talks after the 20 October eighth round, or the latest state of the boycott, so I kept the existing values for these. Several ministers were nominated by parties but are presented as non-partisan technocrats."
   },
   {
     "iso3": "OMN",
@@ -526,13 +538,13 @@
         "note": "Due at the end of the 2023-2027 term. The IPU gives 31 October 2027 as the expected date. This will be the first election with 11 seats reserved for women."
       }
     ],
-    "synopsis": "Oman is a hereditary sultanate. Sultan Haitham bin Tariq has ruled since January 2020 and is also prime minister, chairing the Council of Ministers; separate ministers hold the foreign and finance portfolios. Crown Prince Theyazin bin Haitham has been deputy prime minister for economic affairs since January 2026. The partly elected Council of Oman advises the Sultan and has limited legislative powers, and no political parties exist. Since March 2026 the country has been caught up in the regional war involving Iran and the Strait of Hormuz crisis.",
+    "synopsis": "Oman is a hereditary sultanate ruled since January 2020 by Sultan Haitham bin Tariq, who is also prime minister; Crown Prince Theyazin bin Haitham has been deputy prime minister for economic affairs since January 2026. The partly elected Council of Oman advises the Sultan and has limited legislative powers, and political parties are not permitted. Since March 2026 the country has been caught up in the regional war involving Iran and the Strait of Hormuz crisis.",
     "policies": [
       "Economic diversification and reform under the Oman Vision 2040 plan",
       "Fiscal consolidation and new sources of revenue; with higher oil prices the budget deficit narrowed to about OMR 17 million in the first half of 2026",
       "Mediation and neutral diplomacy, including talks on reopening the Strait of Hormuz",
-      "Gradual widening of political participation, such as seats in the Shura Council reserved for women",
-      "Large state-led housing and urban projects such as Sultan Haitham City"
+      "Broadening strategic partnerships, including Sultan Haitham's state visit to China in November 2026",
+      "Gradual widening of political participation, such as seats in the Shura Council reserved for women"
     ],
     "challenges": [
       "Iranian drone and missile strikes since March 2026 on Omani ports, including Duqm and Salalah",
@@ -541,8 +553,8 @@
       "Continued dependence on oil and gas revenue",
       "Creating jobs for a young national workforce"
     ],
-    "lastVerified": "2026-11-12",
-    "reviewNote": "The total number of State Council members appointed in 2023 could not be confirmed from two sources (Asharq Al-Awsat gives 86, including 18 women). No official figure for the budget balance after the first half of 2026 was found. The exact date of the 2027 Shura Council election has not been officially set."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Verification was very limited because the search tool hit its usage limit after one query. That query confirmed that Haitham bin Tariq is still the reigning Sultan: Arab News reported his state visit to China in early November 2026. No other fact could be checked again, so the remaining values are kept from the 2026-11-12 record. These include the Crown Prince's role, the Shura and State Council details, the dates and candidate count for the municipal elections, the fiscal figures and the Iran/Hormuz situation. Earlier open points also remain. The total number of State Council members appointed in 2023 is still unconfirmed (Asharq Al-Awsat gives 86, including 18 women). No official figure was found for the budget balance after the first half of 2026. The exact date of the 2027 Shura Council election has not been officially set. The synopsis was cut to three sentences, and the housing-projects policy was replaced with the China partnership item to keep five policies. The record should be checked again fully before the municipal vote on 27 December 2026."
   },
   {
     "iso3": "PSE",
@@ -564,6 +576,7 @@
       "headOfGovernment": {
         "name": "Mohammad Mustafa",
         "title": "Prime Minister",
+        "party": "Independent",
         "since": "2024-03-31"
       },
       "governingParties": [
@@ -574,7 +587,7 @@
       {
         "name": "Palestinian Legislative Council",
         "control": "Not functioning: it has not met since 2007 and was ordered dissolved by the Supreme Constitutional Court in 2018. The president governs by decree.",
-        "detail": "Last elected in 2006 (132 seats): Hamas's Change and Reform list 74, Fatah 45, others 13. The election due in November 2026 was postponed to 11 September 2027."
+        "detail": "Last elected in January 2006 (132 seats): Hamas's Change and Reform list 74, Fatah 45, others 13. The election set for 28 November 2026 was postponed by decree to 11 September 2027. On 29 November 2026 the PA said it could bring the vote forward to the first half of 2027 if conditions allow."
       }
     ],
     "judiciary": "The top courts are the Supreme Constitutional Court and the High Court under the High Judicial Council. The Constitutional Court's 2018 ruling to dissolve the Legislative Council, and presidential decrees reorganising the judiciary, have drawn criticism that the courts are not independent of the presidency.",
@@ -583,31 +596,31 @@
         "name": "Local elections",
         "date": "2026-04-25",
         "status": "held",
-        "note": "First local elections to include part of Gaza since 2006: 183 councils in the West Bank plus Deir al-Balah. Turnout was 56% in the West Bank and 23% in Deir al-Balah. Fatah said it won most councils, including Jenin. Most other PLO groups did not take part."
+        "note": "First local elections to include part of Gaza since 2006: councils in the West Bank plus Deir al-Balah. Turnout was about 53.5% overall: 56% in the West Bank and 23% in Gaza. Fatah said it won most councils, including Jenin. Most other PLO groups did not take part."
       },
       {
         "name": "Presidential and Legislative Council elections",
         "date": "2027-09-11",
         "status": "upcoming",
-        "note": "A decree of 10 October 2026 postponed the Legislative Council vote set for 28 November 2026 and combined it with the presidential election, which had been expected in early 2027. Abbas blamed Israeli obstacles. Israel's foreign minister accused him of evading elections."
+        "note": "A decree in October 2026 postponed the Legislative Council vote set for 28 November 2026 to 11 September 2027 and combined it with the presidential election, which had been expected in early 2027. The PLO Executive Committee said conditions in East Jerusalem, the West Bank and Gaza did not allow a vote. On 28 November 2026 the foreign ministers of Australia, Belgium, Britain, Canada, France, Luxembourg, Norway and Poland called for both votes in the first quarter of 2027. The next day the PA foreign ministry said it was ready to hold them in the first half of 2027 if Israel gives election officials access to East Jerusalem and Gaza."
       }
     ],
-    "synopsis": "The State of Palestine is governed in the West Bank by the Ramallah-based Palestinian Authority, led by President Mahmoud Abbas, who has ruled by decree since his term was due to end in 2009, with Mohammad Mustafa as prime minister. Gaza is under a separate interim arrangement set by the US-backed peace plan and UN Security Council Resolution 2803, with a technocratic National Committee for the Administration of Gaza under Ali Shaath, while Hamas and Israeli forces still control parts of the Strip. Abbas named 2026 a year of elections, but the national votes have been pushed back to September 2027.",
+    "synopsis": "The State of Palestine is governed in the West Bank by the Ramallah-based Palestinian Authority, led by President Mahmoud Abbas, who has ruled by decree since his term was due to end in 2009, with Mohammad Mustafa as prime minister. Gaza is under a separate interim arrangement set by the US-backed peace plan and UN Security Council Resolution 2803, with a technocratic National Committee for the Administration of Gaza under Ali Shaath, while Hamas and Israeli forces still control parts of the Strip. Abbas named 2026 a year of elections, but the national votes were pushed back to September 2027, and under Western pressure the PA has offered to bring them forward to the first half of 2027.",
     "policies": [
       "Seeking international recognition of Palestinian statehood and an end to Israeli occupation",
-      "Reforms tied to the Gaza peace plan, including renewing Fatah's leadership at its eighth conference in May 2026",
-      "Staged elections: local councils in April 2026, then joint presidential and legislative elections set for September 2027",
+      "Reforms tied to the Gaza peace plan, including Fatah's eighth conference in May 2026, which re-elected Abbas as Fatah chairman and elected a new Central Committee",
+      "Holding presidential and legislative elections together, set for 11 September 2027, possibly earlier in 2027 if Israel allows voting in East Jerusalem and Gaza",
       "Pressing for a role for the Palestinian Authority in governing and rebuilding Gaza, and opposing displacement of its population"
     ],
     "challenges": [
       "Humanitarian crisis and reconstruction in Gaza, with disputes over Hamas disarmament holding up the peace plan",
       "Divided authority: Hamas, the Gaza administration committee and Israeli forces each control parts of Gaza, separate from the PA",
       "Israel withholding tax revenues, causing a fiscal crisis for the Palestinian Authority",
-      "No elected legislature since 2007, long-delayed national elections and questions over who will succeed Abbas, who was born in 1935",
+      "No elected legislature since 2007, international pressure over the delayed national elections, and an open succession contest for Abbas, who was born in 1935",
       "Israeli military raids and settler violence in the West Bank"
     ],
-    "lastVerified": "2026-11-12",
-    "reviewNote": "In flux: control of Gaza is contested between Hamas, Israeli forces and the internationally backed interim administration committee, and the national elections were postponed in October 2026 to 2027. Not confirmed: whether the PNC elections set for 1 November 2026 were held or postponed (a June 2026 report said the presidential election would be early 2027), so they are not listed. Also not confirmed: whether the Mustafa cabinet changed in 2026. The 2006 seat counts and the details on the judiciary come from background knowledge, not from searches made for this record."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Status kept as in-flux: control of Gaza is still divided under the interim Resolution 2803 arrangement, and the timing of the national elections is unsettled after the October 2026 postponement and the PA's 29 November offer to hold them earlier. Confirmed: Abbas and Mustafa are still in office, and Mustafa is listed as an independent. Confirmed: the postponement to 11 September 2027, the eight-country statement of 28 November, the PA response of 29 November, the Fatah conference results and the local election turnout. Not confirmed, because the search limit was reached: whether the PNC elections set for 1 November 2026 were held, so they are still not listed. Also not confirmed: how much of Gaza Hamas still controls now; Hamas said in July 2026 that it had dissolved its Gaza emergency committee so the administration committee could take over. Also not confirmed: the current state of the tax-revenue dispute, and the exact date of the October decree. The 2006 seat counts and the details on the judiciary come from background knowledge."
   },
   {
     "iso3": "QAT",
@@ -636,7 +649,7 @@
       {
         "name": "Shura Council (Majlis al-Shura)",
         "control": "All members are appointed by the Emir by Amiri decree. There are no political parties.",
-        "detail": "Under the 2024 constitutional amendments the council must have at least 45 members, all appointed. Amiri Decision No. 42 of 2025 appointed 49 members for the second legislative term, which began on 2025-10-21. Speaker: Hassan bin Abdullah Al Ghanim. The only Shura Council election, in October 2021, filled 30 of the 45 seats, and future elections were abolished in 2024."
+        "detail": "Under the 2024 constitutional amendments the council must have at least 45 members, all appointed. Amiri Decision No. 42 of 2025 appointed 49 members for the second legislative term, which began on 2025-10-21. Decree No. 58 of 2026 called the council to its second ordinary session of that term (the 55th annual session), which opened in October 2026. Speaker: Hassan bin Abdullah Al Ghanim. The only Shura Council election, in October 2021, filled 30 of the 45 seats, and future elections were abolished in 2024."
       }
     ],
     "judiciary": "The Court of Cassation is the highest court in the ordinary court system, and the Supreme Constitutional Court rules on whether laws are constitutional. Both work under the Supreme Judiciary Council. Judges are appointed by Amiri decree, and no open conflict between the courts and the Emir has been reported.",
@@ -648,22 +661,23 @@
         "note": "Voters approved the constitutional amendments with 90.6% of valid votes. The amendments abolished elections to the Shura Council and made all its members appointed by the Emir, who ratified them on 2024-11-06. No national election is scheduled or required by law. Citizens still vote only in elections to the advisory Central Municipal Council, last held on 2023-06-23."
       }
     ],
-    "synopsis": "Qatar is a hereditary emirate ruled by the Al Thani family, where Emir Sheikh Tamim bin Hamad Al Thani holds supreme executive and legislative authority. He governs through Prime Minister and Foreign Minister Sheikh Mohammed bin Abdulrahman Al Thani, and since the 2024 referendum the advisory Shura Council has been wholly appointed. In 2026 Qatar has been struck repeatedly by Iran during the US-Israeli war with Iran, while also serving as a main mediator between Washington and Tehran.",
+    "synopsis": "Qatar is a hereditary emirate ruled by the Al Thani family, where Emir Sheikh Tamim bin Hamad Al Thani holds supreme executive and legislative authority. He governs through Prime Minister and Foreign Minister Sheikh Mohammed bin Abdulrahman Al Thani, and since the 2024 referendum the advisory Shura Council has been wholly appointed. In 2026 Iran has struck Qatar during the US-Israeli war with Iran, and Qatar is a main mediator between Washington and Tehran; as of late November 2026 it was working to restart stalled talks on ending the war.",
     "policies": [
-      "Diplomatic mediation, including indirect US-Iran talks to end the 2026 war and earlier Israel-Hamas negotiations",
+      "Diplomatic mediation, including hosting and shuttling indirect US-Iran talks to end the 2026 war, alongside earlier Israel-Hamas negotiations",
       "Export of liquefied natural gas (LNG) through QatarEnergy and the Ras Laffan complex, and repair of facilities damaged in the war",
       "Diversifying the economy under Qatar National Vision 2030, including a plan announced in 2026 for about $38.5 billion of new infrastructure projects over five years",
       "Sovereign wealth investment abroad through the Qatar Investment Authority, whose board was reconstituted in March 2026",
       "Close security partnership with the United States, which uses the Al Udeid Air Base"
     ],
     "challenges": [
-      "Iranian missile and drone strikes on Qatari territory since 2026-02-28, including attacks on Doha and on Al Udeid Air Base",
-      "Damage to Ras Laffan that QatarEnergy says has removed about 17% of its LNG export capacity for up to five years, with force majeure declared on some contracts",
+      "Iranian missile and drone strikes on Qatari territory since 2026-02-28, including attacks on Doha and on Al Udeid Air Base, and an attack on a Qatari LNG carrier in the Gulf in early November 2026",
+      "Damage to Ras Laffan that QatarEnergy says has removed about 17% of its LNG export capacity for up to five years; force majeure on some contracts remains in effect and exports were at about half of pre-war levels in late 2026",
       "Disruption to shipping in the Strait of Hormuz and the Gulf, which carry Qatar's energy exports",
-      "Stalled US-Iran ceasefire talks in which Qatar is a lead mediator",
+      "Collapse of the mid-2026 US-Iran ceasefire and stalled talks on a deal, in which Qatar is a lead mediator",
       "Limited channels for citizens to take part in politics since Shura Council elections were abolished"
     ],
-    "lastVerified": "2026-11-12"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed on 2026-12-01: the Emir, the Prime Minister and Foreign Minister (both in office in late November 2026), the Shura Council speaker and its new session, Qatar's continuing US-Iran mediation, and the LNG force majeure. Not re-confirmed in this review and kept as before: the 17% loss of LNG export capacity for up to five years, the roughly $38.5 billion infrastructure plan, and the 49-member Shura Council size. No change to executive.leader."
   },
   {
     "iso3": "SYR",
@@ -725,8 +739,8 @@
       "Continued Israeli military activity in southwest Syria",
       "Sectarian violence since 2025 and criticism of how representative the indirect elections were"
     ],
-    "lastVerified": "2026-11-12",
-    "reviewNote": "The date of the next People's Assembly election (2029) is inferred from the 30-month term that began in July 2026. No official election date was confirmed, and the date of the next presidential election under the five-year transition was not confirmed either. The party breakdown of the assembly is not given because the sources disagree."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Partial verification only: the search tool hit its usage limit after one query. One source (a Jordan News report of al-Sharaa's September 2026 UN General Assembly speech) confirmed that Ahmed al-Sharaa is still President. In it he said the army and the country had been unified, called for Israeli withdrawal and said transitional justice was under way. All other facts are kept from the 2026-11-12 record and were not re-checked. These include the People's Assembly details and speaker, the Supreme Constitutional Court decree, the Suwayda situation, the Israel talks and the May 2026 cabinet reshuffle. The date of the next People's Assembly election (2029) is inferred from the 30-month term that began in July 2026. No official election date was confirmed, and the date of the next presidential election under the five-year transition was not confirmed either. The party breakdown of the assembly is not given because the sources disagree. Re-run the full verification when search is available."
   },
   {
     "iso3": "YEM",
@@ -755,7 +769,7 @@
       {
         "name": "House of Representatives (Majlis al-Nuwaab)",
         "control": "Split by the war: members aligned with the internationally recognised government sit under Speaker Sultan al-Barakani (General People's Congress), while a separate body meets in Houthi-held Sanaa; the General People's Congress won a majority in the last election, in 2003",
-        "detail": "No election has been held since 2003, and the term has been extended indefinitely. In September 2026 the government-aligned chamber held an expanded virtual meeting and approved the Presidential Leadership Council's request for general mobilisation against the Houthis."
+        "detail": "No election has been held since 2003, and the term has been extended indefinitely. On 28 September 2026 the government-aligned chamber approved the request by Presidential Leadership Council chairman Rashad al-Alimi to declare a general mobilisation against the Houthis."
       },
       {
         "name": "Shura Council (Majlis al-Shura)",
@@ -777,9 +791,9 @@
         "note": "Abd Rabbuh Mansur Hadi was elected as the only candidate. He handed his powers to the Presidential Leadership Council in April 2022. No national election is scheduled while the war continues."
       }
     ],
-    "synopsis": "Yemen is divided between the internationally recognised government, led by the Saudi-backed Presidential Leadership Council and based in Aden, and the Houthi movement (Ansar Allah), which has held Sanaa and much of the north since 2014 under Abdul-Malik al-Houthi and its Supreme Political Council, chaired by Mahdi al-Mashat, with Muhammad Ahmed Miftah as acting prime minister. In January 2026, after a confrontation with the Southern Transitional Council, the Presidential Leadership Council removed Aidarous al-Zubaidi and Faraj al-Bahsani from the council and appointed Shaya al-Zindani prime minister. In October 2026 it launched Operation Dawn of Yemen, an offensive backed by a Saudi-led coalition to retake Sanaa, returning the country to large-scale war.",
+    "synopsis": "Yemen is divided between the internationally recognised government, led by the Saudi-backed Presidential Leadership Council and based in Aden, and the Houthi movement (Ansar Allah), which has held Sanaa and much of the north since 2014 under Abdul-Malik al-Houthi and its Supreme Political Council, chaired by Mahdi al-Mashat, with Muhammad Ahmed Miftah as acting prime minister. In January 2026, after a confrontation with the Southern Transitional Council, the Presidential Leadership Council removed Aidarous al-Zubaidi and Faraj al-Bahsani from the council and appointed Shaya al-Zindani prime minister. On 5 October 2026 it launched Operation Dawn of Yemen, an offensive backed by a Saudi-led coalition to retake Sanaa, and heavy fighting and air strikes continued on several fronts through late November.",
     "policies": [
-      "Operation Dawn of Yemen, a military offensive launched in October 2026 to retake Sanaa and all Houthi-held territory",
+      "Operation Dawn of Yemen, a military offensive launched in October 2026 to retake Sanaa and end Houthi control of Yemen",
       "General mobilisation against the Houthis, approved by the House of Representatives in September 2026",
       "Bringing anti-Houthi forces under a single command after the removal of Southern Transitional Council leaders from the Presidential Leadership Council",
       "Restoring public services such as electricity in the interim capital, Aden",
@@ -787,12 +801,12 @@
     ],
     "challenges": [
       "Renewed full-scale war with the Houthis on several fronts, including Taiz, Lahj, al-Jawf and near the Bab al-Mandeb strait",
-      "Humanitarian crisis: UN agencies report more than 300,000 people displaced since early August 2026",
+      "Humanitarian crisis: mass displacement, and UN warnings of a worsening hunger crisis in late November 2026",
       "Houthi cross-border missile and drone strikes on Saudi Arabia and the risk of wider regional escalation involving Iran",
       "Southern separatist tensions after the 2025–2026 confrontation with the Southern Transitional Council",
       "Economic collapse, power shortages and divided state institutions"
     ],
-    "lastVerified": "2026-11-12",
-    "reviewNote": "In flux: two rival governments claim the state. The internationally recognised Presidential Leadership Council and the Houthi-led Supreme Political Council in Sanaa have been fighting a full-scale war since the government launched Operation Dawn of Yemen in October 2026. Could not confirm: the party composition of the Zindani cabinet, so governingParties is left empty, though it is a coalition of anti-Houthi factions; party affiliations for al-Alimi and al-Zindani; seat counts from the 2003 parliamentary election; and the exact dates of the 2003 parliamentary and 2012 presidential elections. Wikipedia gives conflicting start dates for Zindani: 15 January 2026, the date of his appointment decree, and 6 February 2026, when his cabinet was formed. Whether Muhammad Ahmed Miftah still serves as acting prime minister in Sanaa was not confirmed by a 2026 source."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "In flux: two rival governments claim the state. The internationally recognised Presidential Leadership Council and the Houthi-led Supreme Political Council in Sanaa have been fighting a full-scale war since the government launched Operation Dawn of Yemen on 5 October 2026, and fighting was still going on in late November 2026. Confirmed: al-Alimi is still chairman of the Presidential Leadership Council and Zindani is still prime minister, and the parliament approved general mobilisation on 28 September 2026. Could not confirm, because the search limit was reached: any change to the council's membership since January 2026; the latest UN displacement figure (the earlier 300,000-plus figure was replaced with a more general description); the party make-up of the Zindani cabinet, so governingParties is left empty, though the cabinet is a coalition of anti-Houthi factions; the party affiliations of al-Alimi and al-Zindani; seat counts from the 2003 election; and the exact dates of the 2003 and 2012 elections. Zindani's start date is uncertain: his appointment decree (No. 17 of 2026) was reported on 15–16 January 2026, and Wikipedia gives 6 February 2026, when his cabinet was formed. Wikipedia still lists Muhammad Ahmed Miftah as acting Houthi prime minister (since 30 August 2025), but no recent news source was found to confirm this."
   }
 ]

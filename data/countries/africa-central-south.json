@@ -45,25 +45,25 @@
         "name": "General election (president and National Assembly)",
         "date": "2027-08",
         "status": "upcoming",
-        "note": "Due by August 2027; the exact date has not been set. Lourenço has served two terms; the MPLA had not named its presidential candidate by November 2026. UNITA's Adalberto Costa Júnior is its candidate."
+        "note": "Due in August 2027. The Ministry of Territorial Administration expects it in the second half of August and about 16 million voters; the exact date has not been set. Lourenço cannot run again after two terms. On 13 November 2026 he said he did not yet know who the MPLA candidate would be. Later reports say he will name his choice at the party's December 2026 congress. UNITA's Adalberto Costa Júnior is its expected candidate."
       }
     ],
-    "synopsis": "Angola has been governed without a break by the MPLA since independence in 1975, and President João Lourenço has led the country since 2017. The MPLA's majority shrank sharply in the 2022 election. Lourenço is the only validated candidate for the MPLA leadership at the party's 9th congress on 9-10 December 2026, ahead of general elections due by August 2027.",
+    "synopsis": "Angola has been governed without a break by the MPLA since independence in 1975, and President João Lourenço has led the country since 2017. The MPLA's majority shrank sharply in the 2022 election. Lourenço, who cannot run again for president, is the only validated candidate for the MPLA leadership at the party's 9th congress on 9-10 December 2026, where the party's presidential candidate for the August 2027 general election is expected to emerge.",
     "policies": [
       "Diversifying the economy away from oil and attracting foreign investment, including in the Lobito transport corridor",
       "Reducing public and oil-backed external debt",
-      "Phasing out fuel subsidies; further cuts were put off after the unrest of July 2025",
+      "Gradually phasing out fuel subsidies; further price rises were put off after the unrest of July 2025",
       "An anti-corruption drive launched after Lourenço took office in 2017"
     ],
     "challenges": [
       "Heavy reliance on oil and a large debt-service burden",
-      "Rising fuel subsidy costs, projected at up to 3.8 trillion kwanzas in 2026, about twice the budgeted amount",
+      "Rising fuel subsidy costs, which the finance minister expects to reach about 2.48% of GDP in 2026, against 0.9% in the budget",
       "Social discontent over living costs, seen in the deadly fuel-price protests of July 2025",
       "Local elections required by the constitution still not held",
-      "Succession within the MPLA and a closely fought 2027 election with UNITA"
+      "Choosing Lourenço's successor as MPLA presidential candidate and a closely fought 2027 election with UNITA"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "The exact date of the 2027 general election has not been set. Lourenço's status as the only admitted candidate for the MPLA leadership at the December 2026 congress is reported mainly by Angolan outlets and APA News; the outcome of the congress is pending."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Search limits meant these could not be rechecked in this review, so the existing values are kept: Laurinda Prazeres and Norberto Sodré João as heads of the Constitutional and Supreme Courts, Adalberto Costa Júnior as UNITA's 2027 candidate, and whether local elections have now been scheduled. The exact date of the 2027 general election has not been set. The MPLA congress (9-10 December 2026) has not yet taken place. A late-November 2026 report (Jornal Económico) says Lourenço has chosen a successor as presidential candidate and will name him or her at the congress; this is not yet confirmed. The fuel-subsidy figure of up to 3.8 trillion kwanzas could not be confirmed and has been replaced with the finance minister's September 2026 estimate of 2.48% of GDP."
   },
   {
     "iso3": "CMR",
@@ -125,7 +125,7 @@
         "note": "Next presidential election due by law at the end of the seven-year term."
       }
     ],
-    "synopsis": "Paul Biya, 93, has ruled Cameroon since 1982 and began an eighth term in November 2025 after a disputed election. His RDPC dominates both chambers of parliament. A constitutional amendment in April 2026 brought back an appointed vice-presidency for succession, but the post was still vacant in November 2026. No new government has been named since the election, and Biya's long absences abroad have raised questions about who exercises power day to day.",
+    "synopsis": "Paul Biya, 93, has ruled Cameroon since 1982 and began an eighth term in November 2025 after a disputed election. His RDPC dominates both chambers of parliament. A constitutional amendment in April 2026 brought back an appointed vice-presidency for succession, but by mid-November 2026 no vice-president or new government had been named, and Biya's long absences abroad have raised questions about who exercises power day to day.",
     "policies": [
       "Constitutional amendment of April 2026 restoring a vice-president appointed by the president, who would take over if the presidency falls vacant",
       "Legislative and municipal elections postponed twice and now set for 7 February 2027",
@@ -139,8 +139,8 @@
       "Repeated extension of elected bodies' terms because of election delays",
       "Questions over press freedom and the independence of the courts"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Joseph Dion Ngute is still listed as Prime Minister on the Prime Minister's office website, and no new government had been named by 12 November 2026; a February 2026 report of an announced dissolution of the government could not be verified. Not confirmed: the National Assembly's current party strengths after changes since 2020, whether allied parties such as the UNDP still have ministers in government, and the full 2025 presidential vote shares."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed to about 12 November 2026: the legislative and municipal elections are set for 7 February 2027 (APA News, allAfrica, Voice of Nigeria). As of 10 November no new government or vice-president had been named, and Joseph Dion Ngute's government continued in office (Al Jazeera). An April 2026 report that Biya named his son Franck vice-president was found to be false by Africa Check. Search limits meant nothing from 13 November to 1 December 2026 could be checked, so a new appointment in that period may be missing. Still not confirmed: the National Assembly's current party strengths after changes since 2020, whether allied parties such as the UNDP still have ministers in government, and the full 2025 presidential vote shares."
   },
   {
     "iso3": "CAF",
@@ -173,7 +173,7 @@
       {
         "name": "National Assembly",
         "control": "United Hearts Movement (MCU), President Touadéra's party, and its allies",
-        "detail": "144 seats, elected in two rounds (28 December 2025 and 26 April 2026). 90 deputies were declared elected in the first round, including 50 from the MCU in the provisional results. The second round filled 48 of the 54 remaining seats. Speaker: Simplice Mathieu Sarandji, re-elected 7 May 2026."
+        "detail": "144 seats, elected in two rounds (28 December 2025 and 26 April 2026). 90 deputies were declared elected in the first round, including 50 from the MCU in the provisional results. The second round filled 48 of the 54 remaining seats. Speaker: Simplice Mathieu Sarandji, re-elected 7 May 2026. On 23 November 2026 the Assembly adopted a 2026-2030 military programming law."
       }
     ],
     "judiciary": "The Constitutional Council rules on constitutional questions and confirms election results; it validated Touadéra's 2025 re-election and turned down the opposition's challenges. The Court of Cassation and the Council of State are the top ordinary and administrative courts, and a Special Criminal Court in Bangui with national and international judges tries serious crimes from the armed conflicts.",
@@ -182,7 +182,7 @@
         "name": "General election (presidential, legislative first round, local)",
         "date": "2025-12-28",
         "status": "held",
-        "note": "The Constitutional Council confirmed Touadéra's third term with 77.90% on 19 January 2026; in the final count Anicet-Georges Dologuélé had 13.50% and Henri-Marie Dondra 2.97%. Turnout was about 52% according to the National Elections Authority. The opposition alleged fraud. The MCU led the legislative first round."
+        "note": "The Constitutional Council confirmed Touadéra's third term with 77.90% on 19 January 2026; in the final count Anicet-Georges Dologuélé had 13.50% and Henri-Marie Dondra 2.97%. Turnout was about 52% according to the National Elections Authority. The opposition alleged fraud. The MCU led the legislative first round; final first-round legislative results were proclaimed on 27 February 2026 (90 seats filled, 8 constituencies annulled)."
       },
       {
         "name": "Legislative election, second round",
@@ -197,10 +197,10 @@
         "note": "Due by law at the end of the seven-year terms; no date set."
       }
     ],
-    "synopsis": "President Faustin-Archange Touadéra, in power since 2016, began a third term on 30 March 2026. A 2023 referendum had removed the two-term limit and extended the mandate to seven years. His United Hearts Movement dominates the new National Assembly, and he reappointed Félix Moloua as prime minister in May 2026. The UN peacekeeping mission MINUSCA was renewed on 12 November 2026 until 15 November 2027.",
+    "synopsis": "President Faustin-Archange Touadéra, in power since 2016, began a third term on 30 March 2026 after a 2023 referendum removed the two-term limit and extended the mandate to seven years. His United Hearts Movement dominates the new National Assembly, and he reappointed Félix Moloua as prime minister in May 2026, who formed his third government that month. The UN peacekeeping mission MINUSCA was renewed on 12 November 2026 until 15 November 2027 with a reduced troop ceiling.",
     "policies": [
       "Restoring state authority and security through peace deals with armed groups and the reintegration of their fighters",
-      "Security partnership with Russia alongside the UN peacekeeping mission MINUSCA",
+      "Security partnership with Russia alongside the UN peacekeeping mission MINUSCA, and a 2026-2030 military programming law to build up the national army",
       "Opening up the mining sector and seeking investment and support from donors",
       "Rolling out the 2023 constitution and its new institutions after the 2025-2026 election cycle"
     ],
@@ -208,11 +208,11 @@
       "Armed groups remain active in parts of the country, and civilians are attacked and displaced",
       "Widespread poverty and dependence on humanitarian aid",
       "Opposition rejection of the 2023 constitution and the disputed 2025 election results",
-      "Weak public finances, including salary arrears that delayed the release of election results",
-      "Political tension and protests in Bangui"
+      "Weak public finances and a planned drawdown of MINUSCA troops",
+      "Political tension, protests in Bangui and threats against journalists, which led to a nationwide media blackout on 25 November 2026"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Final party seat counts in the 144-seat National Assembly were not confirmed. The MCU won 50 seats in the first-round provisional results, and the second-round results were published without party affiliation. Whether the six seats still vacant after the second round have been filled was not confirmed."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Final party seat counts in the 144-seat National Assembly were not confirmed from official sources. The MCU won 50 seats in the first-round provisional results, and the ANE published the second-round results without party affiliation. French Wikipedia lists 61 MCU deputies, but this was not independently confirmed. It was also not confirmed whether the six seats still vacant after the second round have been filled."
   },
   {
     "iso3": "TCD",
@@ -252,7 +252,7 @@
         "detail": "69 seats, first filled in 2025 under the 2023 constitution. In the indirect election of 25 February 2025 the MPS won 43 of the 46 elected seats, RNDT-Le Réveil 2 and the URD 1; the president appointed the other 23 senators in March 2025."
       }
     ],
-    "judiciary": "The Supreme Court is the highest court for ordinary matters and the Constitutional Council rules on constitutional questions and election disputes. Critics say the courts lack independence from the executive; in May 2026 the Supreme Court rejected opposition leader Succès Masra's appeal against his 20-year sentence, and the president pardoned him in August 2026.",
+    "judiciary": "The Supreme Court is the highest court for ordinary matters and the Constitutional Council rules on constitutional questions and election disputes. Critics say the courts lack independence from the executive; in May 2026 the Supreme Court rejected opposition leader Succès Masra's appeal against his 20-year sentence, and the president pardoned him and eight other political figures on 14 August 2026.",
     "elections": [
       {
         "name": "Presidential election",
@@ -279,23 +279,23 @@
         "note": "Due by law; the 2025 constitutional revision lengthened deputies' term to six years."
       }
     ],
-    "synopsis": "Mahamat Idriss Déby Itno took power at the head of a military council after his father, Idriss Déby, was killed in April 2021, and was elected president in May 2024. His Patriotic Salvation Movement dominates both chambers of parliament, and a 2025 constitutional revision made the presidential term seven years and removed term limits. Prime Minister Allah-Maye Halina leads a government that was reshuffled in April 2026 and includes some opposition figures.",
+    "synopsis": "Mahamat Idriss Déby Itno took power at the head of a military council after his father, Idriss Déby, was killed in April 2021, and was elected president in May 2024. His Patriotic Salvation Movement dominates both chambers of parliament, and a 2025 constitutional revision made the presidential term seven years and removed term limits. Prime Minister Allah-Maye Halina leads a government that was reshuffled in April 2026 to include some opposition figures; he presented a mid-term review of its work to parliament in November 2026.",
     "policies": [
       "Constitutional revision giving a seven-year presidential term with no limit on renewals",
       "Diversifying security partnerships after ending the defence cooperation agreement with France in 2024",
-      "Hosting large numbers of refugees from the war in Sudan",
-      "Developing mining and hydrocarbons in line with the government's Vision 2030 programme",
+      "Hosting large numbers of refugees from the war in Sudan, with the Adré crossing open for aid deliveries until the end of 2026",
+      "National development plan 'Tchad Connexion 2030' (about $25.1 billion; about $5.8 billion secured by November 2026), including roads, mining and hydrocarbons",
       "Opening the government to opposition figures, including in the April 2026 reshuffle"
     ],
     "challenges": [
-      "Spillover from Sudan's civil war, including deadly border clashes and the closure of the eastern border in February 2026",
+      "Spillover from Sudan's civil war, including the closure of the eastern border in February 2026 and deadly strikes on the border town of Tiné in March and August 2026",
       "Large refugee population and severe humanitarian needs",
       "Opposition and rights groups criticise the jailing of opposition leaders, including Succès Masra, who was pardoned in August 2026",
       "Armed groups and local clashes, including disputes over gold mining in Tibesti",
-      "Widespread poverty and dependence on oil revenue"
+      "Widespread poverty, dependence on oil revenue and large funding gaps for development plans"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Unconfirmed: the National Assembly seat counts of parties other than the MPS; the party make-up of the 23 appointed senators; whether the six-year term for deputies set by the October 2025 revision applies to the Assembly elected in 2024, which would put the next parliamentary election in 2030; Prime Minister Halina's party membership."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed on 2026-12-01: Halina is still prime minister, the April 2026 reshuffle, Masra's pardon on 14 August 2026, the February 2026 border closure and the 2026 strikes on Tiné. Still unconfirmed because of the search limit: National Assembly seat counts of parties other than the MPS; the party make-up of the 23 appointed senators; whether the six-year term for deputies set by the October 2025 revision applies to the Assembly elected in 2024, which would put the next parliamentary election in 2030; Prime Minister Halina's party membership."
   },
   {
     "iso3": "COG",
@@ -328,7 +328,7 @@
       {
         "name": "National Assembly",
         "control": "Congolese Party of Labour (PCT) and allies",
-        "detail": "151 seats (July 2022 election): PCT 111, UPADS 7, UDH-YUKI 7, the rest allied parties, other parties and independents"
+        "detail": "151 seats (July 2022 election, results validated by the Constitutional Court): PCT 111, UPADS 7, UDH-YUKI 7, the rest allied parties, other parties and independents"
       },
       {
         "name": "Senate",
@@ -348,10 +348,10 @@
         "name": "National Assembly and local elections",
         "date": "2027",
         "status": "upcoming",
-        "note": "Electoral officials began preparing for the 2027 legislative and local elections on 4 September 2026. No date has been set."
+        "note": "Electoral officials began preparing for the 2027 legislative and local elections on 4 September 2026. No date had been set as of 1 December 2026."
       }
     ],
-    "synopsis": "Denis Sassou Nguesso has led the Republic of the Congo since 1997, and earlier from 1979 to 1992. He was re-elected for a fifth consecutive term in March 2026 and sworn in on 16 April 2026. He reappointed Anatole Collinet Makosso as prime minister on 23 April 2026, and a 41-member government was named the next day. The ruling Congolese Party of Labour has large majorities in both chambers of parliament.",
+    "synopsis": "Denis Sassou Nguesso has led the Republic of the Congo since 1997, and earlier from 1979 to 1992, and was re-elected for a fifth consecutive term in March 2026 before being sworn in on 16 April 2026. He reappointed Anatole Collinet Makosso as prime minister on 23 April 2026, and a 41-member government was named the next day. The ruling Congolese Party of Labour has large majorities in both chambers of parliament.",
     "policies": [
       "Diversifying an oil-dependent economy and speeding up the national development agenda",
       "Managing public debt and stabilising public finances",
@@ -364,8 +364,8 @@
       "Questions about the succession of a long-serving octogenarian president",
       "Poverty, unemployment and unreliable basic services such as electricity and water"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "The PCT's 111 National Assembly seats are the figure the Interior Ministry announced in August 2022; a consolidated final count from the Constitutional Court was not found, and the seats of allied parties are not listed."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: the PCT's 111 of 151 National Assembly seats, validated by the Constitutional Court in 2022; the leadership; the 41-member government; Makosso still in office in November 2026; the March 2026 presidential result. Not rechecked in this pass and kept as they were: the UPADS and UDH-YUKI seat counts, the 2023 Senate figures, the 4 September 2026 start of election preparations, and Auguste Iloki as Constitutional Court president."
   },
   {
     "iso3": "COD",
@@ -404,7 +404,7 @@
       {
         "name": "Senate",
         "control": "Sacred Union of the Nation (pro-Tshisekedi coalition)",
-        "detail": "Senators are elected indirectly by the provincial assemblies. President of the Senate: Jean-Michel Sama Lukonde, since 2024."
+        "detail": "Senators are elected indirectly by the provincial assemblies. President of the Senate: Jean-Michel Sama Lukonde, since 12 August 2024."
       }
     ],
     "judiciary": "The Constitutional Court, the Court of Cassation and the Council of State are the highest courts. On 28 July 2026 the Constitutional Court ruled that the law on organising a referendum was constitutional, with reservations on a number of its articles. The opposition says the law is meant to open the way for a third presidential term.",
@@ -419,25 +419,25 @@
         "name": "General election (presidential and legislative)",
         "date": "2028",
         "status": "upcoming",
-        "note": "Due in late 2028, at the end of Tshisekedi's second term. In May 2026 Tshisekedi said the elections might not go ahead on schedule if the conflict in the east continues. He signed a referendum law on 9 November 2026, announced on state television the next day, that would allow constitutional changes to be put to a vote, but no referendum date has been announced."
+        "note": "Due in late 2028, at the end of Tshisekedi's second term. In May 2026 Tshisekedi said the elections might not go ahead on schedule if the conflict in the east continues. On 9 November 2026 he promulgated Law No. 26/045 on organising referendums, which was then announced on state television. The law sets out how a new constitution could be drafted and put to a vote and how existing provisions could be changed. No referendum date has been announced."
       }
     ],
     "synopsis": "Félix Tshisekedi has been president since January 2019 and was re-elected in December 2023. He governs with Prime Minister Judith Suminwa Tuluka and the Sacred Union coalition, which holds a large majority in both chambers of parliament. Politics is shaped by the conflict with the AFC/M23 rebels in the east, whom the UN and Kinshasa say Rwanda backs (Rwanda denies it), a major Ebola outbreak, and a contested plan to change the constitution by referendum.",
     "policies": [
-      "Peace talks with Rwanda (Washington agreement, June 2025) and with AFC/M23 under the Qatar-mediated Doha framework, including a roadmap agreed in August 2026",
-      "A referendum law signed in November 2026 so that constitutional changes can be put to a public vote",
+      "Peace talks with Rwanda (Washington agreement, June 2025) and with AFC/M23 under the Qatar-mediated Doha Framework signed in November 2025, including a roadmap for negotiations agreed in August 2026",
+      "A referendum law promulgated in November 2026 so that constitutional changes can be put to a public vote",
       "An offer of national dialogue, which the main opposition parties have rejected",
       "Pressing for responsible sourcing of minerals and against the trade in conflict minerals"
     ],
     "challenges": [
       "Fighting in North and South Kivu, where parts of the territory are held by AFC/M23",
-      "The Bundibugyo-virus Ebola outbreak declared in May 2026, with more than 9,500 confirmed cases by October 2026",
-      "Opposition protests and accusations that the referendum is aimed at a third term for Tshisekedi",
+      "The Bundibugyo-virus Ebola outbreak declared in May 2026, with more than 12,000 confirmed cases and about 6,000 deaths by late November 2026",
+      "Opposition protests and accusations that the referendum is aimed at a third term for Tshisekedi, who denies seeking one but has said he would accept one if the people wanted it",
       "Uncertainty over whether the 2028 elections will be held on time",
       "Mass displacement and a large humanitarian crisis in the east"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "The signing of the referendum law on 9 November 2026 is reported by Reuters; no official text or second independent report was found. The Senate's current party breakdown was not confirmed."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "The referendum law is now confirmed by a second source: APA News reports that Law No. 26/045 was promulgated on 9 November 2026. Reports differ on when it was read on state television (Reuters says 10 November, APA says 11 November). The Senate's current party breakdown was still not confirmed. A search limit stopped checks for developments after mid-November, such as a referendum date, a cabinet reshuffle or changes in the fighting, so those parts are unchanged from the previous record."
   },
   {
     "iso3": "GNQ",
@@ -484,22 +484,22 @@
         "name": "General election (presidential, Chamber of Deputies, Senate and municipal)",
         "date": "2022-11-20",
         "status": "held",
-        "note": "President Obiang was officially re-elected to a sixth term. The PDGE and its allies won all 100 Chamber seats, all 55 elected Senate seats and all municipal council seats. Opposition parties and observers disputed the fairness of the vote."
+        "note": "President Obiang was officially re-elected to a sixth term with about 97% of the vote. The PDGE and its allies won all 100 Chamber seats, all 55 elected Senate seats and all municipal council seats. Opposition parties and observers disputed the fairness of the vote."
       },
       {
         "name": "Parliamentary election (Chamber of Deputies and Senate)",
         "date": "2027",
         "status": "upcoming",
-        "note": "Due by law at the end of the five-year term; no date has been announced."
+        "note": "Due in 2027 under the five-year term that applied when parliament was elected in 2022; no date has been announced. A constitutional reform reported in mid-2025 sets seven-year terms for deputies and senators, in line with the president's, and holds general elections together. That may move this vote to 2029 with the presidential election."
       },
       {
         "name": "Presidential election",
         "date": "2029",
         "status": "upcoming",
-        "note": "Due by law at the end of the seven-year presidential term."
+        "note": "Due by law at the end of the seven-year presidential term that began in 2022."
       }
     ],
-    "synopsis": "President Teodoro Obiang Nguema Mbasogo has ruled Equatorial Guinea since 1979, making him the world's longest-serving president, and his PDGE holds every elected seat in parliament. In June 2026 the government resigned after missing performance targets; Obiang reappointed Prime Minister Manuel Osa Nsue Nsua, and a new cabinet was sworn in on 24 June. Vice President Teodoro Nguema Obiang Mangue, the president's son, is widely seen as his likely successor.",
+    "synopsis": "President Teodoro Obiang Nguema Mbasogo has ruled Equatorial Guinea since 1979, making him the world's longest-serving president, and his PDGE holds every elected seat in parliament. On 16 June 2026 the whole government resigned after missing performance targets; on 20 June Obiang reappointed Prime Minister Manuel Osa Nsue Nsua, who was sworn in on 22 June and now leads a new cabinet. Vice President Teodoro Nguema Obiang Mangue, the president's son, is widely seen as his likely successor.",
     "policies": [
       "Moving the capital from Malabo to Ciudad de la Paz on the mainland, announced in January 2026",
       "Diversifying an oil- and gas-dependent economy under a structural reform agenda",
@@ -507,12 +507,13 @@
       "Pressing territorial claims after the International Court of Justice's 2025 ruling on Mbanie and nearby islands, which Gabon has occupied"
     ],
     "challenges": [
-      "Falling oil and gas output and the economy's heavy dependence on hydrocarbons",
+      "Falling oil and gas output and the economy's heavy dependence on hydrocarbons; the World Bank estimates the economy shrank by 5.8% in 2025",
       "Corruption allegations and international legal cases, including arbitration claims against the state",
       "Human rights concerns, including restrictions on the opposition and the press",
       "Uncertainty over who will succeed the long-serving president"
     ],
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Checked on 2026-12-01: Obiang is still president, and Teodoro Nguema Obiang Mangue is still vice president (he made an official visit to Singapore on 17 November 2026). Osa Nsue Nsua is still prime minister: the government resigned on 16 June 2026, he was reappointed on 20 June and sworn in on 22 June. His 'since' date stays 2024-08-17, the start of his continuous time in office. I could not confirm that the full cabinet was sworn in on 24 June, so the synopsis no longer gives that date. I also could not confirm whether the reported 2025 constitutional reform giving parliament seven-year terms covers the parliament elected in 2022. Until that is clear, the 2027 parliamentary election is kept, with a note that it may move to 2029. The seat counts, the judiciary description and the policy items other than the economic data were not independently checked again this cycle and are unchanged."
   },
   {
     "iso3": "GAB",
@@ -533,7 +534,7 @@
       },
       "headOfGovernment": {
         "name": "Brice Clotaire Oligui Nguema",
-        "title": "President of the Republic (head of government); Hermann Immongault coordinates the government as Vice-President of the Government since 2026-01-01",
+        "title": "President of the Republic (head of government); Hermann Immongault coordinates the government as Vice-President of the Government since 2026-01-01 and stayed in the post after the 11 October 2026 reshuffle",
         "party": "Democratic Union of Builders (UDB)",
         "since": "2025-05-03"
       },
@@ -586,11 +587,11 @@
         "note": "Due by law at the end of the seven-year term"
       }
     ],
-    "synopsis": "Gabon returned to constitutional rule after the military coup of August 2023 that ended the Bongo family's long rule. Coup leader Brice Clotaire Oligui Nguema won the April 2025 presidential election under a new presidential constitution, which abolished the post of prime minister. His party, the Democratic Union of Builders (UDB), won large majorities in both chambers of parliament in late 2025.",
+    "synopsis": "Gabon returned to constitutional rule after the military coup of August 2023 that ended the Bongo family's long rule. Coup leader Brice Clotaire Oligui Nguema won the April 2025 presidential election under a new presidential constitution, which abolished the post of prime minister. His party, the Democratic Union of Builders (UDB), won large majorities in both chambers of parliament in late 2025, and he reshuffled the government in October 2026.",
     "policies": [
       "Infrastructure and housing programmes, including the presidential housing scheme \"Un Gabonais, un toit\"",
       "Attracting foreign investment, including from China, for infrastructure and local processing of raw materials",
-      "Economic diversification away from oil and towards job creation",
+      "Economic diversification away from oil, industrial redeployment and job creation under the 2026-2030 development plan",
       "Consolidating the institutions of the Fifth Republic after the transition"
     ],
     "challenges": [
@@ -599,8 +600,8 @@
       "Opposition criticism of authoritarian drift and judicial independence, and low voter turnout",
       "Social unrest, including teacher strikes"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Not confirmed: whether parties other than the UDB hold posts in the government reshuffled on 11 October 2026; the allocation of the few National Assembly seats that were still pending when the final results were proclaimed. The years of the next elections come from the length of the terms, not from announced dates."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Partly verified: the search tool hit its usage limit after the first search. Confirmed: on 11 October 2026 President Oligui Nguema reshuffled the government; Hermann Immongault stayed on as Vice-President of the Government; the government grew from 30 to 32 members; and Thierry Minko kept the Economy and Finance ministry. Not checked this cycle, so existing values were kept: the officeholders in the legislature, judiciary and vice-presidency; seat counts; and whether anything happened politically between mid-November and 1 December 2026. Still not confirmed: whether parties other than the UDB hold posts in the reshuffled government, and how the few National Assembly seats still pending at the final results were allocated. The years of the next elections come from the length of the terms, not from announced dates."
   },
   {
     "iso3": "STP",
@@ -633,50 +634,51 @@
       {
         "name": "National Assembly",
         "control": "No single-party majority; ADI (23) and the MCI-PS/PUN coalition (6) together hold 29 of 55 seats under a parliamentary support agreement, with MCI-PS/PUN staying outside the government",
-        "detail": "September 2026 election, final results confirmed by the Constitutional Court: MLSTP 24, ADI 23, MCI-PS/PUN 6, Basta Movement 2 (55 seats; 28 needed for a majority). The new legislature opened on 10 November 2026 and unanimously elected Nilda Borges da Mata, ADI's nominee and a former environment minister, as Speaker."
+        "detail": "September 2026 election, final results confirmed by the Constitutional Court: MLSTP 24, ADI 23, MCI-PS/PUN 6, Basta Movement 2 (55 seats; 28 needed for a majority). The new legislature opened on 10 November 2026 and unanimously elected Nilda Borges da Mata, ADI's nominee and a former environment minister, as Speaker. Under the constitution the government's programme must go before the Assembly within 30 days of the prime minister's appointment."
       }
     ],
-    "judiciary": "The Constitutional Court, presided over by Artur Vera Cruz, certifies national election results and in 2026 confirmed both the presidential and legislative outcomes and recognised Américo Ramos as ADI leader amid that party's internal split; the Supreme Court of Justice heads the ordinary courts.",
+    "judiciary": "The Constitutional Court, presided over by Artur Vera Cruz, certifies national election results. In 2026 it confirmed both the presidential and legislative results and recognised Américo Ramos as ADI leader during the party's internal split. In November 2026 a group of MLSTP deputies asked the court to annul Ramos's re-appointment as prime minister, and that petition is pending. The Supreme Court of Justice heads the ordinary courts.",
     "elections": [
       {
         "name": "Presidential election",
         "date": "2026-07-19",
         "status": "held",
-        "note": "Incumbent Carlos Vila Nova, running as an independent backed by MLSTP, won in the first round with 55.88% against ADI's Nito Abreu (41.46%), per the Constitutional Court's final count; turnout was a record low. He began his second five-year term on 3 September 2026."
+        "note": "Incumbent Carlos Vila Nova, running as an independent backed by MLSTP, won in the first round with 55.88% against ADI's Nito Abreu (41.46%), according to the Constitutional Court's final count. Turnout was a record low. He began his second five-year term on 3 September 2026."
       },
       {
         "name": "National Assembly election",
         "date": "2026-09-27",
         "status": "held",
-        "note": "MLSTP placed first with 24 of 55 seats, ADI took 23, MCI-PS/PUN 6 and the Basta Movement 2; abstention was a record 62.92%. ADI then reached a support deal with MCI-PS/PUN for a 29-seat majority."
+        "note": "MLSTP placed first with 24 of 55 seats, ADI took 23, MCI-PS/PUN 6 and the Basta Movement 2. Abstention was a record 62.92%. ADI then reached a support deal with MCI-PS/PUN for a 29-seat majority."
       },
       {
         "name": "National Assembly election",
         "date": "2030",
         "status": "upcoming",
-        "note": "Next due by law at the end of the four-year legislature; no date set."
+        "note": "Due by law at the end of the four-year legislature; no date set."
       },
       {
         "name": "Presidential election",
         "date": "2031",
         "status": "upcoming",
-        "note": "Next due by law at the end of the five-year presidential term; no date set."
+        "note": "Due by law at the end of the five-year presidential term; no date set."
       }
     ],
-    "synopsis": "President Carlos Vila Nova dismissed Patrice Trovoada's ADI government in January 2025 and installed Américo Ramos, who later took control of ADI after a split in the party; Vila Nova was re-elected as an independent in July 2026. MLSTP placed first in the September 2026 legislative election without a majority, but on 12 November 2026 the president re-appointed Ramos as prime minister on the strength of an ADI parliamentary agreement with MCI-PS/PUN, a decision MLSTP disputes. Ramos was sworn in for the new term on 16 November, and his 20th Government, of 11 ministers and a secretary of state, was sworn in on 19 November and completed on 24 November 2026.",
+    "synopsis": "President Carlos Vila Nova dismissed Patrice Trovoada's ADI government in January 2025 and appointed Américo Ramos, who later took control of ADI after the party split; Vila Nova was re-elected as an independent in July 2026. MLSTP placed first in the September 2026 legislative election without a majority, but in November the president re-appointed Ramos as prime minister on the strength of an ADI parliamentary agreement with MCI-PS/PUN. MLSTP deputies have asked the Constitutional Court to annul the appointment, while Ramos's 20th Government, sworn in between 19 and 24 November 2026, must now present its programme to the National Assembly.",
     "policies": [
       "Plans for a São Tomé Financial Centre free zone to attract international service companies, announced in March 2026",
       "An ADI-led government backed by a four-year parliamentary support agreement with the MCI-PS/PUN coalition",
       "Continued cooperation with international partners, including Portugal, on budget and development support"
     ],
     "challenges": [
-      "Disputed government formation after the first-placed MLSTP was passed over for prime minister",
+      "Disputed government formation, with MLSTP challenging Ramos's appointment before the Constitutional Court",
+      "Securing parliamentary approval of the new government's programme and a 2027 state budget with a narrow 29-seat majority",
       "Split within ADI between factions loyal to Patrice Trovoada and to Américo Ramos",
       "Record-low voter turnout in both 2026 national elections",
       "A small, aid-dependent economy with limited fiscal space"
     ],
-    "lastVerified": "2026-11-25",
-    "reviewNote": "In flux: Américo Ramos was re-appointed prime minister by Presidential Decree No. 32/2026, made public on 12 November 2026, and sworn in before President Vila Nova on 16 November (STP-Press, 17 Nov; Rio Times, 19 Nov, citing Lusa and Pressnet); MLSTP, which placed first, is contesting the appointment. A presidential decree made public on 18 November named the 20th Government, of 11 ministers and one secretary of state; ten members were sworn in on 19 November and the other two, Orlando Borges da Mata (Economy, Energy and Digital Transformation) and Adnilson de Sousa Pereira Rosa (Secretary of State for Youth, Sport and Social Communication), on 24 November, which completed it (STP-Press, 19 and 24 Nov). Three ministers carry over from the previous government. No source lists the members' parties. The new legislature opened on 10 November 2026 (Forbes África Lusófona; RTP reports the Speaker's election)."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Still in flux: the Ramos government has been formed and sworn in, but an MLSTP petition to the Constitutional Court seeking to annul the appointment is pending (Jornal Económico and Notícias ao Minuto, mid-November 2026). I found no report that the court has ruled or that the National Assembly has debated the government's programme; the constitution requires the programme within 30 days of appointment. Confirmed: Ramos was re-appointed after the ADI–MCI-PS/PUN parliamentary agreement (Forbes África Lusófona, 13 Nov) and took office despite MLSTP's objection (Notícias ao Minuto). Kept unchanged from the previous record because I could not check them again this cycle (search limit reached): the 20th Government's make-up (11 ministers and one secretary of state, completed 24 Nov), the Speaker's election and the election figures. An undated Channel Africa report says the president dissolved Ramos's previous cabinet and asked MLSTP to name a head of government. This probably refers to the period after the September election, before the ADI deal, but its date is unconfirmed. No source lists the ministers' parties."
   },
   {
     "iso3": "BWA",
@@ -705,17 +707,18 @@
         "Umbrella for Democratic Change",
         "Botswana National Front",
         "Alliance for Progressives",
-        "Botswana People's Party"
+        "Botswana People's Party",
+        "Botswana Patriotic Front"
       ]
     },
     "legislature": [
       {
         "name": "National Assembly",
         "control": "Umbrella for Democratic Change (majority)",
-        "detail": "69 members: 61 directly elected plus specially elected and ex officio members. 2024 election (61 elected seats): Umbrella for Democratic Change 36, Botswana Congress Party 15, Botswana Patriotic Front 5, Botswana Democratic Party 4, independent 1. The UDC held Kgalagadi South in a November 2025 by-election. Botswana Congress Party is the official opposition."
+        "detail": "69 members: 61 directly elected plus specially elected and ex officio members. 2024 election (61 elected seats): Umbrella for Democratic Change 36, Botswana Congress Party 15, Botswana Patriotic Front 5, Botswana Democratic Party 4, independent 1. The UDC held Kgalagadi South in a November 2025 by-election. The Botswana Patriotic Front is not a formal UDC member but has ministers in cabinet and its MPs are counted on the government side. Botswana Congress Party leader Dumelang Saleshando is Leader of the Opposition; Moeti Mohwasa (UDC) is Leader of the House. The 2021 constitutional ban on floor-crossing is still in force; in 2026 the government said it had no immediate plans to repeal it."
       }
     ],
-    "judiciary": "The Court of Appeal, headed by President of the Court of Appeal Tebogo Tau, is the highest court, above the High Court. The National Assembly has passed a constitutional amendment bill (Bill No. 14 of 2025) to create a separate Constitutional Court, despite public hesitation over the reform; in November 2026 President Boko said it would be put to a national referendum.",
+    "judiciary": "The Court of Appeal, headed by President of the Court of Appeal Tebogo Tau, is the highest court, above the High Court. The National Assembly has passed a constitutional amendment bill (Bill No. 14 of 2025) to create a separate Constitutional Court, despite public hesitation over the reform. The government says the bill will be put to a national referendum, but no date had been confirmed as of late 2026, and civil society groups say most voters know little about the bill.",
     "elections": [
       {
         "name": "General election (National Assembly and local councils)",
@@ -730,22 +733,23 @@
         "note": "Due by law after the 13th Parliament's term ends; must be held no later than early January 2030."
       }
     ],
-    "synopsis": "Botswana changed government for the first time since independence when the Umbrella for Democratic Change coalition defeated the long-ruling Botswana Democratic Party in October 2024, and Duma Boko became president. His administration faces a weak, diamond-dependent economy, and the coalition has internal tensions and has lost recent local by-elections to the opposition Botswana Congress Party.",
+    "synopsis": "Botswana changed government for the first time since independence when the Umbrella for Democratic Change coalition defeated the long-ruling Botswana Democratic Party in October 2024, and Duma Boko became president. His administration faces a weak, diamond-dependent economy and is preparing a referendum on creating a Constitutional Court. The coalition has internal tensions and has lost recent local by-elections to the opposition Botswana Congress Party.",
     "policies": [
       "Target of creating 100,000 jobs",
       "Economic diversification away from dependence on diamonds and raw resource exports",
       "Investment partnerships with Gulf states such as Oman and the United Arab Emirates",
-      "Judicial reform, including creation of a Constitutional Court",
+      "Judicial reform, including a referendum on creating a Constitutional Court",
       "Fiscal tightening measures under Vice President and Finance Minister Ndaba Gaolathe"
     ],
     "challenges": [
       "Weak economy and fiscal pressure linked to the diamond downturn",
       "Foot-and-mouth disease outbreak affecting the livestock sector",
       "Delivering costly campaign promises such as a higher minimum wage and old-age pension",
-      "Factional tensions within the UDC coalition and recent by-election losses"
+      "Factional tensions within the UDC coalition and recent by-election losses",
+      "Low public awareness ahead of the Constitutional Court referendum"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Not confirmed: each party's current seat count after any defections since 2024; whether the Botswana Patriotic Front, which has a member in cabinet, is formally part of the governing arrangement; and the date of the referendum on the Constitutional Court."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed as of late 2026: Duma Boko is President (he spoke at COP31 in November 2026); Ndaba Gaolathe is Vice President and Finance Minister; Dumelang Saleshando is Leader of the Opposition. The Botswana Patriotic Front has been added to governingParties because it has ministers in cabinet and its MPs are counted on the government side, but it is not a formal member of the UDC coalition. Not confirmed: the referendum date; whether any parliamentary by-elections after November 2025 changed seat counts (the floor-crossing ban means defections cost MPs their seats, so counts change only through by-elections); and specific local by-election results in 2026, because the search limit was reached."
   },
   {
     "iso3": "SWZ",
@@ -774,7 +778,7 @@
       {
         "name": "House of Assembly",
         "control": "Non-partisan; members elected as individuals under the Tinkhundla system (political parties may not contest), plus members appointed by the King; pro-royalist candidates dominate",
-        "detail": "59 members elected from Tinkhundla constituencies on 29 September 2023, plus up to 10 appointed by the King; the constitution also provides for up to four more women to be elected when women hold less than 30% of seats"
+        "detail": "74 members, 16 of them women: 59 elected from Tinkhundla constituencies on 29 September 2023, up to 10 appointed by the King (including four women), and four more women elected in December 2023 under the constitution's gender provision"
       },
       {
         "name": "Senate",
@@ -782,37 +786,37 @@
         "detail": "30 members, constituted in November 2023"
       }
     ],
-    "judiciary": "The Supreme Court is the final court of appeal, above the High Court, alongside a separate system of traditional Swazi courts; judges are appointed by the King. After Chief Justice Bheki Maphalala died in September 2026, Judge Mumcy Dlamini was sworn in as Acting Chief Justice in November 2026, and critics have long questioned how independent the courts are from the Crown.",
+    "judiciary": "The Supreme Court is the final court of appeal, above the High Court, alongside a separate system of traditional Swazi courts; judges are appointed by the King. Chief Justice Bheki Maphalala died on 10 September 2026. In November 2026 the King appointed Judge Mumcy Dlamini Acting Chief Justice, the first woman to hold the post, and she was sworn in. Critics have long questioned how independent the courts are from the Crown.",
     "elections": [
       {
         "name": "House of Assembly election",
         "date": "2023-09-29",
         "status": "held",
-        "note": "Non-party Tinkhundla election in which 59 members were elected (51 men and 8 women), with a strong showing for pro-royalist candidates; banned groups including PUDEMO boycotted it."
+        "note": "Non-party Tinkhundla election in which 59 members were elected (51 men and 8 women), with a strong showing for pro-royalist candidates; four more women were elected in December 2023 under the gender provision. Banned groups including PUDEMO boycotted the election."
       },
       {
         "name": "General (Tinkhundla) election",
         "date": "2028",
         "status": "upcoming",
-        "note": "Voter registration for the 2028 national elections began in September 2026."
+        "note": "Voter registration with the Elections and Boundaries Commission began in September 2026; the Prime Minister's registration marked its start."
       }
     ],
     "synopsis": "Eswatini is Africa's last absolute monarchy, ruled by King Mswati III since 1986. The King appoints the prime minister, cabinet and judges, and parliament is elected on a non-party basis under the Tinkhundla system, with political parties barred from contesting elections. Prime Minister Russell Dlamini has led the government since November 2023.",
     "policies": [
       "Government delivery agenda under the theme 'Transforming Eswatini Through Effective Execution', adopted at the February 2026 cabinet retreat",
-      "Accepting third-country deportees from the United States under a bilateral agreement",
+      "Accepting third-country deportees from the United States under a bilateral agreement, and repatriating some of them to their home countries",
       "Maintaining diplomatic relations with Taiwan, including reciprocal visits by President Lai Ching-te and King Mswati III in 2026",
       "Preparing for the 2028 Tinkhundla elections, including voter registration"
     ],
     "challenges": [
       "Pro-democracy groups, including the banned PUDEMO, campaign for multiparty democracy, and their activists report arrests and prosecutions",
       "Restricted civic space and use of anti-terrorism legislation against critics",
-      "Domestic and regional criticism of the US deportee agreement and the detention of deportees",
+      "Domestic and regional criticism of the US deportee agreement, the detention of deportees and pending litigation over their treatment",
       "Limited access to international financing and vulnerability to climate and economic shocks",
-      "Leadership change in the judiciary after the death of the Chief Justice"
+      "Leadership change in the judiciary after the death of the Chief Justice, with an Acting Chief Justice in office"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Not confirmed: the House of Assembly's total membership after the King's 2023 appointments and the gender-provision elections. The swearing-in of Judge Mumcy Dlamini as Acting Chief Justice in November 2026 is reported by the Times of Eswatini; no second source was found."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed on 2026-12-01: the Prime Minister, the House of Assembly's 74 members (16 women, per the IPU), the Chief Justice's death, the Acting Chief Justice's appointment and swearing-in (eSwatini Observer, in addition to the Times of Eswatini), 2028 voter registration and the deportee repatriations. Hit the search limit before rechecking these, so existing values are kept: the February 2026 cabinet retreat theme, the 2026 visits between Taiwan and Eswatini, the PUDEMO and civic-space items, and the Senate's make-up."
   },
   {
     "iso3": "LSO",
@@ -846,7 +850,7 @@
       {
         "name": "National Assembly",
         "control": "Coalition led by Revolution for Prosperity",
-        "detail": "120 seats (80 by first-past-the-post in constituencies, 40 by proportional representation). Result of the October 2022 election: Revolution for Prosperity 57, Democratic Congress 29, All Basotho Convention 8, Basotho Action Party 6, Alliance of Democrats 5, Movement for Economic Change 4, Lesotho Congress for Democracy 3, Socialist Revolutionaries 2, and one seat each for six other parties"
+        "detail": "120 seats (80 by first-past-the-post in constituencies, 40 by proportional representation). Result of the October 2022 election: Revolution for Prosperity 57, Democratic Congress 29, All Basotho Convention 8, Basotho Action Party 6, Alliance of Democrats 5, Movement for Economic Change 4, Lesotho Congress for Democracy 3, Socialist Revolutionaries 2, and one seat each for six other parties. Speaker: Tlohang Sekhamane (since October 2022)"
       },
       {
         "name": "Senate",
@@ -854,7 +858,7 @@
         "detail": "33 members"
       }
     ],
-    "judiciary": "The Court of Appeal is the highest court, and the High Court, led by Chief Justice Sakoane Sakoane, also sits as the Constitutional Court. In 2023 a court challenge halted an opposition no-confidence motion against the Prime Minister, and the judiciary has been shaken by the Chief Justice's suspension of Justice 'Maseforo Mahase in November 2025, a dispute that is being heard by foreign judges.",
+    "judiciary": "The Court of Appeal is the highest court, and the High Court, led by Chief Justice Sakoane Sakoane, also sits as the Constitutional Court. In 2023 a court challenge halted an opposition no-confidence motion against the Prime Minister. In November 2025 Justice 'Maseforo Mahase was suspended after a tribunal of three foreign judges was appointed to look into whether she is fit to hold office; her separate legal fight with the Chief Justice over the suspension is being heard by three foreign judges.",
     "elections": [
       {
         "name": "National Assembly general election",
@@ -864,12 +868,12 @@
       },
       {
         "name": "National Assembly general election",
-        "date": "2027",
+        "date": "2028-02",
         "status": "upcoming",
-        "note": "Due by law at the end of the five-year term. The IPU gives 31 October 2027 as the expected date, but no date has been announced."
+        "note": "The Independent Electoral Commission's 'Road to 2028' plan sets the dissolution of Parliament for November 2027, candidate nominations for December 2027 and voting day for February 2028. No exact date has been officially announced; some international calendars still list October 2027."
       }
     ],
-    "synopsis": "Lesotho is a constitutional monarchy surrounded by South Africa. King Letsie III is head of state and Prime Minister Sam Matekane leads a coalition government formed after his Revolution for Prosperity won the most seats in the 2022 election. The government has focused on long-delayed constitutional and security-sector reforms meant to end a history of unstable coalitions and no-confidence motions, ahead of a general election due in 2027.",
+    "synopsis": "Lesotho is a constitutional monarchy surrounded by South Africa. King Letsie III is head of state and Prime Minister Sam Matekane leads a coalition government formed after his Revolution for Prosperity won the most seats in the 2022 election. The government has focused on long-delayed constitutional and security-sector reforms meant to end a history of unstable coalitions and no-confidence motions, ahead of a general election planned for early 2028.",
     "policies": [
       "National reforms, including the Tenth Amendment to the Constitution (Act No. 2 of 2025), which changes the Prime Minister's tenure and the functions of Parliament",
       "Economic growth and private-sector job creation, including a cabinet reshuffle in April 2026 framed as improving service delivery",
@@ -881,10 +885,10 @@
       "Unstable coalitions and frequent no-confidence motions; few prime ministers have completed a full term",
       "The role of the security forces in politics, which in 2023 publicly backed the government against a no-confidence motion",
       "Heavy economic dependence on South Africa and on money sent home by migrant workers",
-      "Exposure to floods, drought and land erosion, and a backlog of court cases"
+      "Exposure to floods, drought and land erosion, a backlog of court cases, and concerns about corruption control"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Current coalition membership could not be fully confirmed. The Revolution for Prosperity, Alliance of Democrats and Movement for Economic Change formed the government in 2022, and the Movement for Economic Change's leader was still in cabinet after the April 2026 reshuffle. Further partners joined in October 2023; the Basotho Action Party has since left, but whether the others are still in government is unconfirmed. National Assembly seat counts are from the 2022 election and may not reflect later floor-crossings."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Current coalition membership could not be fully confirmed. The Revolution for Prosperity, Alliance of Democrats and Movement for Economic Change formed the government in 2022, and the Movement for Economic Change's leader, Selibe Mochoboroane, stayed in cabinet after the April 2026 reshuffle as Minister of Agriculture. The Basotho Action Party joined in late 2023 and has since left; whether other parties that joined in 2023 are still in government is unconfirmed. National Assembly seat counts are from the 2022 election and may not reflect later floor-crossings. The upcoming election was moved from 2027 to February 2028 based on the election commission's published plan, as reported by the Lesotho Times; no official date has been set yet. These items were not rechecked and were kept as they were: the Tenth Amendment, the youth unemployment figure from the UN speech, the Highlands Water Project, and the partnerships with the United States and China."
   },
   {
     "iso3": "NAM",
@@ -917,7 +921,7 @@
       {
         "name": "National Assembly",
         "control": "SWAPO Party (majority)",
-        "detail": "104 members: 96 elected in November 2024 plus 8 non-voting members appointed by the president. SWAPO 51, Independent Patriots for Change (IPC) 20, Affirmative Repositioning 6, Popular Democratic Movement 5, Landless People's Movement 5, smaller parties 9. IPC's Imms Nashinge is leader of the official opposition."
+        "detail": "104 members: 96 elected in November 2024 plus 8 non-voting members appointed by the president. SWAPO 51, Independent Patriots for Change (IPC) 20, Affirmative Repositioning 6, Popular Democratic Movement 5, Landless People's Movement 5, smaller parties 9. IPC's Imms Nashinge is leader of the official opposition. Speaker: Saara Kuugongelwa (SWAPO)."
       },
       {
         "name": "National Council",
@@ -944,19 +948,19 @@
     "policies": [
       "Speeding up the Sixth National Development Plan (NDP6) toward Vision 2030 goals",
       "Developing the offshore oil sector, including a Petroleum Amendment Bill",
-      "Reviving the national airline Air Namibia",
+      "Drafting a nuclear energy policy and legislation to use uranium for electricity",
       "Containing a foot-and-mouth disease outbreak while protecting meat export markets",
-      "A non-aligned foreign policy balancing partners including China, the United States and the EU over uranium, oil and green hydrogen"
+      "A non-aligned foreign policy balancing partners including China, the United States and the EU, with youth jobs, trade and investment central to a 2026 state visit to China"
     ],
     "challenges": [
       "High unemployment and inequality, and public frustration over service delivery",
       "Opposition allegations about the oil sector, which the presidency has rejected",
       "A foot-and-mouth disease outbreak threatening livestock farmers and exports",
       "Land reform and the unresolved genocide reconciliation agreement with Germany",
-      "Low voter turnout in subnational elections"
+      "Court case backlogs, with heavy caseloads per judge reported in 2026"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "The National Council party split (SWAPO 39, PDM 2, UDF 1) comes from a single secondary source and has not been confirmed against Electoral Commission of Namibia or Parliament records. The smaller National Assembly parties holding the remaining 9 seats are not listed individually because sources differ."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed as of late 2026: President Nandi-Ndaitwah, Prime Minister Ngurare, Vice President Witbooi, Speaker Kuugongelwa, National Council Chairperson Muha, Chief Justice Shivute and Deputy Chief Justice/Judge President Damaseb. The National Council split (SWAPO 39, PDM 2, UDF 1) matches secondary sources but has not been checked against Electoral Commission of Namibia or Parliament records. The smaller National Assembly parties and the opposition leader were not re-checked this cycle. The foot-and-mouth outbreak and Petroleum Amendment Bill items could not be re-checked because of search limits and are kept from the previous version. The Air Namibia revival item was dropped to make room for the newly confirmed nuclear energy policy, not because it was found to be out of date."
   },
   {
     "iso3": "ZAF",
@@ -1006,7 +1010,7 @@
         "detail": "90 delegates, 10 from each of the nine provincial legislatures"
       }
     ],
-    "judiciary": "The Constitutional Court, led by Chief Justice Mandisa Maya, is the highest court, with the Supreme Court of Appeal below it. A Constitutional Court ruling on the Phala Phala case led Parliament to set up an impeachment inquiry into President Ramaphosa in 2026. On 25 November 2026 a full bench of the Western Cape High Court unanimously set aside the independent panel report on which the inquiry rested and declared the National Assembly's steps based on it unlawful; the ATM says it intends to appeal.",
+    "judiciary": "The Constitutional Court, led by Chief Justice Mandisa Maya, is the highest court, with the Supreme Court of Appeal below it. In 2026 Parliament set up an impeachment inquiry into President Ramaphosa over the Phala Phala affair. In July the Western Cape High Court halted its public hearings with an interim interdict, and in August the Constitutional Court refused the ATM direct access to appeal that order. On 25 November 2026 a full bench of the Western Cape High Court set aside the 2022 independent panel report behind the inquiry and found it unlawful. The ATM says it will appeal and is also considering asking for a new Section 89 panel.",
     "elections": [
       {
         "name": "General election (National Assembly and provincial legislatures)",
@@ -1018,7 +1022,7 @@
         "name": "Local government elections",
         "date": "2026-11-04",
         "status": "held",
-        "note": "The ANC came first nationally with 30.76% of the vote, according to the Electoral Commission, down from 45.6% in 2021 and its worst result. The DA took about 25% and came first in Johannesburg, and the MK Party took about 10%. No party won an outright majority in most metros, and many councils were hung. In Gauteng's three metros, coalitions of the ANC, ActionSA, the EFF, the MK Party and smaller parties elected the mayors and left the DA in opposition. On 26 November 2026 Tshwane re-elected ActionSA's Nasiphi Moya, by 115 votes to 87 for the DA's Cilliers Brink. On 27 November Johannesburg elected ActionSA leader Herman Mashaba, mayor from 2016 to 2019, by 170 votes to 97 for the DA's Helen Zille, and Ekurhuleni elected the ANC's Mziyanda Mketsu by 141 votes to 80. Turnout was about 52%."
+        "note": "The ANC came first nationally with about 30.8% of the vote, down from 45.6% in 2021 and its worst result. The DA won 24.65% and the MK Party about 10%. Turnout was about 52%. No party won an outright majority in most metros, so many councils were hung. In Gauteng's three metros, coalitions of the ANC, ActionSA, the EFF, the MK Party and smaller parties elected the mayors and left the DA in opposition. On 26 November Tshwane re-elected ActionSA's Nasiphi Moya by 115 votes to 87 for the DA's Cilliers Brink. On 27 November Johannesburg elected ActionSA leader Herman Mashaba by 170 votes to 97 for the DA's Helen Zille, succeeding the ANC's Dada Morero, and Ekurhuleni elected the ANC's Mziyanda Mketsu by 141 votes to 80. Also on 27 November, eThekwini elected the MK Party's Mxolisi Phakathi, backed by the ANC and ActionSA, by 139 votes to 75 for the DA's Haniff Hoosen."
       },
       {
         "name": "General election",
@@ -1027,7 +1031,7 @@
         "note": "Due by law in 2029; no date set."
       }
     ],
-    "synopsis": "South Africa has been governed since 2024 by a Government of National Unity of ten parties led by President Cyril Ramaphosa's ANC, with the Democratic Alliance as its largest partner. In the November 2026 local elections the ANC's vote fell to about 30%. In late November the ANC and ActionSA, with the EFF and the MK Party, took the mayoralties of Johannesburg, Tshwane and Ekurhuleni. This left the DA, the ANC's main national partner, in opposition in all three, although it had won the most seats in each. ActionSA's Herman Mashaba became mayor of Johannesburg on 27 November 2026. The ANC is now debating whether to stay in its national coalition with the DA. On 25 November 2026 the Western Cape High Court set aside the independent panel report behind the parliamentary impeachment inquiry over the Phala Phala affair, halting the inquiry; the ATM, which brought the impeachment motion, says it intends to appeal.",
+    "synopsis": "Since 2024 South Africa has been governed by a ten-party Government of National Unity led by President Cyril Ramaphosa's ANC, with the Democratic Alliance as its largest partner. In the November 2026 local elections the ANC fell to about 31% of the vote. Afterwards the ANC formed coalitions with ActionSA, the EFF and the MK Party that took the mayoralties of Johannesburg, Tshwane, Ekurhuleni and eThekwini and left the DA in opposition, and ANC leaders are now openly reviewing the DA's place in the national coalition. On 25 November 2026 the Western Cape High Court set aside the panel report behind the Phala Phala impeachment inquiry into Ramaphosa, and the ATM says it will appeal.",
     "policies": [
       "Economic reforms to raise growth, including in electricity, logistics and ports",
       "Fiscal consolidation and stabilising public debt",
@@ -1036,13 +1040,13 @@
       "Expanding social grants and service delivery"
     ],
     "challenges": [
-      "Tensions within the ANC-DA coalition after the 2026 local election losses and the ANC's Gauteng metro coalitions with ActionSA, the EFF and MK that shut out the DA",
-      "Phala Phala impeachment inquiry into President Ramaphosa halted after the Western Cape High Court set aside the panel report on 25 November 2026; an appeal is possible",
+      "Strain in the ANC-DA national coalition after the 2026 local elections, with ANC leaders reviewing the DA's place in the GNU and some in the ANC calling for the EFF and MK to replace it",
+      "Legal dispute over the Phala Phala impeachment inquiry after the panel report was set aside; the ATM plans to appeal",
       "High unemployment, inequality and slow economic growth",
-      "Violent crime, political violence and xenophobic tensions",
-      "Weak municipal finances and hung councils needing coalitions"
+      "Violent crime, gender-based violence, political violence and xenophobic tensions",
+      "Weak municipal finances and hung councils that depend on coalitions"
     ],
-    "lastVerified": "2026-11-28",
-    "reviewNote": "The National Council of Provinces' party make-up was not confirmed. Final metro-by-metro results, including the contested count in eThekwini where recounts were ordered, were not confirmed. It was not confirmed whether any party has formally left the Government of National Unity since the November 2026 local elections; the ANC was reported to be considering ending its national coalition with the DA. It was not confirmed whether Parliament has formally disbanded the impeachment committee after the 25 November 2026 High Court ruling, or whether an appeal has been lodged. Johannesburg's council whip, and the mayoral committees in the three Gauteng metros, were not confirmed; reports said portfolios were still being allocated. One Johannesburg report lists the IFP, the Patriotic Alliance and Rise Mzansi among the smaller parties backing Mashaba; no second source confirms this."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Mashaba's election in Johannesburg on 27 November, Phakathi's election in eThekwini on 27 November, the DA's 24.65% vote share, the ANC's public review of the DA's role in the GNU, and the ATM's stated plan to appeal. Not confirmed (the search limit was reached): the NCOP's party make-up; whether any party has formally left the GNU (none was reported as of 29 November, and the ANC's last NEC meeting of the year is reportedly set for late December); whether Parliament has formally disbanded the impeachment committee or the ATM has actually filed its appeal; the mayoral committees in the metros; and which smaller parties backed Mashaba. The ANC's national share is given as 30.76% in earlier reports and 30.75% by Daily Maverick, so it is shown as about 30.8%."
   }
 ]
