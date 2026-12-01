@@ -1,219 +1,715 @@
 [
   {
-    "iso3": "POL", "iso2": "pl", "numeric": "616", "name": "Poland", "region": "Europe",
-    "system": "Unitary semi-presidential republic", "systemType": "semi-presidential", "status": "stable",
+    "iso3": "POL",
+    "iso2": "pl",
+    "numeric": "616",
+    "name": "Poland",
+    "region": "Europe",
+    "system": "Unitary semi-presidential republic",
+    "systemType": "semi-presidential",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Karol Nawrocki", "title": "President", "party": "Independent (PiS-backed)", "since": "2025-08-06" },
-      "headOfGovernment": { "name": "Donald Tusk", "title": "Prime Minister", "party": "Civic Coalition (KO)", "since": "2023-12-13" },
-      "governingParties": ["Civic Coalition", "PSL", "Poland 2050", "The Left"]
+      "headOfState": {
+        "name": "Karol Nawrocki",
+        "title": "President",
+        "party": "Independent (PiS-backed)",
+        "since": "2025-08-06"
+      },
+      "headOfGovernment": {
+        "name": "Donald Tusk",
+        "title": "Prime Minister",
+        "party": "Civic Coalition (KO)",
+        "since": "2023-12-13"
+      },
+      "governingParties": [
+        "Civic Coalition",
+        "PSL",
+        "Poland 2050",
+        "Centre (Poland 2050 splinter)",
+        "New Left"
+      ]
     },
     "legislature": [
-      { "name": "Sejm (460)", "control": "Tusk coalition majority", "detail": "Not enough to override presidential vetoes (3/5 needed)." },
-      { "name": "Senate (100)", "control": "Tusk coalition majority" }
+      {
+        "name": "Sejm (460)",
+        "control": "Tusk coalition majority",
+        "detail": "Speaker Włodzimierz Czarzasty (New Left). Coalition defeated a constructive no-confidence motion 242–200 on 17 November 2026, but lacks the 3/5 majority needed to override presidential vetoes."
+      },
+      {
+        "name": "Senate (100)",
+        "control": "Tusk coalition majority"
+      }
     ],
-    "judiciary": "Constitutional Tribunal and Supreme Court; legitimacy of PiS-era judicial appointments remains disputed.",
+    "judiciary": "Constitutional Tribunal and Supreme Court; the legitimacy of PiS-era judicial appointments remains disputed. The government's suspension of the Constitutional Tribunal's president in late October 2026 caused a standoff with President Nawrocki and street protests.",
     "elections": [
-      { "name": "Presidential election", "date": "2025-06-01", "status": "held" },
-      { "name": "Parliamentary election", "date": "2027-10", "status": "upcoming" }
+      {
+        "name": "Presidential election",
+        "date": "2025-06-01",
+        "status": "held",
+        "note": "Run-off won by Karol Nawrocki (PiS-backed) with 50.89% against Rafał Trzaskowski (KO); Trzaskowski narrowly led the first round with 31.4%."
+      },
+      {
+        "name": "Parliamentary election",
+        "date": "2027",
+        "status": "upcoming",
+        "note": "Expected in autumn 2027, at the end of the Sejm's four-year term; the exact date has not yet been set."
+      }
     ],
-    "synopsis": "Tusk's pro-EU coalition faces a hostile, veto-wielding president, slowing judicial and social reforms. On 17 November 2026 the Sejm rejected a constructive motion of no confidence in Tusk's government, which named Marek Jurek as prime minister, by 242 votes to 200. Defence spending is the highest in NATO relative to GDP.",
-    "policies": ["Defence spending near 5% of GDP", "Restoring rule of law in the judiciary", "Tighter migration and asylum suspension at Belarus border"],
-    "challenges": ["Cohabitation and presidential vetoes", "Deficit", "PiS and Confederation strength ahead of 2027"],
-    "lastVerified": "2026-11-25"
+    "synopsis": "Donald Tusk's pro-EU coalition governs alongside a PiS-aligned president, Karol Nawrocki, who has vetoed dozens of government bills since August 2025, including two bills on 30 November 2026 to ease abortion restrictions. A dispute over control of the Constitutional Tribunal escalated in late 2026, and on 17 November the Sejm rejected, by 242 votes to 200, a constructive no-confidence motion from Mateusz Morawiecki's group that named Marek Jurek as prime minister.",
+    "policies": [
+      "Defence spending near 5% of GDP",
+      "Restoring judicial independence, including reform of the Constitutional Tribunal",
+      "Liberalising abortion law (blocked by presidential veto)",
+      "Tighter migration controls and asylum suspension at the Belarus border"
+    ],
+    "challenges": [
+      "Cohabitation and frequent presidential vetoes",
+      "Constitutional Tribunal crisis and disputed judicial appointments",
+      "Budget deficit",
+      "Fragmentation within the coalition after the Poland 2050 split",
+      "Right-wing opposition (PiS, Confederation and smaller groups) uniting ahead of 2027"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed in recent sources: the Tusk government, the 17 Nov 2026 no-confidence vote (242–200, Marek Jurek nominated), the Constitutional Tribunal standoff after the suspension of its president (late Oct 2026), Nawrocki's abortion vetoes (30 Nov 2026), Speaker Czarzasty, the 2025 presidential result and the Centre group joining the coalition after splitting from Poland 2050. Not re-checked because the search limit was reached; existing values kept: the defence-spending figure and NATO ranking, the Belarus-border asylum suspension, the deficit, exact Sejm/Senate seat counts and the Senate majority. The parliamentary election date was changed from '2027-10' to '2027' because sources disagree (October vs November); it should be updated once officially set."
   },
   {
-    "iso3": "CZE", "iso2": "cz", "numeric": "203", "name": "Czechia", "region": "Europe",
-    "system": "Unitary parliamentary republic", "systemType": "parliamentary-republic", "status": "stable",
+    "iso3": "CZE",
+    "iso2": "cz",
+    "numeric": "203",
+    "name": "Czechia",
+    "region": "Europe",
+    "system": "Unitary parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Petr Pavel", "title": "President", "since": "2023-03-09" },
-      "headOfGovernment": { "name": "Andrej Babiš", "title": "Prime Minister", "party": "ANO", "since": "2025-12" },
-      "governingParties": ["ANO", "SPD", "Motorists for Themselves"]
+      "headOfState": {
+        "name": "Petr Pavel",
+        "title": "President",
+        "party": "Independent",
+        "since": "2023-03-09"
+      },
+      "headOfGovernment": {
+        "name": "Andrej Babiš",
+        "title": "Prime Minister",
+        "party": "ANO",
+        "since": "2025-12-09"
+      },
+      "governingParties": [
+        "ANO",
+        "SPD",
+        "Motorists for Themselves"
+      ]
     },
     "legislature": [
-      { "name": "Chamber of Deputies (200)", "control": "ANO-led coalition (108 seats)" },
-      { "name": "Senate (81)", "control": "Opposition (centre-right) majority" }
+      {
+        "name": "Chamber of Deputies (200)",
+        "control": "ANO-led coalition (108 seats)",
+        "detail": "ANO–SPD–Motorists cabinet appointed 15 December 2025; won a confidence vote on 15 January 2026 and survived a no-confidence motion in February 2026. In March 2026 the Chamber refused to lift Babiš's immunity in the EU-subsidy fraud case."
+      },
+      {
+        "name": "Senate (81)",
+        "control": "Opposition (centre-right) majority",
+        "detail": "The opposition kept control in the October 2026 one-third election, in which ANO won no seats. ODS has 20 senators, STAN 14 and KDU-ČSL 12. Miloš Vystrčil (ODS) was re-elected Senate President on 19 November 2026."
+      }
     ],
-    "judiciary": "Constitutional Court.",
+    "judiciary": "Independent judiciary headed by the Constitutional Court in Brno (15 judges appointed by the President with Senate consent), the Supreme Court and the Supreme Administrative Court.",
     "elections": [
-      { "name": "Chamber election", "date": "2025-10-04", "status": "held" },
-      { "name": "Senate (1/3) elections", "date": "2026-10", "status": "held" },
-      { "name": "Presidential election", "date": "2028-01", "status": "upcoming" }
+      {
+        "name": "Chamber election",
+        "date": "2025-10-04",
+        "status": "held",
+        "note": "Held 3–4 October 2025. ANO came first; Babiš formed a coalition with SPD and Motorists for Themselves with 108 of 200 seats."
+      },
+      {
+        "name": "Senate (1/3) elections",
+        "date": "2026-10-10",
+        "status": "held",
+        "note": "First round 9–10 October 2026, alongside municipal elections, with run-offs 16–17 October for 27 seats. STAN won 9 seats, ODS 7, KDU-ČSL 2; ANO won none and Babiš called the result 'catastrophic'. The opposition kept its Senate majority."
+      },
+      {
+        "name": "Presidential election",
+        "date": "2028-01",
+        "status": "upcoming",
+        "note": "Due no later than January 2028. Incumbent Petr Pavel can run again and has said he will announce his decision in 2027."
+      }
     ],
-    "synopsis": "Populist Babiš returned to power with nationalist and anti-Green partners; he has had to resolve conflicts of interest over his Agrofert business.",
-    "policies": ["Scaling back Green Deal measures", "Reduced military aid to Ukraine (ammunition initiative reviewed)", "Pension and energy price relief"],
-    "challenges": ["Conflict-of-interest and fraud case", "Friction with President Pavel", "Budget deficit"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "Populist billionaire Andrej Babiš (ANO) returned as prime minister in December 2025, leading a coalition with the nationalist SPD and the anti-Green Motorists for Themselves. The opposition kept control of the Senate in October 2026, and the government faces scrutiny over Babiš's Agrofert conflict of interest and its plans for public media.",
+    "policies": [
+      "Scaling back EU Green Deal and climate measures",
+      "Abolishing household licence fees and funding public TV and radio from the state budget",
+      "Reduced support for Czech-led military aid to Ukraine (ammunition initiative reviewed)",
+      "Pension and energy price relief",
+      "Closer defence ties with Israel"
+    ],
+    "challenges": [
+      "Agrofert conflict of interest: the European Commission says the February 2026 trust does not resolve it, and some subsidies are frozen",
+      "EU-subsidy fraud (Stork's Nest) case, stalled after the Chamber refused to lift Babiš's immunity",
+      "Mass protests over plans for public media funding (November 2026)",
+      "Friction with President Pavel and an opposition-controlled Senate",
+      "Budget deficit"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Babiš remains PM (in office 9 December 2025; cabinet appointed 15 December 2025), Senate results and Vystrčil's re-election on 19 November 2026, Agrofert trust dispute, immunity vote, public-media protests and the 2028 presidential election timing. A search-tool limit stopped me confirming three things, so the existing values stay: the coalition still holding exactly 108 Chamber seats, the current status of the Czech ammunition initiative for Ukraine, and the latest budget deficit figures. The Senate seat totals by party come from a Wikipedia summary. No change to executive.leader: the prime minister still governs and the president's role is mainly ceremonial."
   },
   {
-    "iso3": "SVK", "iso2": "sk", "numeric": "703", "name": "Slovakia", "region": "Europe",
-    "system": "Unitary parliamentary republic", "systemType": "parliamentary-republic", "status": "stable",
+    "iso3": "SVK",
+    "iso2": "sk",
+    "numeric": "703",
+    "name": "Slovakia",
+    "region": "Europe",
+    "system": "Unitary parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Peter Pellegrini", "title": "President", "party": "Hlas (formerly)", "since": "2024-06-15" },
-      "headOfGovernment": { "name": "Robert Fico", "title": "Prime Minister", "party": "Smer–SD", "since": "2023-10-25" },
-      "governingParties": ["Smer–SD", "Hlas–SD", "Slovak National Party"]
+      "headOfState": {
+        "name": "Peter Pellegrini",
+        "title": "President",
+        "party": "Hlas (formerly)",
+        "since": "2024-06-15"
+      },
+      "headOfGovernment": {
+        "name": "Robert Fico",
+        "title": "Prime Minister",
+        "party": "Smer–SD",
+        "since": "2023-10-25"
+      },
+      "governingParties": [
+        "Smer–SD",
+        "Hlas–SD",
+        "Slovak National Party"
+      ]
     },
-    "legislature": [{ "name": "National Council (150)", "control": "Governing coalition without a reliable majority", "detail": "Since independent MP Roman Malatinec joined former environment minister Tomáš Taraba's group on 3 November 2026, the Smer–SD, Hlas–SD and Slovak National Party coalition can rely on 75 of the 150 votes, one short of a majority." }],
-    "judiciary": "Constitutional Court; criminal-code and prosecutor reforms criticised by the EU.",
-    "elections": [
-      { "name": "Parliamentary election", "date": "2023-09-30", "status": "held" },
-      { "name": "Parliamentary election", "date": "2027-09", "status": "upcoming" }
+    "legislature": [
+      {
+        "name": "National Council (150)",
+        "control": "Minority coalition government",
+        "detail": "On 3 November 2026 independent MP Roman Malatinec joined a group led by former environment minister Tomáš Taraba. The Smer–SD, Hlas–SD and Slovak National Party coalition can now rely on 75 of the 150 votes, one short of a majority. Taraba's three-member group (Taraba, Peter Slyško and Malatinec) has not joined the opposition and negotiates its support bill by bill."
+      }
     ],
-    "synopsis": "Fico's nationalist-left government has softened anti-corruption institutions and pursued a Russia-friendly line within the EU, sparking mass protests. The coalition lost its reliable majority in November 2026 and can now count on 75 of 150 votes; the regular election is due in 2027, and the opposition demands an early one.",
-    "policies": ["Opposition to military aid for Ukraine", "Fiscal consolidation package", "Constitutional amendment on 'two sexes' and national sovereignty"],
-    "challenges": ["Large protests", "EU rule-of-law disputes", "High deficit", "No reliable parliamentary majority (75 of 150 votes)"],
-    "lastVerified": "2026-11-25"
+    "judiciary": "Constitutional Court. The EU has criticised criminal-code changes and the 2024 abolition of the Special Prosecutor's Office. The opposition has challenged the 2027 budget at the Constitutional Court under the constitutional debt brake.",
+    "elections": [
+      {
+        "name": "Parliamentary election",
+        "date": "2023-09-30",
+        "status": "held",
+        "note": "Smer–SD came first; Fico formed a coalition with Hlas–SD and the Slovak National Party."
+      },
+      {
+        "name": "Parliamentary election",
+        "date": "2027-09",
+        "status": "upcoming",
+        "note": "This is the regular end-of-term election. The opposition is calling for an early election, but Hlas and SNS oppose one."
+      }
+    ],
+    "synopsis": "Robert Fico's nationalist-left government has weakened anti-corruption institutions and taken a Russia-friendly line within the EU, which has drawn mass protests and EU rule-of-law criticism. After former minister Tomáš Taraba left the government and MPs defected to his group, the coalition lost its majority in November 2026 and now relies on 75 of 150 votes plus case-by-case support. The regular election is due in 2027.",
+    "policies": [
+      "No state military aid to Ukraine",
+      "2027 budget with a deficit of about 4.9% of GDP, continued energy-price support and an 8.4% public-sector pay rise",
+      "Constitutional amendment on 'two sexes' and national sovereignty in cultural and ethical matters",
+      "Plans for a new nuclear power plant"
+    ],
+    "challenges": [
+      "No reliable parliamentary majority (75 of 150 votes); depends on Taraba's group",
+      "High deficit and debt above constitutional debt-brake limits",
+      "EU rule-of-law disputes and calls to freeze EU funds",
+      "Large anti-government protests and opposition calls for a snap election"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "The coalition's loss of its majority (75/150) and Taraba's three-member group are confirmed by TASR, STVR and The Slovak Spectator as of November 2026. No exact date has been set for the regular 2027 parliamentary election, so the existing '2027-09' is kept. Executive leader is unchanged."
   },
   {
-    "iso3": "HUN", "iso2": "hu", "numeric": "348", "name": "Hungary", "region": "Europe",
-    "system": "Unitary parliamentary republic", "systemType": "parliamentary-republic", "status": "stable",
+    "iso3": "HUN",
+    "iso2": "hu",
+    "numeric": "348",
+    "name": "Hungary",
+    "region": "Europe",
+    "system": "Unitary parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "András Baka", "title": "President", "party": "Independent (Tisza-nominated)", "since": "2026-08-19" },
-      "headOfGovernment": { "name": "Péter Magyar", "title": "Prime Minister", "party": "Tisza", "since": "2026-05-09" },
-      "governingParties": ["Tisza"]
+      "headOfState": {
+        "name": "András Baka",
+        "title": "President",
+        "party": "Independent (Tisza-nominated)",
+        "since": "2026-08-19"
+      },
+      "headOfGovernment": {
+        "name": "Péter Magyar",
+        "title": "Prime Minister",
+        "party": "Tisza",
+        "since": "2026-05-09"
+      },
+      "governingParties": [
+        "Tisza"
+      ]
     },
-    "legislature": [{ "name": "National Assembly (199)", "control": "Tisza two-thirds supermajority", "detail": "Fidesz under Viktor Orbán is the main opposition." }],
-    "judiciary": "Constitutional Court and Kúria, largely appointed under Orbán; reform is a Tisza priority.",
-    "elections": [
-      { "name": "Parliamentary election", "date": "2026-04-12", "status": "held", "note": "Tisza ended 16 years of Fidesz rule with a two-thirds majority." },
-      { "name": "Parliamentary election", "date": "2030-04", "status": "upcoming" }
+    "legislature": [
+      {
+        "name": "National Assembly (199)",
+        "control": "Tisza two-thirds supermajority (141 seats)",
+        "detail": "The opposition is Fidesz–KDNP with 52 seats, led by Viktor Orbán, and Mi Hazánk with 6 seats."
+      }
     ],
-    "synopsis": "Péter Magyar's Tisza ousted Viktor Orbán in April 2026 and is dismantling key parts of the Fidesz system while returning Hungary to the European mainstream. A constitutional amendment ended President Tamás Sulyok's mandate in July 2026, and parliament elected former Supreme Court president András Baka in his place on 11 August, with Fidesz boycotting the vote.",
-    "policies": ["Unlocking frozen EU funds via rule-of-law reforms", "Overhaul of state media and anti-corruption measures", "Lifting Hungary's vetoes on EU support for Ukraine", "Cutting MPs' salaries and state waste"],
-    "challenges": ["Orbán-era appointees in key institutions", "Weak economy and inflation", "Delivering quickly on high expectations"],
-    "lastVerified": "2026-11-06"
+    "judiciary": "The 17th Amendment (July 2026) brought back a 70-year age limit for Constitutional Court judges, which ended four Orbán-era mandates, including the court president's. It also cut judges' terms to nine years and lets the judges elect the court's president. Parliament seated five new Constitutional Court judges on 15 September 2026. Further reform of the judiciary, including the Kúria, continues.",
+    "elections": [
+      {
+        "name": "Parliamentary election",
+        "date": "2026-04-12",
+        "status": "held",
+        "note": "Tisza won 141 of 199 seats, a two-thirds majority, ending 16 years of Fidesz rule. Fidesz–KDNP won 52 seats and Mi Hazánk 6. Turnout was about 79%."
+      },
+      {
+        "name": "Parliamentary election",
+        "date": "2030-04",
+        "status": "upcoming"
+      }
+    ],
+    "synopsis": "Péter Magyar's Tisza defeated Viktor Orbán's Fidesz in April 2026 with a two-thirds majority and is taking apart key parts of the Orbán-era system while moving Hungary back toward the EU mainstream. The 17th constitutional amendment of 13 July 2026 ended President Tamás Sulyok's mandate. On 11 August parliament elected former Supreme Court president András Baka, who took office on 19 August.",
+    "policies": [
+      "Rule-of-law and constitutional reforms aimed at unlocking frozen EU funds",
+      "A new anti-corruption agency, suspension and overhaul of state media, and opening of Orbán-era and communist-era secret files",
+      "Rebuilding relations with Ukraine and lifting Hungary's vetoes on EU support",
+      "Tax reforms, including a planned wealth tax, and steps toward adopting the euro"
+    ],
+    "challenges": [
+      "Orbán-era appointees still in key institutions, and Fidesz's objections to the constitutional changes",
+      "Disputes over the next EU budget",
+      "Healthcare, which polls show is voters' top concern",
+      "Delivering quickly on high expectations"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Baka elected 11 Aug and in office 19 Aug 2026; Magyar is PM; final seat count of 141/52/6; the 17th Amendment and Constitutional Court changes; Tisza still leads the polls (November 2026). Not reconfirmed because the search limit was reached: the Fidesz boycott of the presidential vote (removed from the synopsis), the 'weak economy and inflation' challenge (dropped; reports mention a record budget surplus), the MP salary cuts (dropped), and Orbán's exact current role (reported as Fidesz leader and opposition leader, but he may have stepped down as parliamentary group leader on 8 May 2026). No change to the leader field."
   },
   {
-    "iso3": "SVN", "iso2": "si", "numeric": "705", "name": "Slovenia", "region": "Europe",
-    "system": "Unitary parliamentary republic", "systemType": "parliamentary-republic", "status": "stable",
+    "iso3": "SVN",
+    "iso2": "si",
+    "numeric": "705",
+    "name": "Slovenia",
+    "region": "Europe",
+    "system": "Unitary parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Nataša Pirc Musar", "title": "President", "since": "2022-12-23" },
-      "headOfGovernment": { "name": "Janez Janša", "title": "Prime Minister", "party": "Slovenian Democratic Party (SDS)", "since": "2026-05-22" },
-      "governingParties": ["SDS", "New Slovenia (NSi)", "SLS", "Focus", "Democrats"]
+      "headOfState": {
+        "name": "Nataša Pirc Musar",
+        "title": "President",
+        "party": "Independent",
+        "since": "2022-12-23"
+      },
+      "headOfGovernment": {
+        "name": "Janez Janša",
+        "title": "Prime Minister",
+        "party": "Slovenian Democratic Party (SDS)",
+        "since": "2026-05-22"
+      },
+      "governingParties": [
+        "Slovenian Democratic Party (SDS)",
+        "New Slovenia – Christian Democrats (NSi)",
+        "Slovenian People's Party (SLS)",
+        "Focus (Fokus)",
+        "Democrats (Anže Logar)"
+      ]
     },
-    "legislature": [{ "name": "National Assembly (90)", "control": "Centre-right coalition (43) + Resni.ca support" }],
-    "judiciary": "Constitutional Court and Supreme Court.",
-    "elections": [
-      { "name": "Parliamentary election", "date": "2026-03", "status": "held", "note": "Golob's Freedom Movement won most votes but could not form a majority." },
-      { "name": "Presidential election", "date": "2027-10", "status": "upcoming" }
+    "legislature": [
+      {
+        "name": "National Assembly (90)",
+        "control": "Centre-right coalition (43) + Resni.ca support",
+        "detail": "Janša was elected PM on 22 May 2026 with 51 votes; the 16th Government was approved on 4 June 2026 by 49–30. The National Council (40, indirectly elected) is an advisory upper chamber with a suspensive veto."
+      }
     ],
-    "synopsis": "Janez Janša returned as PM for a fourth time in mid-2026, leading a right-leaning coalition after Robert Golob failed to build a majority.",
-    "policies": ["Tax cuts", "Targeted spending", "Anti-corruption drive"],
-    "challenges": ["Polarisation and media-freedom concerns", "Healthcare reform", "Narrow majority"],
-    "lastVerified": "2026-10-25"
+    "judiciary": "Constitutional Court (9 judges elected by the National Assembly on the President's nomination) and Supreme Court.",
+    "elections": [
+      {
+        "name": "Parliamentary election",
+        "date": "2026-03-22",
+        "status": "held",
+        "note": "Robert Golob's Freedom Movement (GS) narrowly came first but lost its majority and failed to form a government; Janez Janša's SDS, second-placed, formed a centre-right coalition with NSi–SLS–Focus and the Democrats."
+      },
+      {
+        "name": "Presidential election",
+        "date": "2027-10",
+        "status": "upcoming"
+      }
+    ],
+    "synopsis": "Janez Janša returned as Prime Minister for a fourth time in 2026, after Robert Golob's Freedom Movement narrowly came first in the inconclusive March election but could not form a majority. His 16th Government, which took office on 4 June 2026, is Slovenia's first made up entirely of right-of-centre parties. President Nataša Pirc Musar has been head of state since December 2022.",
+    "policies": [
+      "Tax cuts and administrative streamlining (ministries cut from 20 to 15)",
+      "Targeted spending",
+      "Anti-corruption drive",
+      "More room for private initiative, including in healthcare and education",
+      "Demography given its own ministerial portfolio"
+    ],
+    "challenges": [
+      "Public finances, which the government calls a cause for concern",
+      "Corruption",
+      "Polarisation and media-freedom concerns",
+      "Healthcare reform",
+      "Narrow majority dependent on outside support"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed via gov.si, Reuters and AP: Janša was elected PM on 22 May 2026 with 51 votes; his government took office on 4 June 2026 (49–30 vote); coalition is SDS, NSi (with SLS and Focus) and the Democrats; election held 22 March 2026. Leader stays headOfGovernment (parliamentary system). Not confirmed, so existing values were kept: coalition seat count (43) and Resni.ca support arrangement; detailed party seat results; exact presidential election date (autumn 2027 expected, since the five-year term began December 2022). No sources found after mid-2026, so any later government changes or confidence votes are unverified."
   },
   {
-    "iso3": "ROU", "iso2": "ro", "numeric": "642", "name": "Romania", "region": "Europe",
-    "system": "Unitary semi-presidential republic", "systemType": "semi-presidential", "status": "stable",
+    "iso3": "ROU",
+    "iso2": "ro",
+    "numeric": "642",
+    "name": "Romania",
+    "region": "Europe",
+    "system": "Unitary semi-presidential republic",
+    "systemType": "semi-presidential",
+    "status": "stable",
     "executive": {
       "leader": "headOfState",
-      "headOfState": { "name": "Nicușor Dan", "title": "President", "party": "Independent", "since": "2025-05-26" },
-      "headOfGovernment": { "name": "Luca Niculescu", "title": "Prime Minister", "party": "Independent", "since": "2026-10-20" },
-      "governingParties": ["PSD (minority government with independent ministers)"]
+      "headOfState": {
+        "name": "Nicușor Dan",
+        "title": "President",
+        "party": "Independent",
+        "since": "2025-05-26"
+      },
+      "headOfGovernment": {
+        "name": "Luca Niculescu",
+        "title": "Prime Minister",
+        "party": "Independent",
+        "since": "2026-10-20"
+      },
+      "governingParties": [
+        "PSD (minority government with independent ministers)"
+      ]
     },
     "legislature": [
-      { "name": "Chamber of Deputies (331)", "control": "PSD-led minority government", "detail": "Bolojan lost a no-confidence vote on 5 May 2026 (PSD + AUR). Parliament approved Niculescu's cabinet on 20 October 2026 by 280 votes (233 needed), with PSD, PNL and UDMR in favour; PNL and UDMR hold no ministries and call themselves opposition. AUR and USR voted against; AUR is the largest opposition force." },
-      { "name": "Senate (134)", "control": "PSD-led minority government" }
+      {
+        "name": "Chamber of Deputies (331)",
+        "control": "PSD-led minority government",
+        "detail": "Bolojan lost a no-confidence vote on 5 May 2026 and then led a caretaker government until 20 October 2026. In a joint sitting on 20 October 2026, parliament approved Niculescu's cabinet by 280 votes to 58; 233 votes were needed. PSD, PNL and UDMR voted in favour. PNL and UDMR signed agreements with Niculescu but hold no ministries and say they are in opposition. AUR and USR voted against, and AUR is the largest opposition force."
+      },
+      {
+        "name": "Senate (134)",
+        "control": "PSD-led minority government"
+      }
     ],
-    "judiciary": "Constitutional Court (annulled the 2024 presidential election) and High Court of Cassation.",
+    "judiciary": "Constitutional Court (annulled the 2024 presidential election) and High Court of Cassation and Justice.",
     "elections": [
-      { "name": "Presidential election (rerun)", "date": "2025-05-18", "status": "held" },
-      { "name": "Parliamentary election", "date": "2028-12", "status": "upcoming" }
+      {
+        "name": "Presidential election (rerun)",
+        "date": "2025-05-18",
+        "status": "held",
+        "note": "Nicușor Dan (independent) won the runoff against George Simion (AUR) with about 53.6% to 46.4%."
+      },
+      {
+        "name": "Parliamentary election",
+        "date": "2028-12",
+        "status": "upcoming"
+      },
+      {
+        "name": "Presidential election",
+        "date": "2030",
+        "status": "upcoming"
+      }
     ],
-    "synopsis": "The pro-European coalition collapsed in 2026 over austerity, and Bolojan's government fell to a no-confidence vote in May. After three earlier nominees failed, non-party diplomat Luca Niculescu, President Dan's fourth nominee, won parliament's approval on 20 October 2026 for a minority cabinet of PSD ministers and independents. President Dan has ruled out early elections.",
-    "policies": ["Deficit reduction to below 3% of GDP by 2030, through spending efficiency and better tax collection", "Flat income tax kept; minimum turnover tax (IMCA) abolished from 2027", "Pension indexation from 2027 and targeted support for low-income households", "Audit of central institutions to remove overlapping functions, instead of uniform staff cuts", "New energy generation and storage; completion of the Recovery and Resilience Plan (PNRR)", "Defence modernisation within NATO; support for Moldova's EU accession"],
-    "challenges": ["Fragile minority government", "Fiscal crisis and rating risk", "Strength of far-right AUR"],
-    "lastVerified": "2026-11-06"
+    "synopsis": "The pro-European coalition broke apart in 2026 over austerity, and Ilie Bolojan's government lost a no-confidence vote in May, after which it stayed on as a caretaker. Three earlier nominees failed to form a government. Non-party diplomat Luca Niculescu was then approved on 20 October 2026 to lead a minority cabinet of PSD ministers and independent technocrats, with outside support from PNL and UDMR.",
+    "policies": [
+      "Deficit reduction to below 3% of GDP by 2030, through spending efficiency and better tax collection",
+      "Flat income tax kept; minimum turnover tax (IMCA) abolished from 2027",
+      "Pension indexation from 2027 and targeted support for low-income households",
+      "Audit of central institutions to remove overlapping functions, instead of uniform staff cuts",
+      "Completion of the Recovery and Resilience Plan (PNRR) and new energy generation and storage; defence modernisation within NATO"
+    ],
+    "challenges": [
+      "Minority government that depends on outside support from PNL and UDMR",
+      "High budget deficit; sovereign rating at BBB-, the lowest investment grade, with a negative outlook (S&P affirmed it on 2 November 2026)",
+      "Strength of the AUR opposition",
+      "Distrust in politics after the 2024 election annulment and the 2026 government crisis"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Niculescu was approved as Prime Minister on 20 October 2026 by 280 votes to 58, with 233 needed. His cabinet is made up of PSD ministers and independents, and PNL and UDMR back it without holding ministries. Bolojan led a caretaker government until 20 October. S&P affirmed the BBB- rating with a negative outlook on 2 November 2026. Sources disagree on the split: 11 PSD and 7 independent ministers, or 12 and 6. I did not search for any events after mid-November 2026, such as a censure motion or the 2027 budget. I also could not re-check that President Dan ruled out early elections, so I removed that claim from the synopsis. The detailed programme items in 'policies' come from the existing record and were not checked again. The 2025 runoff percentages are from established knowledge and were not re-checked in this session. The leader stays headOfState because the President sets the main direction and the Prime Minister is a non-party nominee who relies on parliament."
   },
   {
-    "iso3": "BGR", "iso2": "bg", "numeric": "100", "name": "Bulgaria", "region": "Europe",
-    "system": "Unitary parliamentary republic", "systemType": "parliamentary-republic", "status": "stable",
+    "iso3": "BGR",
+    "iso2": "bg",
+    "numeric": "100",
+    "name": "Bulgaria",
+    "region": "Europe",
+    "system": "Unitary parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Iliana Iotova", "title": "President", "since": "2026-01-23" },
-      "headOfGovernment": { "name": "Rumen Radev", "title": "Prime Minister", "party": "Progressive Bulgaria", "since": "2026-05-08" },
-      "governingParties": ["Progressive Bulgaria (single-party majority)"]
+      "headOfState": {
+        "name": "Iliana Iotova",
+        "title": "President",
+        "since": "2026-01-23"
+      },
+      "headOfGovernment": {
+        "name": "Rumen Radev",
+        "title": "Prime Minister",
+        "party": "Progressive Bulgaria",
+        "since": "2026-05-08"
+      },
+      "governingParties": [
+        "Progressive Bulgaria (single-party majority)"
+      ]
     },
-    "legislature": [{ "name": "National Assembly (240)", "control": "Progressive Bulgaria majority (131 seats)", "detail": "First single-party majority government since 1990." }],
+    "legislature": [
+      {
+        "name": "National Assembly (240)",
+        "control": "Progressive Bulgaria majority (131 seats)",
+        "detail": "52nd National Assembly, elected 19 April 2026. It is the first outright single-party majority in the eight parliamentary elections held since 2021, and GERB–UDF is the next-largest group."
+      }
+    ],
     "judiciary": "Constitutional Court and Supreme Judicial Council; judicial reform long demanded by the EU.",
     "elections": [
-      { "name": "Snap parliamentary election", "date": "2026-04", "status": "held", "note": "Radev, who resigned the presidency to run, won outright." },
-      { "name": "Presidential election (1st round)", "date": "2026-10-25", "status": "held", "note": "Incumbent Iliana Iotova 34.8%, former caretaker PM Andrey Gyurov 32.0% and Kostadin Kostadinov (Revival) 12.6%, on a 23% turnout; no candidate won a majority." },
-      { "name": "Presidential runoff", "date": "2026-11-01", "status": "held", "note": "Iotova, with running mate Kiril Valchev, beat Gyurov 57.6% to 39.5% on a 28.6% turnout; Gyurov conceded. Her elected five-year term begins in January 2027." },
-      { "name": "Parliamentary election", "date": "2030", "status": "upcoming" }
+      {
+        "name": "Snap parliamentary election",
+        "date": "2026-04-19",
+        "status": "held",
+        "note": "Progressive Bulgaria, founded by former president Rumen Radev after he resigned the presidency, won about 44.5% of the vote and 131 of 240 seats, an outright majority. Parliament elected Radev's government on 8 May 2026."
+      },
+      {
+        "name": "Presidential election (1st round)",
+        "date": "2026-10-25",
+        "status": "held",
+        "note": "Incumbent Iliana Iotova 34.8%, former caretaker PM Andrey Gyurov 32.0% and Kostadin Kostadinov (Revival) 12.6%, on a 23% turnout; no candidate won a majority."
+      },
+      {
+        "name": "Presidential runoff",
+        "date": "2026-11-01",
+        "status": "held",
+        "note": "Final Central Election Commission result (2 Nov 2026): Iotova, with running mate Kiril Valchev, beat Gyurov and Georgi Kandev 57.6% to 39.5%; 2.95% chose 'I support no one'. Turnout was about 29% and Gyurov conceded. Iotova is the first woman elected president, and her five-year term starts on 22 January 2027."
+      },
+      {
+        "name": "Parliamentary election",
+        "date": "2030",
+        "status": "upcoming"
+      }
     ],
-    "synopsis": "Former president Rumen Radev became PM in May 2026 with a rare absolute majority, ending years of repeated elections. Iliana Iotova, his vice-president and president since he resigned, won the November 2026 presidential runoff, the first woman elected to the office. Bulgaria joined the euro on 1 January 2026.",
-    "policies": ["Anti-corruption and judicial overhaul", "Euro-area integration", "Cautious stance on military aid to Ukraine"],
-    "challenges": ["Very low turnout and voter disillusionment", "Corruption", "Concerns over Russia-friendly positions"],
-    "lastVerified": "2026-11-02",
-    "reviewNote": "Runoff results are near-final (Central Election Commission, 99.95% counted, 2 Nov 2026); confirm the official result."
+    "synopsis": "Former president Rumen Radev became prime minister on 8 May 2026 after his new Progressive Bulgaria party won an outright majority in April, ending a run of eight elections since 2021. Iliana Iotova, his vice-president who became president when he resigned in January 2026, won the November 2026 runoff and became the first woman elected to the office. Bulgaria joined the euro on 1 January 2026.",
+    "policies": [
+      "Anti-corruption and judicial overhaul",
+      "Euro-area integration",
+      "2027 budget package with a 3.5% deficit target",
+      "Cautious stance on military aid to Ukraine"
+    ],
+    "challenges": [
+      "Very low turnout and voter disillusionment",
+      "Corruption",
+      "Rising inflation (6.0% a year in October 2026)",
+      "Concerns over Russia-friendly positions"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: the final runoff result, Radev's government (elected 8 May 2026), 131 PB seats and Iotova's inauguration date. Not re-checked, so existing values are kept: the first-round percentages and 23% turnout, and the exact runoff turnout (28.6% in the old record; reports say about 29%). I removed the old claim of the 'first single-party majority government since 1990' because I could not confirm it. One source gives PB 130 seats; the IPU gives 131."
   },
   {
-    "iso3": "MDA", "iso2": "md", "numeric": "498", "name": "Moldova", "region": "Europe",
-    "system": "Unitary parliamentary republic", "systemType": "parliamentary-republic", "status": "stable",
+    "iso3": "MDA",
+    "iso2": "md",
+    "numeric": "498",
+    "name": "Moldova",
+    "region": "Europe",
+    "system": "Unitary parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "stable",
     "executive": {
       "leader": "headOfState",
-      "headOfState": { "name": "Maia Sandu", "title": "President", "party": "PAS", "since": "2020-12-24" },
-      "headOfGovernment": { "name": "Vasile Tofan", "title": "Prime Minister", "party": "Independent (PAS-backed)", "since": "2026-07-22" },
-      "governingParties": ["Party of Action and Solidarity (PAS)"]
-    },
-    "legislature": [{ "name": "Parliament (101)", "control": "PAS majority (55 seats)" }],
-    "judiciary": "Constitutional Court; ongoing vetting of judges.",
-    "elections": [
-      { "name": "Parliamentary election", "date": "2025-09-28", "status": "held", "note": "PAS kept its majority despite large-scale Russian interference." },
-      { "name": "Presidential election", "date": "2028-10", "status": "upcoming" }
-    ],
-    "synopsis": "Pro-EU PAS retained power in 2025, and Moldova is pressing ahead with EU accession negotiations. After Alexandru Munteanu resigned in July 2026, financier Vasile Tofan, nominated by President Sandu, won a confidence vote on 21 July with the votes of 53 PAS deputies.",
-    "policies": ["EU accession reforms", "Energy independence from Russia", "Judicial vetting"],
-    "challenges": ["Russian hybrid interference", "Transnistria and Gagauzia", "Poverty and energy prices"],
-    "lastVerified": "2026-11-06"
-  },
-  {
-    "iso3": "UKR", "iso2": "ua", "numeric": "804", "name": "Ukraine", "region": "Europe",
-    "system": "Unitary semi-presidential republic (under martial law)", "systemType": "semi-presidential", "status": "stable",
-    "executive": {
-      "leader": "headOfState",
-      "headOfState": { "name": "Volodymyr Zelensky", "title": "President", "party": "Servant of the People", "since": "2019-05-20" },
-      "headOfGovernment": { "name": "Sergii Koretskyi", "title": "Prime Minister", "party": "Independent", "since": "2026-07-16" },
-      "governingParties": ["Servant of the People"]
-    },
-    "legislature": [{ "name": "Verkhovna Rada (450)", "control": "Servant of the People majority", "detail": "Elections postponed under martial law." }],
-    "judiciary": "Constitutional Court and Supreme Court; anti-corruption bodies NABU/SAP.",
-    "elections": [
-      { "name": "Parliamentary election", "date": "2019-07-21", "status": "held" },
-      { "name": "Presidential & parliamentary elections", "date": "TBD", "status": "upcoming", "note": "Postponed while martial law is in force; to be held after hostilities end." }
-    ],
-    "synopsis": "Ukraine continues to resist Russia's full-scale invasion while negotiating over a possible ceasefire framework. In July 2026 parliament accepted Yulia Svyrydenko's resignation and appointed former Naftogaz head Sergii Koretskyi Prime Minister. Elections are suspended under martial law.",
-    "policies": ["Defence and drone production", "Securing Western financing and security guarantees", "EU accession reforms", "Anti-corruption (after 2025 NABU controversy)"],
-    "challenges": ["War and attacks on energy infrastructure", "Manpower and mobilisation", "Corruption scandals (Energoatom)"],
-    "lastVerified": "2026-11-06"
-  },
-  {
-    "iso3": "BLR", "iso2": "by", "numeric": "112", "name": "Belarus", "region": "Europe",
-    "system": "Unitary presidential republic (authoritarian)", "systemType": "presidential", "status": "stable",
-    "executive": {
-      "leader": "headOfState",
-      "headOfState": { "name": "Alexander Lukashenko", "title": "President", "party": "Independent (Belaya Rus)", "since": "1994" },
-      "headOfGovernment": { "name": "Alexander Turchin", "title": "Prime Minister", "since": "2025" },
-      "governingParties": ["Belaya Rus and pro-government parties"]
+      "headOfState": {
+        "name": "Maia Sandu",
+        "title": "President",
+        "party": "PAS",
+        "since": "2020-12-24"
+      },
+      "headOfGovernment": {
+        "name": "Vasile Tofan",
+        "title": "Prime Minister",
+        "party": "Independent (PAS-backed)",
+        "since": "2026-07-22"
+      },
+      "governingParties": [
+        "Party of Action and Solidarity (PAS)"
+      ]
     },
     "legislature": [
-      { "name": "House of Representatives (110)", "control": "Pro-Lukashenko" },
-      { "name": "Council of the Republic", "control": "Pro-Lukashenko" },
-      { "name": "All-Belarusian People's Assembly", "control": "Pro-Lukashenko (supreme representative body)" }
+      {
+        "name": "Parliament (101)",
+        "control": "PAS majority (55 seats)"
+      }
+    ],
+    "judiciary": "Constitutional Court; ongoing vetting of judges.",
+    "elections": [
+      {
+        "name": "Parliamentary election",
+        "date": "2025-09-28",
+        "status": "held",
+        "note": "PAS kept its majority with 55 of 101 seats despite large-scale Russian interference."
+      },
+      {
+        "name": "Presidential election",
+        "date": "2028-10",
+        "status": "upcoming"
+      },
+      {
+        "name": "Parliamentary election",
+        "date": "2029",
+        "status": "upcoming",
+        "note": "Due at the end of the four-year term of the parliament elected in September 2025; no date set."
+      }
+    ],
+    "synopsis": "Pro-EU PAS kept power in the 2025 parliamentary election, and Moldova is pressing ahead with EU accession negotiations. After Alexandru Munteanu resigned in July 2026, financier Vasile Tofan, nominated by President Sandu, won a confidence vote on 21 July with the votes of 53 PAS deputies.",
+    "policies": [
+      "EU accession reforms",
+      "Economic growth, investment attraction and deregulation",
+      "Energy independence from Russia",
+      "Judicial vetting"
+    ],
+    "challenges": [
+      "Russian hybrid interference",
+      "Transnistria and Gagauzia",
+      "Poverty and energy prices"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Verification was partial because the search tool hit its usage limit after one query. A Bruegel profile confirmed that Vasile Tofan has been Prime Minister since July 2026 and listed his priorities: growth, investment, deregulation and more efficient public spending. Those priorities were added to policies. The following could not be checked against sources and were kept as they were: Munteanu's resignation, the 21 July confidence vote and its 53 votes, the exact 22 July start date, the 55-seat PAS majority, the absence of political changes between 6 November and 1 December 2026, and the October 2028 presidential election date. The 2029 parliamentary election was added from the constitutional four-year term, not from a confirmed date. executive.leader stays headOfState because President Sandu leads PAS and nominated the Prime Minister, so the presidency remains the main centre of power in practice. Please re-run the check when searching is available."
+  },
+  {
+    "iso3": "UKR",
+    "iso2": "ua",
+    "numeric": "804",
+    "name": "Ukraine",
+    "region": "Europe",
+    "system": "Unitary semi-presidential republic (under martial law)",
+    "systemType": "semi-presidential",
+    "status": "stable",
+    "executive": {
+      "leader": "headOfState",
+      "headOfState": {
+        "name": "Volodymyr Zelensky",
+        "title": "President",
+        "party": "Servant of the People",
+        "since": "2019-05-20"
+      },
+      "headOfGovernment": {
+        "name": "Sergii Koretskyi",
+        "title": "Prime Minister",
+        "party": "Independent",
+        "since": "2026-07-16"
+      },
+      "governingParties": [
+        "Servant of the People"
+      ]
+    },
+    "legislature": [
+      {
+        "name": "Verkhovna Rada (450)",
+        "control": "Servant of the People majority",
+        "detail": "Elections postponed under martial law. On 16 July 2026 the Rada appointed Koretskyi Prime Minister with 289 votes and approved his cabinet the same day."
+      }
+    ],
+    "judiciary": "Constitutional Court and Supreme Court; anti-corruption bodies NABU/SAP.",
+    "elections": [
+      {
+        "name": "Parliamentary election",
+        "date": "2019-07-21",
+        "status": "held",
+        "note": "Servant of the People won an outright majority, the first single-party majority since independence."
+      },
+      {
+        "name": "Presidential & parliamentary elections",
+        "date": "TBD",
+        "status": "upcoming",
+        "note": "Postponed while martial law is in force. The Central Election Commission and a specialised working group concluded that elections in 2026 are not possible under current conditions."
+      }
+    ],
+    "synopsis": "Ukraine continues to resist Russia's full-scale invasion, now nearing its fifth year. In November 2026 US-mediated three-way talks with Russia resumed in Abu Dhabi for the first time since February, followed by talks with US and European officials, with no date set for the next round. In July 2026 parliament accepted Yulia Svyrydenko's resignation and appointed former Naftogaz head Sergii Koretskyi Prime Minister; elections remain suspended under martial law.",
+    "policies": [
+      "Defence and drone production",
+      "Strengthening the energy grid before winter",
+      "Peace negotiations and security guarantees with US and European partners",
+      "EU accession reforms",
+      "Anti-corruption (after 2025 NABU controversy)"
+    ],
+    "challenges": [
+      "War and attacks on energy and transport infrastructure",
+      "Manpower and mobilisation",
+      "Corruption scandals (Energoatom)",
+      "Postponed elections and questions over democratic legitimacy"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Svyrydenko's resignation was accepted on 14 July 2026; Koretskyi was appointed PM on 16 July 2026 with 289 votes; US-Russia-Ukraine talks were held in Abu Dhabi on 10-11 November 2026; elections in 2026 have been ruled out. Not confirmed because the search limit was reached: the current size of Servant of the People's Rada faction (majority status kept as before), the date of the latest martial-law extension, and any new corruption cases since early November. executive.leader is unchanged (headOfState) because the president still directs government policy and chose the new PM."
+  },
+  {
+    "iso3": "BLR",
+    "iso2": "by",
+    "numeric": "112",
+    "name": "Belarus",
+    "region": "Europe",
+    "system": "Unitary presidential republic (authoritarian)",
+    "systemType": "presidential",
+    "status": "stable",
+    "executive": {
+      "leader": "headOfState",
+      "headOfState": {
+        "name": "Alexander Lukashenko",
+        "title": "President",
+        "party": "Independent (Belaya Rus)",
+        "since": "1994-07-20"
+      },
+      "headOfGovernment": {
+        "name": "Alexander Turchin",
+        "title": "Prime Minister",
+        "since": "2025-03-10"
+      },
+      "governingParties": [
+        "Belaya Rus and pro-government parties"
+      ]
+    },
+    "legislature": [
+      {
+        "name": "House of Representatives (110)",
+        "control": "Pro-Lukashenko",
+        "detail": "Elected February 2024. All seats went to pro-government parties (led by Belaya Rus) and pro-government independents. No opposition parties are represented."
+      },
+      {
+        "name": "Council of the Republic",
+        "control": "Pro-Lukashenko"
+      },
+      {
+        "name": "All-Belarusian People's Assembly",
+        "control": "Pro-Lukashenko (supreme representative body)"
+      }
     ],
     "judiciary": "Courts controlled by the executive.",
     "elections": [
-      { "name": "Presidential election", "date": "2025-01-26", "status": "held", "note": "Lukashenko's seventh term; not recognised as free by the EU." },
-      { "name": "Parliamentary election", "date": "2029", "status": "upcoming" }
+      {
+        "name": "Presidential election",
+        "date": "2025-01-26",
+        "status": "held",
+        "note": "Lukashenko won a seventh term with about 87% of the official vote. The EU did not recognise the election as free or fair."
+      },
+      {
+        "name": "Parliamentary election",
+        "date": "2029",
+        "status": "upcoming"
+      },
+      {
+        "name": "Presidential election",
+        "date": "2030",
+        "status": "upcoming"
+      }
     ],
-    "synopsis": "Lukashenko is closely aligned with Moscow and hosts Russian tactical nuclear weapons, while releasing some political prisoners in deals with the US.",
-    "policies": ["Union State integration with Russia", "Limited prisoner releases for sanctions relief", "Repression of opposition"],
-    "challenges": ["Western sanctions", "Economic dependence on Russia", "Political prisoners"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "President Alexander Lukashenko has ruled Belarus since 1994 and won a seventh term in January 2025. He is closely aligned with Moscow and hosts Russian tactical nuclear weapons. In 2026 he released several groups of political prisoners, including 250 in March and 25 in September, in US-brokered deals for partial sanctions relief.",
+    "policies": [
+      "Union State integration with Russia",
+      "Releasing political prisoners in exchange for US sanctions relief",
+      "Repression of opposition and forced exile of freed prisoners"
+    ],
+    "challenges": [
+      "Western sanctions and restricted access to international finance",
+      "Economic dependence on Russia",
+      "Political prisoners",
+      "Socioeconomic strain"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Turchin was appointed Prime Minister on 10 March 2025; Lukashenko is still President; Belarus released 250 political prisoners on 19 March 2026 and 25 on 16 September 2026 in exchange for US sanctions relief. A search limit stopped further checks, so these are unconfirmed and kept from the existing record or general knowledge: the 2025 vote share, the 2024 House of Representatives seat breakdown, the 2029 and 2030 election dates (based on the constitutional terms), and news from mid-November 2026 onward. The 2030 presidential election was added from the constitutional five-year term. The leader is still headOfState because the President directs the government."
   }
 ]

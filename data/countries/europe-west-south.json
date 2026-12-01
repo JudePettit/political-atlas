@@ -1,449 +1,1434 @@
 [
   {
-    "iso3": "GBR", "iso2": "gb", "numeric": "826", "name": "United Kingdom", "region": "Europe",
-    "system": "Unitary parliamentary constitutional monarchy", "systemType": "parliamentary-monarchy", "status": "stable",
+    "iso3": "GBR",
+    "iso2": "gb",
+    "numeric": "826",
+    "name": "United Kingdom",
+    "region": "Europe",
+    "system": "Unitary parliamentary constitutional monarchy",
+    "systemType": "parliamentary-monarchy",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Charles III", "title": "King", "since": "2022" },
-      "headOfGovernment": { "name": "Andy Burnham", "title": "Prime Minister", "party": "Labour", "since": "2026-07" },
-      "governingParties": ["Labour"]
+      "headOfState": {
+        "name": "Charles III",
+        "title": "King",
+        "since": "2022-09-08"
+      },
+      "headOfGovernment": {
+        "name": "Andy Burnham",
+        "title": "Prime Minister",
+        "party": "Labour",
+        "since": "2026-07-20"
+      },
+      "governingParties": [
+        "Labour"
+      ]
     },
     "legislature": [
-      { "name": "House of Commons (650)", "control": "Labour majority", "detail": "Large majority from the July 2024 landslide; Reform UK leads many national polls." },
-      { "name": "House of Lords", "control": "No overall control", "detail": "Appointed; hereditary peers being removed by 2025–26 legislation." }
+      {
+        "name": "House of Commons (650)",
+        "control": "Labour majority",
+        "detail": "Large majority from the July 2024 landslide; Reform UK leads many national polls."
+      },
+      {
+        "name": "House of Lords",
+        "control": "No overall control",
+        "detail": "Appointed; hereditary peers being removed by 2025–26 legislation."
+      }
     ],
     "judiciary": "Supreme Court of the United Kingdom; separate Scottish legal system.",
     "elections": [
-      { "name": "General election", "date": "2024-07-04", "status": "held", "note": "Labour landslide under Keir Starmer." },
-      { "name": "Scottish, Welsh & English local elections", "date": "2026-05-07", "status": "held", "note": "Heavy Labour losses triggered Starmer's exit." },
-      { "name": "Labour leadership (Burnham elected unopposed)", "date": "2026-07-17", "status": "held" },
-      { "name": "General election (latest)", "date": "2029-08", "status": "upcoming" }
+      {
+        "name": "General election",
+        "date": "2024-07-04",
+        "status": "held",
+        "note": "Labour landslide under Keir Starmer."
+      },
+      {
+        "name": "Scottish, Welsh & English local elections",
+        "date": "2026-05-07",
+        "status": "held",
+        "note": "Heavy Labour losses triggered Starmer's exit."
+      },
+      {
+        "name": "Labour leadership election",
+        "date": "2026-07-17",
+        "status": "held",
+        "note": "Andy Burnham elected unopposed; appointed Prime Minister by the King on 20 July 2026."
+      },
+      {
+        "name": "General election (latest)",
+        "date": "2029-08",
+        "status": "upcoming"
+      }
     ],
-    "synopsis": "Keir Starmer resigned as Labour leader after disastrous May 2026 local elections; Andy Burnham, returning to Parliament via the Makerfield by-election, became Labour leader unopposed and Prime Minister in July 2026. He is trying to reset the government's direction against a strong challenge from Reform UK.",
-    "policies": ["Growth, housing and planning reform", "Public service and NHS recovery", "Closer post-Brexit relations with the EU", "Defence spending increase and support for Ukraine"],
-    "challenges": ["Weak polling and rise of Reform UK", "Tight public finances", "Irregular migration (small boats)", "Union tensions after the 2026 Scottish and Welsh elections"],
-    "lastVerified": "2026-10-25",
-    "reviewNote": "Confirm Burnham's appointment date and cabinet."
+    "synopsis": "Keir Starmer resigned as Labour leader after heavy losses in the May 2026 elections. Andy Burnham, who left the Greater Manchester mayoralty and returned to Parliament via the Makerfield by-election, was elected Labour leader unopposed on 17 July 2026 and became Prime Minister on 20 July. His government is trying to reset Labour's direction as Reform UK leads many national polls.",
+    "policies": [
+      "Growth, reindustrialisation, housing and planning reform",
+      "Proposed public ownership of water, energy and transport services",
+      "Public service, NHS and social care recovery",
+      "Closer post-Brexit relations with the EU",
+      "Defence spending increase and support for Ukraine"
+    ],
+    "challenges": [
+      "Weak polling and rise of Reform UK",
+      "Tight public finances",
+      "Irregular migration (small boats)",
+      "Union tensions after the 2026 Scottish and Welsh elections"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed (Wikipedia, Britannica): Burnham elected Labour leader unopposed on 2026-07-17 and became PM on 2026-07-20. Search limits stopped further checks, so these were kept as they were and not verified: the House of Commons majority and seat details, the status of the House of Lords hereditary peers legislation, the detailed results of the May 2026 Scottish and Welsh elections, the Makerfield by-election details, the cabinet beyond First Secretary Louise Haigh, and any developments from August to November 2026."
   },
   {
-    "iso3": "IRL", "iso2": "ie", "numeric": "372", "name": "Ireland", "region": "Europe",
-    "system": "Unitary parliamentary republic", "systemType": "parliamentary-republic", "status": "stable",
+    "iso3": "IRL",
+    "iso2": "ie",
+    "numeric": "372",
+    "name": "Ireland",
+    "region": "Europe",
+    "system": "Unitary parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Catherine Connolly", "title": "President", "party": "Independent (left-backed)", "since": "2025-11-11" },
-      "headOfGovernment": { "name": "Micheál Martin", "title": "Taoiseach", "party": "Fianna Fáil", "since": "2025-01-23" },
-      "governingParties": ["Fianna Fáil", "Fine Gael", "Regional Independents"]
+      "headOfState": {
+        "name": "Catherine Connolly",
+        "title": "President",
+        "party": "Independent (left-backed)",
+        "since": "2025-11-11"
+      },
+      "headOfGovernment": {
+        "name": "Micheál Martin",
+        "title": "Taoiseach",
+        "party": "Fianna Fáil",
+        "since": "2025-01-23"
+      },
+      "governingParties": [
+        "Fianna Fáil",
+        "Fine Gael",
+        "Regional Independents"
+      ]
     },
     "legislature": [
-      { "name": "Dáil Éireann (174)", "control": "FF–FG coalition with independents", "detail": "Sinn Féin is the main opposition." },
-      { "name": "Seanad Éireann (60)", "control": "Government majority" }
+      {
+        "name": "Dáil Éireann (174)",
+        "control": "FF–FG coalition with independents",
+        "detail": "Fianna Fáil has 48 seats and Fine Gael 38, for 86 together. That is short of the 88 needed for a majority, so the government depends on independent TDs. On 22 May 2026 there were two by-elections. Fine Gael won Galway West (Seán Kyne) and the Social Democrats won Dublin Central (Daniel Ennis). Sinn Féin is the main opposition."
+      },
+      {
+        "name": "Seanad Éireann (60)",
+        "control": "Government majority",
+        "detail": "A 2026 Seanad by-election filled the seat Seán Kyne left when he was elected to the Dáil."
+      }
     ],
     "judiciary": "Supreme Court of Ireland.",
     "elections": [
-      { "name": "General election", "date": "2024-11-29", "status": "held" },
-      { "name": "Presidential election", "date": "2025-10-24", "status": "held", "note": "Connolly won decisively." },
-      { "name": "General election (latest)", "date": "2030", "status": "upcoming", "note": "Simon Harris (FG) due to rotate in as Taoiseach in Nov 2027." }
+      {
+        "name": "General election",
+        "date": "2024-11-29",
+        "status": "held",
+        "note": "Fianna Fáil came first. FF and FG formed a coalition backed by independent TDs, and Micheál Martin became Taoiseach on 23 January 2025."
+      },
+      {
+        "name": "Presidential election",
+        "date": "2025-10-24",
+        "status": "held",
+        "note": "Catherine Connolly, an independent backed by left-wing parties, won decisively. She took office on 11 November 2025."
+      },
+      {
+        "name": "Dáil by-elections (Galway West and Dublin Central)",
+        "date": "2026-05-22",
+        "status": "held",
+        "note": "Fine Gael's Seán Kyne won Galway West, the seat left vacant when Connolly became President. The Social Democrats' Daniel Ennis won Dublin Central, the seat left vacant when Paschal Donohoe resigned."
+      },
+      {
+        "name": "General election (latest)",
+        "date": "2030",
+        "status": "upcoming",
+        "note": "Must be held by early 2030 at the latest. Under the coalition deal, Simon Harris (FG) is due to take over as Taoiseach on 16 November 2027."
+      }
     ],
-    "synopsis": "A centre-right Fianna Fáil–Fine Gael coalition governs with independent support, with a planned rotation of Taoiseach to Simon Harris in late 2027.",
-    "policies": ["Housing supply expansion", "Managing large corporate-tax surpluses (sovereign funds)", "Ireland's 2026 EU Council presidency (Jul–Dec)"],
-    "challenges": ["Housing crisis", "Exposure to US tariffs and pharma/tech firms", "Infrastructure bottlenecks", "Migration debate"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "A centre-right Fianna Fáil–Fine Gael coalition led by Taoiseach Micheál Martin governs with the support of independent TDs. Tánaiste Simon Harris is also Minister for Finance and is due to become Taoiseach in November 2027. Ireland holds the presidency of the Council of the EU from July to December 2026.",
+    "policies": [
+      "Housing supply expansion",
+      "Budget 2027: a smaller spending package with changes to tax, welfare, housing and childcare",
+      "Managing large corporate-tax surpluses (sovereign funds)",
+      "Ireland's EU Council presidency (Jul–Dec 2026), including hosting the European Political Community summit and an informal European Council in Dublin in November 2026"
+    ],
+    "challenges": [
+      "Housing crisis",
+      "Exposure to US tariffs and pharma/tech firms",
+      "Infrastructure bottlenecks",
+      "Migration debate",
+      "The government depends on independent TDs because FF and FG together lack a Dáil majority"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Martin is still Taoiseach (he hosted an informal European Council on 13 November 2026); Harris (FG) is due to take over as Taoiseach on 16 November 2027; the results of the 22 May 2026 by-elections; FF has 48 seats and FG 38; and Harris replaced Donohoe as Finance Minister in November 2025 and delivered Budget 2027. Not confirmed: the exact number of independents in the Dáil after May 2026 and the exact Seanad seat numbers. The existing descriptions are kept for these."
   },
   {
-    "iso3": "FRA", "iso2": "fr", "numeric": "250", "name": "France", "region": "Europe",
-    "system": "Unitary semi-presidential republic", "systemType": "semi-presidential", "status": "in-flux",
+    "iso3": "FRA",
+    "iso2": "fr",
+    "numeric": "250",
+    "name": "France",
+    "region": "Europe",
+    "system": "Unitary semi-presidential republic",
+    "systemType": "semi-presidential",
+    "status": "stable",
     "executive": {
       "leader": "headOfState",
-      "headOfState": { "name": "Emmanuel Macron", "title": "President", "party": "Renaissance", "since": "2017" },
-      "headOfGovernment": { "name": "Sébastien Lecornu", "title": "Prime Minister", "party": "Renaissance", "since": "2025-09 (reappointed 2025-10)" },
-      "governingParties": ["Renaissance", "MoDem", "Horizons", "Les Républicains (partial)"]
+      "headOfState": {
+        "name": "Emmanuel Macron",
+        "title": "President",
+        "party": "Renaissance",
+        "since": "2017"
+      },
+      "headOfGovernment": {
+        "name": "Sébastien Lecornu",
+        "title": "Prime Minister",
+        "party": "Renaissance",
+        "since": "2025-09 (reappointed 2025-10)"
+      },
+      "governingParties": [
+        "Renaissance",
+        "MoDem",
+        "Horizons",
+        "Les Républicains (partial)"
+      ]
     },
     "legislature": [
-      { "name": "National Assembly (577)", "control": "Hung parliament", "detail": "Left alliance, Macron's centrists and the RN–allies bloc each lack a majority; governments survive via abstentions." },
-      { "name": "Senate (348)", "control": "Centre-right (LR and centrists)" }
+      {
+        "name": "National Assembly (577)",
+        "control": "Hung parliament",
+        "detail": "The left alliance, Macron's centrists and the RN–allies bloc each lack a majority. The minority Lecornu government survives because opposition groups abstain, and a censure motion needs 289 votes."
+      },
+      {
+        "name": "Senate (348)",
+        "control": "Centre-right (LR and centrists)"
+      }
     ],
     "judiciary": "Constitutional Council, Court of Cassation and Council of State.",
     "elections": [
-      { "name": "Snap legislative election", "date": "2024-07-07", "status": "held" },
-      { "name": "Municipal elections", "date": "2026-03", "status": "held" },
-      { "name": "Presidential election (1st round)", "date": "2027-04", "status": "upcoming", "note": "Macron is term-limited. On 7 July 2026 the Paris Court of Appeal upheld Marine Le Pen's embezzlement conviction but cut her ineligibility to 45 months, two-thirds suspended, clearing her to run; she is the National Rally's candidate (campaign launched 8 July 2026) while appealing to the Court of Cassation. Jordan Bardella, RN president, backs her." }
+      {
+        "name": "Snap legislative election",
+        "date": "2024-07-07",
+        "status": "held",
+        "note": "Second round of the election called after Macron dissolved the Assembly in June 2024. No bloc won a majority: the left-wing New Popular Front came first, Macron's Ensemble second and the RN with its allies third."
+      },
+      {
+        "name": "Municipal elections",
+        "date": "2026-03",
+        "status": "held",
+        "note": "Held on 15 and 22 March 2026, with turnout of about 57%. The traditional left and right made gains. Socialist Emmanuel Grégoire won Paris, succeeding Anne Hidalgo, and the far right won Nice."
+      },
+      {
+        "name": "Presidential election (1st round)",
+        "date": "2027-04-18",
+        "status": "upcoming",
+        "note": "The government set the dates on 1 July 2026. Macron is term-limited. On 7 July 2026 the Paris Court of Appeal upheld Marine Le Pen's embezzlement conviction but cut her ineligibility from five years to 45 months, with 30 suspended, which keeps her eligible to run. Le Pen is reported to be the National Rally's candidate while she appeals to the Court of Cassation, and RN president Jordan Bardella backs her. Former prime minister Dominique de Villepin declared his candidacy on 20 November 2026."
+      },
+      {
+        "name": "Presidential election (2nd round)",
+        "date": "2027-05-02",
+        "status": "upcoming",
+        "note": "Run-off between the top two candidates if no one wins an absolute majority in the first round."
+      }
     ],
-    "synopsis": "France has cycled through prime ministers since the 2024 snap election produced a hung parliament. Budget consolidation and the 2027 presidential succession dominate.",
-    "policies": ["Deficit reduction through difficult budgets", "Pension reform (partially suspended as a concession)", "European defence and support for Ukraine"],
-    "challenges": ["Government instability and no-confidence threats", "High deficit and debt; rating downgrades", "Rise of the National Rally"],
-    "lastVerified": "2026-11-25",
-    "reviewNote": "Prime minister status not verified for 2026 — confirm."
+    "synopsis": "France has had a run of short-lived prime ministers since the 2024 snap election produced a hung parliament. Prime Minister Sébastien Lecornu leads a minority government that relies on opposition abstentions. The 2027 budget and the race to succeed Macron in April–May 2027 dominate politics.",
+    "policies": [
+      "Deficit reduction; the 2027 budget is being negotiated with parliamentary groups, with Article 49.3 kept in reserve",
+      "Pension reform (partially suspended as a concession)",
+      "European defence and support for Ukraine"
+    ],
+    "challenges": [
+      "No majority in the Assembly and threats of censure over the 2027 budget from the left and the RN",
+      "High deficit and debt, rating downgrades and weak economic growth",
+      "Rise of the National Rally ahead of the 2027 presidential election",
+      "Political fragmentation and a crowded presidential field"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Status changed from in-flux to stable: Lecornu was still prime minister in late November 2026 and is negotiating the 2027 budget, so his government is neither being formed nor caretaker, though a censure motion is possible. Confirmed: Lecornu as PM, the 2027 presidential dates (18 April and 2 May), the 2026 municipal results and the Le Pen appeal ruling. Le Pen's ineligibility was cut to 45 months with 30 suspended; the existing note said two-thirds suspended, which matches. Not confirmed, so existing values kept: the September 2026 partial Senate renewal (its result is not recorded and Senate control is unchanged); the exact makeup of the governing coalition; and whether Le Pen launched her campaign on 8 July 2026 and lodged a Court of Cassation appeal. CBS reported that the appeal ruling's conditions include an electronic tag, which she had rejected; check whether she is still the RN candidate."
   },
   {
-    "iso3": "DEU", "iso2": "de", "numeric": "276", "name": "Germany", "region": "Europe",
-    "system": "Federal parliamentary republic", "systemType": "parliamentary-republic", "status": "stable",
+    "iso3": "DEU",
+    "iso2": "de",
+    "numeric": "276",
+    "name": "Germany",
+    "region": "Europe",
+    "system": "Federal parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Frank-Walter Steinmeier", "title": "Federal President", "party": "SPD (non-partisan in office)", "since": "2017" },
-      "headOfGovernment": { "name": "Friedrich Merz", "title": "Federal Chancellor", "party": "CDU", "since": "2025-05-06" },
-      "governingParties": ["CDU/CSU", "SPD"]
+      "headOfState": {
+        "name": "Frank-Walter Steinmeier",
+        "title": "Federal President",
+        "party": "SPD (non-partisan in office)",
+        "since": "2017"
+      },
+      "headOfGovernment": {
+        "name": "Friedrich Merz",
+        "title": "Federal Chancellor",
+        "party": "CDU",
+        "since": "2025-05-06"
+      },
+      "governingParties": [
+        "CDU/CSU",
+        "SPD"
+      ]
     },
     "legislature": [
-      { "name": "Bundestag (630)", "control": "CDU/CSU–SPD coalition (328 seats)", "detail": "AfD is the largest opposition party." },
-      { "name": "Bundesrat (69)", "control": "Represents state governments; no fixed majority" }
+      {
+        "name": "Bundestag (630)",
+        "control": "CDU/CSU–SPD coalition (328 seats)",
+        "detail": "AfD is the largest opposition party."
+      },
+      {
+        "name": "Bundesrat (69)",
+        "control": "Represents state governments; no fixed majority"
+      }
     ],
     "judiciary": "Federal Constitutional Court (Karlsruhe) with strong judicial review.",
     "elections": [
-      { "name": "Federal election", "date": "2025-02-23", "status": "held" },
-      { "name": "State elections (BW, RP, ST, MV, Berlin)", "date": "2026-09-20", "status": "held", "note": "Five state elections across 2026 (March–September)." },
-      { "name": "Federal Convention (presidential election)", "date": "2027-01-30", "status": "upcoming", "note": "18th Federal Convention, Reichstag building, Berlin; the date was set on 26 February 2026 by the President of the Bundestag, Julia Klöckner. Ilse Aigner (CSU), President of the Bavarian Landtag, is the candidate of the CDU and CSU and is backed by the SPD and the Greens. AfD candidate: Thomas Berthold, former footballer, not a party member (announced 14 November 2026)." },
-      { "name": "Federal election", "date": "2029", "status": "upcoming" }
+      {
+        "name": "Federal election",
+        "date": "2025-02-23",
+        "status": "held"
+      },
+      {
+        "name": "State elections (BW, RP, ST, MV, Berlin)",
+        "date": "2026-09-20",
+        "status": "held",
+        "note": "Five state elections across 2026 (March–September). Saxony-Anhalt (6 Sep): AfD first with 43.8%, CDU 17.2%, BSW entered the Landtag with 5.3%, FDP failed the 5% threshold. Mecklenburg-Vorpommern (20 Sep): AfD 38.2% (32 of 71 seats), SPD 35.5% (29), Left 6.5%, Greens 5.7%. Berlin (20 Sep): Left first with 25.7% (47 of 158 seats), CDU 18.8%, AfD 16.3%, Greens 14.3%, SPD 12.1%."
+      },
+      {
+        "name": "Federal Convention (presidential election)",
+        "date": "2027-01-30",
+        "status": "upcoming",
+        "note": "18th Federal Convention, Reichstag building, Berlin; the date was set on 26 February 2026 by the President of the Bundestag, Julia Klöckner. Steinmeier's second term ends in March 2027 and he cannot run again. Ilse Aigner (CSU), President of the Bavarian Landtag since 2018, is the joint candidate of the CDU and CSU, put forward by Chancellor Merz, and is backed by the SPD and the Greens. AfD candidate: Thomas Berthold, 1990 World Cup winner and former footballer, running as a non-party candidate (announced 14 November 2026 by AfD co-leader Tino Chrupalla)."
+      },
+      {
+        "name": "Federal election",
+        "date": "2029",
+        "status": "upcoming"
+      }
     ],
-    "synopsis": "Merz leads a grand coalition with the SPD after loosening the debt brake for defence and infrastructure. The government is trying to revive a stagnant economy while the AfD polls strongly.",
-    "policies": ["€500bn infrastructure fund and exemption of defence from the debt brake", "Tighter migration and border controls", "Military expansion and new military service model", "Economic competitiveness and bureaucracy reduction"],
-    "challenges": ["Economic stagnation and industrial decline", "AfD strength, especially in the east", "Coalition friction on welfare and pensions"],
-    "lastVerified": "2026-11-25",
-    "reviewNote": "Federal Convention date from the Bundestag's press release of 26 Feb 2026. Candidates from ZDF (13 Nov 2026) and ran.de (14 Nov 2026): the Union nominated Ilse Aigner, with the SPD and the Greens backing her; the AfD named Thomas Berthold, who runs as a non-party candidate. The date of Aigner's nomination was not confirmed."
+    "synopsis": "Merz leads a CDU/CSU–SPD coalition, in office since May 2025, which loosened the debt brake for defence and infrastructure. The government is trying to revive a stagnant economy while the AfD polls strongly. In September 2026 the AfD came first in the Saxony-Anhalt and Mecklenburg-Vorpommern state elections, and the CDU lost heavily in Saxony-Anhalt.",
+    "policies": [
+      "€500bn infrastructure fund and exemption of defence from the debt brake",
+      "Tighter migration and border controls",
+      "Military expansion and new military service model",
+      "Economic competitiveness, bureaucracy reduction and energy-cost relief (partial electricity tax cut)"
+    ],
+    "challenges": [
+      "Economic stagnation and industrial decline",
+      "AfD strength, especially in the east, where it won the 2026 Saxony-Anhalt and Mecklenburg-Vorpommern elections",
+      "Weak Union poll ratings and coalition friction over the budget, pensions and energy prices"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Merz is still Chancellor and is keeping the coalition with the SPD (Bundestag, FLZ). Aigner's and Berthold's candidacies and the 30 Jan 2027 date confirmed (LpB BW, CDU.de, Berliner Zeitung, Tagesspiegel, ZDF). Saxony-Anhalt, Mecklenburg-Vorpommern and Berlin results taken from Wikipedia, the MV Landtag, wahl-radar, koalitions-rechner and statistiken-aktuell. Not confirmed because the search limit was reached: (1) Baden-Württemberg (8 Mar) and Rhineland-Palatinate (22 Mar) results and the new state governments, including who governs Saxony-Anhalt, MV and Berlin after the elections; (2) the current Bundestag seat split (328 kept); (3) a reported third presidential candidate, Gabriele Krone-Schmalz (BSW), found only on Wikipedia and so left out; (4) the date of Aigner's nomination."
   },
   {
-    "iso3": "NLD", "iso2": "nl", "numeric": "528", "name": "Netherlands", "region": "Europe",
-    "system": "Parliamentary constitutional monarchy", "systemType": "parliamentary-monarchy", "status": "stable",
+    "iso3": "NLD",
+    "iso2": "nl",
+    "numeric": "528",
+    "name": "Netherlands",
+    "region": "Europe",
+    "system": "Parliamentary constitutional monarchy",
+    "systemType": "parliamentary-monarchy",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Willem-Alexander", "title": "King", "since": "2013" },
-      "headOfGovernment": { "name": "Rob Jetten", "title": "Prime Minister", "party": "D66", "since": "2026-02-23" },
-      "governingParties": ["D66", "VVD", "CDA"]
+      "headOfState": {
+        "name": "Willem-Alexander",
+        "title": "King",
+        "since": "2013"
+      },
+      "headOfGovernment": {
+        "name": "Rob Jetten",
+        "title": "Prime Minister",
+        "party": "D66",
+        "since": "2026-02-23"
+      },
+      "governingParties": [
+        "D66",
+        "VVD",
+        "CDA"
+      ]
     },
     "legislature": [
-      { "name": "House of Representatives (150)", "control": "Minority coalition (66 seats)", "detail": "Needs opposition support bill by bill; PVV and GL–PvdA lead the opposition." },
-      { "name": "Senate (75)", "control": "No government majority" }
+      {
+        "name": "House of Representatives (150)",
+        "control": "Minority coalition (66 seats)",
+        "detail": "Needs opposition support bill by bill. The main opposition groups are PRO (Progressief Nederland, formed in 2026 when GroenLinks and PvdA merged), the PVV and the Markuszower Group, which seven MPs formed after leaving the PVV in January 2026. In November 2026 the amended 2027 tax plan passed 76–150 with the support of D66, CDA, PRO and Volt, while the VVD voted against."
+      },
+      {
+        "name": "Senate (75)",
+        "control": "No government majority",
+        "detail": "The Senate is due to vote on the 2027 tax plan in the week before Christmas 2026. The provincial councils elected in March 2027 will elect a new Senate in May 2027."
+      }
     ],
     "judiciary": "Supreme Court; Dutch courts cannot review laws for constitutionality.",
     "elections": [
-      { "name": "General election", "date": "2025-10-29", "status": "held", "note": "D66 narrowly edged out the PVV." },
-      { "name": "Municipal elections", "date": "2026-03-18", "status": "held" },
-      { "name": "Provincial / Senate elections", "date": "2027-03", "status": "upcoming" }
+      {
+        "name": "General election",
+        "date": "2025-10-29",
+        "status": "held",
+        "note": "D66 narrowly edged out the PVV."
+      },
+      {
+        "name": "Municipal elections",
+        "date": "2026-03-18",
+        "status": "held"
+      },
+      {
+        "name": "Provincial and water board elections (indirectly determine the Senate)",
+        "date": "2027-03-17",
+        "status": "upcoming",
+        "note": "The new provincial councils elect the Senate in May 2027."
+      }
     ],
-    "synopsis": "Rob Jetten, the youngest PM in Dutch history, leads a centrist minority cabinet that must negotiate every bill. Planned health and welfare savings face strong opposition.",
-    "policies": ["Housing construction push", "Health and welfare cost containment", "Stricter but managed migration policy", "Climate and nitrogen policy"],
-    "challenges": ["Governing as a minority", "Housing shortage", "Nitrogen permit gridlock"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "Rob Jetten, the youngest prime minister in Dutch history, leads a D66–VVD–CDA minority cabinet that must find support bill by bill. In November 2026 the coalition nearly broke up after D66 and CDA agreed changes to the 2027 tax plan with PRO and Volt and the VVD voted against them. After four days of crisis talks, the three parties agreed to carry on.",
+    "policies": [
+      "Housing construction push",
+      "Tax shift: higher wealth tax used to fund income tax cuts (2027 tax plan)",
+      "Health and welfare cost containment",
+      "Stricter but managed migration and asylum policy",
+      "Climate and nitrogen policy"
+    ],
+    "challenges": [
+      "Governing as a minority, with tensions inside the coalition after the tax plan dispute",
+      "Getting the 2027 tax plan through the Senate",
+      "Housing shortage",
+      "Nitrogen permit gridlock",
+      "Economic effects of instability in the Middle East"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: the Jetten cabinet (D66, VVD, CDA) has been in office since 23 Feb 2026 and survived the November 2026 tax plan crisis without any new party joining the coalition, so status stays stable. GL–PvdA merged into PRO in June/July 2026, and seven MPs left the PVV in January 2026 to form the Markuszower Group. Provincial elections are confirmed for 17 Mar 2027. Not independently checked: current seat totals (the coalition's 66 seats is kept from the 2025 result, and the PVV's reduced total after the split is not given), the national results of the 2026 municipal elections, and any events after mid-November 2026. Executive leader is unchanged."
   },
   {
-    "iso3": "BEL", "iso2": "be", "numeric": "056", "name": "Belgium", "region": "Europe",
-    "system": "Federal parliamentary constitutional monarchy", "systemType": "parliamentary-monarchy", "status": "stable",
+    "iso3": "BEL",
+    "iso2": "be",
+    "numeric": "056",
+    "name": "Belgium",
+    "region": "Europe",
+    "system": "Federal parliamentary constitutional monarchy",
+    "systemType": "parliamentary-monarchy",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Philippe", "title": "King", "since": "2013" },
-      "headOfGovernment": { "name": "Bart De Wever", "title": "Prime Minister", "party": "N-VA", "since": "2025-02-03" },
-      "governingParties": ["N-VA", "MR", "Les Engagés", "Vooruit", "CD&V"]
+      "headOfState": {
+        "name": "Philippe",
+        "title": "King",
+        "since": "2013"
+      },
+      "headOfGovernment": {
+        "name": "Bart De Wever",
+        "title": "Prime Minister",
+        "party": "N-VA",
+        "since": "2025-02-03"
+      },
+      "governingParties": [
+        "N-VA",
+        "MR",
+        "Les Engagés",
+        "Vooruit",
+        "CD&V"
+      ]
     },
     "legislature": [
-      { "name": "Chamber of Representatives (150)", "control": "'Arizona' coalition (81 seats)" },
-      { "name": "Senate (60)", "control": "Indirectly elected" }
+      {
+        "name": "Chamber of Representatives (150)",
+        "control": "'Arizona' coalition (81 seats)"
+      },
+      {
+        "name": "Senate (60)",
+        "control": "Indirectly elected"
+      }
     ],
     "judiciary": "Constitutional Court, Court of Cassation, Council of State.",
     "elections": [
-      { "name": "Federal, regional & EU elections", "date": "2024-06-09", "status": "held" },
-      { "name": "Federal election", "date": "2029-06", "status": "upcoming" }
+      {
+        "name": "Federal, regional & EU elections",
+        "date": "2024-06-09",
+        "status": "held",
+        "note": "N-VA came first. The five-party 'Arizona' coalition (N-VA, MR, Les Engagés, Vooruit, CD&V) took office under Bart De Wever on 3 February 2025."
+      },
+      {
+        "name": "Federal election",
+        "date": "2029-06",
+        "status": "upcoming"
+      }
     ],
-    "synopsis": "Flemish nationalist De Wever leads a five-party centre-right coalition that is deadlocked over the multi-year budget. He offered his resignation on 2 November 2026 after the talks failed; the King refused it on 6 November and sent the coalition back to negotiate, and on 23 November no decisive progress had been made.",
-    "policies": ["Pension and unemployment-benefit reform", "Budget consolidation", "Raising defence spending", "Stricter migration"],
-    "challenges": ["Coalition deadlock over the multi-year budget", "Union strikes against reforms", "Deficit above EU limits", "Brussels governance deadlock"],
-    "lastVerified": "2026-11-25"
+    "synopsis": "Flemish nationalist Bart De Wever leads a five-party centre-right coalition that has been deadlocked over the federal budget, which aims to save about €10 billion by 2029. He offered his resignation on 2 November 2026 after talks collapsed. King Philippe refused it on 6 November and later gave the coalition more time, and on 24 November the party leaders agreed to raise the planned budget effort to €13 billion.",
+    "policies": [
+      "Multi-year budget consolidation, including a 2027 budget",
+      "Pension and unemployment-benefit reform",
+      "Raising defence spending",
+      "Stricter migration and asylum rules"
+    ],
+    "challenges": [
+      "Coalition disagreements over budget savings and taxes",
+      "Deficit of around 5% of GDP, above EU limits, and pressure on bond markets",
+      "Union strikes against pension and welfare reforms",
+      "Brussels-region governance deadlock"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: De Wever offered his resignation on 2 Nov 2026 and the King refused it on 6 Nov, sending the coalition back to talks with a 16 Nov deadline that was later extended. Party leaders then agreed on 24 Nov to raise the budget effort to €13bn after a failed round of talks on 23 Nov. Status stays 'stable' because the resignation was refused and the government remains in full office, not caretaker. Not confirmed: whether a final 2027 or multi-year budget deal was adopted between 25 Nov and 1 Dec, and the exact coalition seat count. 81 is kept from the existing record; the 2024 seat totals of the five parties may add up to 82, so this needs checking. Search limits stopped further checks."
   },
   {
-    "iso3": "LUX", "iso2": "lu", "numeric": "442", "name": "Luxembourg", "region": "Europe",
-    "system": "Parliamentary constitutional monarchy (grand duchy)", "systemType": "parliamentary-monarchy", "status": "stable",
+    "iso3": "LUX",
+    "iso2": "lu",
+    "numeric": "442",
+    "name": "Luxembourg",
+    "region": "Europe",
+    "system": "Parliamentary constitutional monarchy (grand duchy)",
+    "systemType": "parliamentary-monarchy",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Guillaume V", "title": "Grand Duke", "since": "2025-10-03" },
-      "headOfGovernment": { "name": "Luc Frieden", "title": "Prime Minister", "party": "CSV", "since": "2023-11" },
-      "governingParties": ["CSV", "DP"]
-    },
-    "legislature": [{ "name": "Chamber of Deputies (60)", "control": "CSV–DP coalition (35 seats)" }],
-    "judiciary": "Constitutional Court and Superior Court of Justice.",
-    "elections": [
-      { "name": "General election", "date": "2023-10-08", "status": "held" },
-      { "name": "General election", "date": "2028-10", "status": "upcoming" }
-    ],
-    "synopsis": "A centre-right CSV–DP government governs a wealthy financial centre; Grand Duke Guillaume succeeded his father Henri in October 2025.",
-    "policies": ["Housing affordability", "Pension reform", "Tax relief for middle incomes"],
-    "challenges": ["Housing costs", "Pension sustainability", "Dependence on finance sector"],
-    "lastVerified": "2026-10-25"
-  },
-  {
-    "iso3": "AUT", "iso2": "at", "numeric": "040", "name": "Austria", "region": "Europe",
-    "system": "Federal parliamentary republic", "systemType": "parliamentary-republic", "status": "stable",
-    "executive": {
-      "leader": "headOfGovernment",
-      "headOfState": { "name": "Alexander Van der Bellen", "title": "Federal President", "party": "Independent (ex-Greens)", "since": "2017" },
-      "headOfGovernment": { "name": "Christian Stocker", "title": "Federal Chancellor", "party": "ÖVP", "since": "2025-03-03" },
-      "governingParties": ["ÖVP", "SPÖ", "NEOS"]
+      "headOfState": {
+        "name": "Guillaume V",
+        "title": "Grand Duke",
+        "since": "2025-10-03"
+      },
+      "headOfGovernment": {
+        "name": "Luc Frieden",
+        "title": "Prime Minister",
+        "party": "CSV",
+        "since": "2023-11-17"
+      },
+      "governingParties": [
+        "CSV",
+        "DP"
+      ]
     },
     "legislature": [
-      { "name": "National Council (183)", "control": "ÖVP–SPÖ–NEOS coalition", "detail": "FPÖ is the largest party but in opposition." },
-      { "name": "Federal Council (60)", "control": "Represents the states" }
+      {
+        "name": "Chamber of Deputies (60)",
+        "control": "CSV–DP coalition (35 seats)",
+        "detail": "CSV 21, DP 14; opposition: LSAP, ADR, déi gréng, Pirates, déi Lénk. Speaker: André Bauler (DP) since 20 January 2026."
+      }
+    ],
+    "judiciary": "Constitutional Court and Superior Court of Justice.",
+    "elections": [
+      {
+        "name": "General election",
+        "date": "2023-10-08",
+        "status": "held",
+        "note": "CSV came first with 21 seats and the DP won 14. The two parties formed the Frieden–Bettel coalition, which took office on 17 November 2023."
+      },
+      {
+        "name": "General election",
+        "date": "2028-10",
+        "status": "upcoming",
+        "note": "Must be held on or before 8 October 2028; all 60 seats are up for election."
+      }
+    ],
+    "synopsis": "Prime Minister Luc Frieden (CSV) leads a centre-right CSV–DP coalition, in office since November 2023, which holds 35 of the 60 seats in the Chamber of Deputies. Grand Duke Guillaume V succeeded his father Henri and took the oath on 3 October 2025. Luxembourg is a wealthy EU founding member whose economy depends heavily on financial services.",
+    "policies": [
+      "Housing affordability and construction",
+      "Pension reform (in force since January 2026: contribution rate raised to 25.5% and longer careers required)",
+      "Tax relief for middle incomes",
+      "Higher defence and resilience spending (Luxembourg is hosting the Defence, Security and Resilience Bank)",
+      "Economic diversification, including the space sector"
+    ],
+    "challenges": [
+      "High housing costs",
+      "Long-term pension sustainability",
+      "Dependence on the financial sector",
+      "Reliance on cross-border workers and infrastructure strain"
+    ],
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "iso3": "AUT",
+    "iso2": "at",
+    "numeric": "040",
+    "name": "Austria",
+    "region": "Europe",
+    "system": "Federal parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "stable",
+    "executive": {
+      "leader": "headOfGovernment",
+      "headOfState": {
+        "name": "Alexander Van der Bellen",
+        "title": "Federal President",
+        "party": "Independent (ex-Greens)",
+        "since": "2017-01-26"
+      },
+      "headOfGovernment": {
+        "name": "Christian Stocker",
+        "title": "Federal Chancellor",
+        "party": "ÖVP",
+        "since": "2025-03-03"
+      },
+      "governingParties": [
+        "ÖVP",
+        "SPÖ",
+        "NEOS"
+      ]
+    },
+    "legislature": [
+      {
+        "name": "National Council (183)",
+        "control": "ÖVP–SPÖ–NEOS coalition",
+        "detail": "Seats from the 2024 election: FPÖ 57, ÖVP 51, SPÖ 41, NEOS 18, Greens 16. The coalition holds 110 of 183 seats; the FPÖ is the largest party but in opposition."
+      },
+      {
+        "name": "Federal Council (60)",
+        "control": "Represents the states",
+        "detail": "Members are sent by the nine state parliaments in proportion to their election results."
+      }
     ],
     "judiciary": "Constitutional Court, Supreme Court, Administrative Court.",
     "elections": [
-      { "name": "Legislative election", "date": "2024-09-29", "status": "held", "note": "FPÖ came first with ~29%." },
-      { "name": "Presidential election", "date": "2028", "status": "upcoming" },
-      { "name": "Legislative election", "date": "2029", "status": "upcoming" }
+      {
+        "name": "Legislative election",
+        "date": "2024-09-29",
+        "status": "held",
+        "note": "FPÖ came first for the first time with about 28.9% (57 seats), ahead of ÖVP about 26.3% (51), SPÖ about 21.1% (41), NEOS about 9.1% (18) and Greens about 8.2% (16)."
+      },
+      {
+        "name": "Presidential election",
+        "date": "2028",
+        "status": "upcoming",
+        "note": "Van der Bellen's second and final term ends in early 2029; he cannot stand again."
+      },
+      {
+        "name": "Legislative election",
+        "date": "2029",
+        "status": "upcoming",
+        "note": "Due by autumn 2029 at the latest, unless parliament is dissolved early."
+      }
     ],
-    "synopsis": "Austria's first three-party coalition formed after talks between the FPÖ and ÖVP collapsed. It is focused on budget consolidation and migration control, while the FPÖ leads polls.",
-    "policies": ["Budget consolidation to exit EU excessive-deficit procedure", "Pause on family reunification for refugees", "Energy-price relief"],
-    "challenges": ["Recession and high inflation", "FPÖ polling lead", "Coalition cohesion"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "Austria is governed by its first three-party coalition (ÖVP, SPÖ and NEOS) under Chancellor Christian Stocker, formed in March 2025 after coalition talks between the FPÖ and ÖVP collapsed. The government is focused on budget consolidation, migration control and economic recovery, while the opposition FPÖ, the largest party in parliament, has led national opinion polls.",
+    "policies": [
+      "Budget consolidation to exit the EU excessive-deficit procedure",
+      "Pause on family reunification for refugees",
+      "Energy-price and inflation relief",
+      "Expanding economic and trade ties, including with China"
+    ],
+    "challenges": [
+      "Weak economic growth and above-average inflation",
+      "FPÖ polling lead",
+      "Keeping a three-party coalition together",
+      "Fiscal pressure from deficit-reduction targets"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Web search was limited this cycle. Confirmed from a source: Christian Stocker was still Federal Chancellor on 6 November 2026 (Chinese Foreign Ministry readout of his visit to Beijing). Added from background knowledge, not checked against a source this cycle: the 2024 seat counts and approximate vote shares, and Van der Bellen's exact start date (2017-01-26). Kept from the existing record and not re-checked: Van der Bellen as president, the coalition's membership, the FPÖ polling lead, the policy items, the economic challenges and the Federal Council size. The China-ties policy item and the fiscal-pressure challenge were added during this update and also need checking. Re-check all of these next cycle."
   },
   {
-    "iso3": "CHE", "iso2": "ch", "numeric": "756", "name": "Switzerland", "region": "Europe",
-    "system": "Federal directorial republic with direct democracy", "systemType": "directorial", "status": "stable",
+    "iso3": "CHE",
+    "iso2": "ch",
+    "numeric": "756",
+    "name": "Switzerland",
+    "region": "Europe",
+    "system": "Federal directorial republic with direct democracy",
+    "systemType": "directorial",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Guy Parmelin (President of the Confederation 2026)", "title": "Federal Council (collective head of state)", "party": "SVP", "since": "2026-01-01" },
-      "headOfGovernment": { "name": "Federal Council (7 members)", "title": "Collective executive", "party": "SVP 2, FDP 2, SP 2, Centre 1" },
-      "governingParties": ["SVP", "SP", "FDP", "The Centre"]
+      "headOfState": {
+        "name": "Guy Parmelin (President of the Confederation 2026)",
+        "title": "Federal Council (collective head of state)",
+        "party": "SVP",
+        "since": "2026-01-01"
+      },
+      "headOfGovernment": {
+        "name": "Federal Council (7 members)",
+        "title": "Collective executive",
+        "party": "SVP 2, FDP 2, SP 2, Centre 1"
+      },
+      "governingParties": [
+        "SVP",
+        "SP",
+        "FDP",
+        "The Centre"
+      ]
     },
     "legislature": [
-      { "name": "National Council (200)", "control": "SVP largest party; no majority" },
-      { "name": "Council of States (46)", "control": "Centre and FDP strongest" }
+      {
+        "name": "National Council (200)",
+        "control": "SVP largest party; no majority"
+      },
+      {
+        "name": "Council of States (46)",
+        "control": "Centre and FDP strongest"
+      }
     ],
     "judiciary": "Federal Supreme Court (no review of federal laws' constitutionality).",
     "elections": [
-      { "name": "Federal election", "date": "2023-10-22", "status": "held" },
-      { "name": "Federal Council by-election (successor to Guy Parmelin) and election of the President and Vice-President of the Confederation for 2027, by the United Federal Assembly", "date": "2026-12-09", "status": "upcoming", "note": "Parmelin announced on 2 October 2026 that he will leave the Federal Council at the end of December 2026. The SVP group's official ticket, named in November 2026, is Thomas Aeschi (Zug) and Michael Graber (Valais); the FDP and the Centre back the SVP's claim to the seat, and the Greens are running Delphine Klopfenstein Broggini (Geneva) against the ticket." },
-      { "name": "Federal election", "date": "2027-10-24", "status": "upcoming" }
+      {
+        "name": "Federal election",
+        "date": "2023-10-22",
+        "status": "held"
+      },
+      {
+        "name": "Federal Council by-election (successor to Guy Parmelin) and election of the President and Vice-President of the Confederation for 2027, by the United Federal Assembly",
+        "date": "2026-12-09",
+        "status": "upcoming",
+        "note": "Parmelin, on the Federal Council since 2016 and President in 2021 and 2026, announced on 2 October 2026 that he will leave the Federal Council at the end of December 2026. The SVP group's official ticket, named in November 2026, is Thomas Aeschi (Zug) and Michael Graber (Valais); the FDP and the Centre back the SVP's claim to the seat, and the Greens are running Delphine Klopfenstein Broggini (Geneva) against the ticket."
+      },
+      {
+        "name": "Federal election",
+        "date": "2027-10-24",
+        "status": "upcoming"
+      }
     ],
     "synopsis": "Switzerland's consensus 'magic formula' government shares power among the four largest parties. Debate centres on the new EU bilateral package and US tariffs. Guy Parmelin (SVP), President of the Confederation for 2026, announced on 2 October 2026 that he will leave the Federal Council at the end of December 2026; the Federal Assembly elects his successor on 9 December 2026.",
-    "policies": ["New bilateral treaty package with the EU", "Negotiating relief from US tariffs", "Army and defence funding increase"],
-    "challenges": ["Referendums on EU deal and population cap ('10 million' initiative)", "Export pressure from strong franc and tariffs"],
-    "lastVerified": "2026-11-25"
+    "policies": [
+      "New bilateral treaty package with the EU",
+      "Negotiating relief from US tariffs",
+      "Army and defence funding increase"
+    ],
+    "challenges": [
+      "Referendums on EU deal and population cap ('10 million' initiative)",
+      "Export pressure from strong franc and tariffs"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Partially verified: the search tool reached its usage limit after one query. Confirmed: Parmelin is leaving the Federal Council at the end of 2026, has served on it since 2016, was President in 2021 and 2026, and his successor is elected by the United Federal Assembly. Not confirmed, so existing values kept: the SVP ticket (Aeschi and Graber), the Greens' candidate, FDP and Centre positions, the 9 December 2026 election date, the 2027 President and Vice-President, seat control in both chambers, the 24 October 2027 federal election date, the status and results of votes on the EU package and the '10 million' initiative, and the current state of US tariff talks. Policies and challenges should be checked again once searching is possible."
   },
   {
-    "iso3": "LIE", "iso2": "li", "numeric": "438", "name": "Liechtenstein", "region": "Europe",
-    "system": "Hereditary principality under a written constitution, with strong princely powers exercised by the regent, an elected Landtag and direct democracy", "systemType": "absolute-monarchy", "status": "stable",
+    "iso3": "LIE",
+    "iso2": "li",
+    "numeric": "438",
+    "name": "Liechtenstein",
+    "region": "Europe",
+    "system": "Hereditary principality under a written constitution, with strong princely powers exercised by the regent, an elected Landtag and direct democracy",
+    "systemType": "absolute-monarchy",
+    "status": "stable",
     "executive": {
       "leader": "regent",
-      "headOfState": { "name": "Hans-Adam II", "title": "Prince", "since": "1989-11-13" },
-      "headOfGovernment": { "name": "Brigitte Haas", "title": "Prime Minister", "party": "Progressive Citizens' Party (FBP)", "since": "2025-04-10" },
-      "regent": { "name": "Hereditary Prince Alois", "title": "Regent for Prince Hans-Adam II", "since": "2004-08-15" },
-      "governingParties": ["FBP", "Patriotic Union (VU)"]
-    },
-    "legislature": [{ "name": "Landtag (25)", "control": "FBP–VU coalition" }],
-    "judiciary": "State Court (constitutional) and Supreme Court.",
-    "elections": [
-      { "name": "General election", "date": "2025-02-09", "status": "held" },
-      { "name": "General election", "date": "2029-02", "status": "upcoming" }
-    ],
-    "synopsis": "Liechtenstein's first female prime minister leads the traditional two-party coalition.",
-    "policies": ["Economic stability and financial-sector regulation", "EEA relations"],
-    "challenges": ["US tariffs on exports", "Housing costs"],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "The map names Hereditary Prince Alois (executive.leader \"regent\", Jude's decision of 12 November 2026): Prince Hans-Adam II appointed him his deputy under Article 13bis of the Constitution on 15 August 2004, and he has carried out the duties of head of state since then, as the Princely House of Liechtenstein's own website says on its page about Alois; its page about Hans-Adam II gives him as the reigning prince, so he remains head of state. When Alois succeeds, record him as head of state and drop the regent. Classed as a ruling monarchy (systemType \"absolute-monarchy\", Jude's decision of 13 November 2026), by the rule that a monarchy is a ruling monarchy where the map names its monarch or regent as the leader; the written constitution, the elected Landtag and direct democracy remain."
-  },
-  {
-    "iso3": "MCO", "iso2": "mc", "numeric": "492", "name": "Monaco", "region": "Europe",
-    "system": "Hereditary principality under the 1962 constitution, in which the Prince holds executive power and governs through a Minister of State, with an elected National Council", "systemType": "absolute-monarchy", "status": "stable",
-    "executive": {
-      "leader": "headOfState",
-      "headOfState": { "name": "Albert II", "title": "Sovereign Prince", "since": "2005" },
-      "headOfGovernment": { "name": "Christophe Mirmand", "title": "Minister of State", "since": "2024-07" },
-      "governingParties": ["Non-partisan (appointed by the Prince)"]
-    },
-    "legislature": [{ "name": "National Council (24)", "control": "Monaco Nationale / Primo! Priorité Monaco (all seats in 2023)" }],
-    "judiciary": "Supreme Court.",
-    "elections": [
-      { "name": "National Council election", "date": "2023-02-05", "status": "held" },
-      { "name": "National Council election", "date": "2028-02", "status": "upcoming" }
-    ],
-    "synopsis": "Executive power rests with the Prince and his appointed Minister of State; the elected National Council approves budgets and laws.",
-    "policies": ["Financial-sector compliance (FATF grey-list exit)", "Housing for Monegasque nationals", "Environmental initiatives"],
-    "challenges": ["Anti-money-laundering scrutiny", "Land scarcity"],
-    "lastVerified": "2026-10-25"
-  },
-  {
-    "iso3": "AND", "iso2": "ad", "numeric": "020", "name": "Andorra", "region": "Europe",
-    "system": "Parliamentary co-principality", "systemType": "parliamentary-monarchy", "status": "stable",
-    "executive": {
-      "leader": "headOfGovernment",
-      "headOfState": { "name": "Emmanuel Macron and Bishop Josep-Lluís Serrano Pentinat", "title": "Co-Princes" },
-      "headOfGovernment": { "name": "Xavier Espot Zamora", "title": "Head of Government", "party": "Democrats for Andorra (DA)", "since": "2019" },
-      "governingParties": ["DA", "Committed Citizens", "Action for Andorra"]
-    },
-    "legislature": [{ "name": "General Council (28)", "control": "DA-led majority" }],
-    "judiciary": "Constitutional Tribunal and Superior Court of Justice.",
-    "elections": [
-      { "name": "Parliamentary election", "date": "2023-04-02", "status": "held" },
-      { "name": "Parliamentary election", "date": "2027-04", "status": "upcoming" }
-    ],
-    "synopsis": "Espot's centre-right government is finalising an association agreement with the EU and tackling housing pressures.",
-    "policies": ["EU association agreement", "Housing and rental regulation", "Limits on foreign investment"],
-    "challenges": ["Housing costs", "Domestic opposition to EU deal"],
-    "lastVerified": "2026-10-25"
-  },
-  {
-    "iso3": "ITA", "iso2": "it", "numeric": "380", "name": "Italy", "region": "Europe",
-    "system": "Unitary parliamentary republic", "systemType": "parliamentary-republic", "status": "stable",
-    "executive": {
-      "leader": "headOfGovernment",
-      "headOfState": { "name": "Sergio Mattarella", "title": "President", "since": "2015" },
-      "headOfGovernment": { "name": "Giorgia Meloni", "title": "President of the Council of Ministers", "party": "Brothers of Italy (FdI)", "since": "2022-10-22" },
-      "governingParties": ["Brothers of Italy", "Lega", "Forza Italia", "Noi Moderati"]
+      "headOfState": {
+        "name": "Hans-Adam II",
+        "title": "Prince",
+        "since": "1989-11-13"
+      },
+      "headOfGovernment": {
+        "name": "Brigitte Haas",
+        "title": "Prime Minister",
+        "party": "Patriotic Union (VU)",
+        "since": "2025-04-10"
+      },
+      "regent": {
+        "name": "Hereditary Prince Alois",
+        "title": "Regent for Prince Hans-Adam II",
+        "since": "2004-08-15"
+      },
+      "governingParties": [
+        "Patriotic Union (VU)",
+        "Progressive Citizens' Party (FBP)"
+      ]
     },
     "legislature": [
-      { "name": "Chamber of Deputies (400)", "control": "Centre-right coalition majority" },
-      { "name": "Senate (200 + life senators)", "control": "Centre-right coalition majority" }
+      {
+        "name": "Landtag (25)",
+        "control": "VU–FBP coalition (17 of 25 seats)",
+        "detail": "VU 10, FBP 7; opposition: Democrats for Liechtenstein (DpL) 6, Free List (FL) 2. President: Manfred Kaufmann (VU), since 10 April 2025."
+      }
+    ],
+    "judiciary": "State Court (constitutional court), Supreme Court, Court of Appeal and Regional Court, plus an Administrative Court. Judges are appointed by the Prince on the Landtag's recommendation.",
+    "elections": [
+      {
+        "name": "General election",
+        "date": "2025-02-09",
+        "status": "held",
+        "note": "VU 10 seats (38.3%), FBP 7 (its lowest total ever), DpL 6 (23.3%, up 4), FL 2. The VU–FBP coalition continued, and Brigitte Haas (VU) became prime minister on 10 April 2025."
+      },
+      {
+        "name": "General election",
+        "date": "2029-02",
+        "status": "upcoming",
+        "note": "Due by 2029. The exact date has not been set."
+      }
+    ],
+    "synopsis": "Prince Hans-Adam II is Liechtenstein's head of state, but Hereditary Prince Alois has carried out his duties as regent since 2004, and the prince holds substantial powers, including a veto over laws. Brigitte Haas of the Patriotic Union, the country's first female prime minister, has led a VU–FBP coalition since April 2025. The Democrats for Liechtenstein became the largest opposition party after the 2025 election.",
+    "policies": [
+      "Economic stability and regulation of the financial sector",
+      "Relations with the EEA and close ties with Switzerland and Germany",
+      "Security policy and national cohesion",
+      "Working toward consensus within the coalition and with the Landtag"
+    ],
+    "challenges": [
+      "Possible clash between the Landtag and the Hereditary Prince over the initiative to legalise abortion in early pregnancy",
+      "US tariffs on exports",
+      "Housing costs",
+      "Rising support for the opposition DpL"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Corrected: Brigitte Haas belongs to the Patriotic Union (VU), not the FBP. VU led the 2025 election with 10 seats and is the senior coalition partner, so the governing parties are now listed with VU first. Confirmed: Hans-Adam II is still the reigning prince (and has been Europe's oldest reigning monarch since August 2026), Alois has been regent since 2004, and Haas was in office as prime minister in November 2026. Not confirmed (search limit reached): (1) Whether the regent signed or vetoed the citizens' initiative to legalise abortion in early pregnancy. The Landtag narrowly approved it in early September 2026 without calling a referendum, and Hereditary Prince Alois had said he would veto it. (2) The current state of US tariffs, so that item is kept unchanged. (3) The exact date of the 2029 election. The record still names the regent as leader and classes the country as a ruling monarchy, as Jude decided on 12 and 13 November 2026: Alois has acted as head of state under Article 13bis since 15 August 2004, while Hans-Adam II remains head of state. When Alois succeeds, record him as head of state and remove the regent entry."
+  },
+  {
+    "iso3": "MCO",
+    "iso2": "mc",
+    "numeric": "492",
+    "name": "Monaco",
+    "region": "Europe",
+    "system": "Hereditary principality under the 1962 constitution, in which the Prince holds executive power and governs through a Minister of State and Government Council, with an elected 24-member National Council sharing legislative power",
+    "systemType": "absolute-monarchy",
+    "status": "stable",
+    "executive": {
+      "leader": "headOfState",
+      "headOfState": {
+        "name": "Albert II",
+        "title": "Sovereign Prince",
+        "since": "2005-04-06"
+      },
+      "headOfGovernment": {
+        "name": "Christophe Mirmand",
+        "title": "Minister of State",
+        "since": "2025-07"
+      },
+      "governingParties": [
+        "Non-partisan (appointed by the Prince)"
+      ]
+    },
+    "legislature": [
+      {
+        "name": "National Council (24)",
+        "control": "Monegasque National Union (Union Nationale Monégasque) majority",
+        "detail": "The UNM won all 24 seats in February 2023 with 89.6% of the vote. A minority group, En Avant Monaco, formed in early 2026. Thomas Brezzo (Priorité Monaco/UNM) has been President since April 2024 and was re-elected on 2 April 2026."
+      }
+    ],
+    "judiciary": "Supreme Tribunal (Tribunal Suprême) rules on constitutional and administrative matters. Ordinary courts run up to the Court of Revision. The justice system was reformed during the FATF grey-list period.",
+    "elections": [
+      {
+        "name": "National Council election",
+        "date": "2023-02-05",
+        "status": "held",
+        "note": "Monegasque National Union won all 24 seats with 89.6% of the vote; turnout 57.3%."
+      },
+      {
+        "name": "National Council election",
+        "date": "2028-02-06",
+        "status": "upcoming"
+      }
+    ],
+    "synopsis": "Executive power rests with Prince Albert II, who governs through his appointed Minister of State, Christophe Mirmand (in office since July 2025). The elected National Council passes laws and approves budgets together with the government. It was elected in 2023 under a single list, and a minority group formed in 2026. The FATF removed Monaco from its grey list on 30 October 2026.",
+    "policies": [
+      "Continued anti-money-laundering and financial-crime reforms after the FATF grey-list exit",
+      "Housing for Monegasque nationals",
+      "Land reclamation and urban development projects",
+      "Environmental and climate initiatives"
+    ],
+    "challenges": [
+      "Remaining on the EU list of high-risk third countries despite the FATF delisting",
+      "Rebuilding the financial sector's reputation after financial scandals",
+      "Land scarcity and housing costs"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Corrected Mirmand's start date from 2024-07 to 2025-07. Didier Guillaume was Minister of State from September 2024 to January 2025, and Isabelle Berro-Amadeï was acting Minister of State from January to July 2025. The 2028 election date (6 February 2028) comes from Monaco's official campaign-accounts commission. Not confirmed because the search limit was reached: how many seats En Avant Monaco holds, and Mirmand's exact first day in office. The legislature entry therefore gives no updated seat split."
+  },
+  {
+    "iso3": "AND",
+    "iso2": "ad",
+    "numeric": "020",
+    "name": "Andorra",
+    "region": "Europe",
+    "system": "Parliamentary co-principality: two co-princes (the President of France and the Bishop of Urgell) are joint heads of state, and the Head of Government answers to the elected General Council",
+    "systemType": "parliamentary-monarchy",
+    "status": "stable",
+    "executive": {
+      "leader": "headOfGovernment",
+      "headOfState": {
+        "name": "Emmanuel Macron and Bishop Josep-Lluís Serrano Pentinat",
+        "title": "Co-Princes",
+        "since": "2017 (Macron); 2025-05-31 (Serrano Pentinat)"
+      },
+      "headOfGovernment": {
+        "name": "Xavier Espot Zamora",
+        "title": "Head of Government",
+        "party": "Democrats for Andorra (DA)",
+        "since": "2019"
+      },
+      "governingParties": [
+        "Democrats for Andorra (DA)",
+        "Committed Citizens (CC)",
+        "Action for Andorra"
+      ]
+    },
+    "legislature": [
+      {
+        "name": "General Council (28)",
+        "control": "DA-led majority (17 of 28)",
+        "detail": "The governing bloc won 17 seats in April 2023 (DA 13, CC 3, plus 1 allied member). Opposition: Concord 5, Social Democratic Party (PS) 3, Andorra Forward 3. Carles Enseñat Reig (DA) has been General Syndic since 26 April 2023."
+      }
+    ],
+    "judiciary": "Constitutional Tribunal and Superior Court of Justice, with the Superior Council of Justice as the governing body of the judiciary.",
+    "elections": [
+      {
+        "name": "Parliamentary election",
+        "date": "2023-04-02",
+        "status": "held",
+        "note": "DA and its allies won back a majority with 17 of 28 seats. Concord won 5 seats, PS 3, Andorra Forward 3 and Action for Andorra 1. Espot was re-elected Head of Government."
+      },
+      {
+        "name": "Parliamentary election",
+        "date": "2027-04",
+        "status": "upcoming",
+        "note": "Expected in April 2027 and due by 5 June 2027 at the latest. The government brought forward the 2027 budget so it would be approved before the vote."
+      },
+      {
+        "name": "Referendum on the EU Association Agreement",
+        "date": "2027",
+        "status": "upcoming",
+        "note": "Andorran law requires a referendum, as part of full ratification, before the agreement can be applied. No date confirmed."
+      }
+    ],
+    "synopsis": "Xavier Espot's centre-right DA-led coalition has governed since 2019 and holds a 17-of-28 majority in the General Council. Andorra signed its Association Agreement with the European Union in Brussels on 19 October 2026. The agreement now needs European Parliament consent, domestic ratification and a referendum. A general election is expected in spring 2027.",
+    "policies": [
+      "Ratifying the EU Association Agreement, signed on 19 October 2026, including a national referendum",
+      "Housing and rental regulation to ease costs",
+      "Limits on foreign investment and residency to manage growth",
+      "Passing the 2027 budget early, before the general election"
+    ],
+    "challenges": [
+      "Housing costs and pressure from population growth",
+      "Domestic opposition to the EU deal and uncertainty over the referendum",
+      "Aligning domestic law with EU single-market rules before the agreement can take effect",
+      "Election in spring 2027, with polls showing DA ahead but Concord close behind"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Espot is still Head of Government (active in September and October 2026); Serrano Pentinat has been episcopal Co-Prince since 31 May 2025; the EU agreement was signed on 19 October 2026; the 2023 seat totals; and the 2027 election is due by 5 June 2027 and expected in April. Not confirmed (search limit reached): (1) Whether Action for Andorra is still formally part of the government. Current sources list the governing group as DA 13, CC 3 and 1 independent, so the existing governingParties entry was kept. (2) Whether the 2027 election date has been officially set. (3) A date for the EU referendum. (4) Whether Macron's 2017 start date as Co-Prince is still current. It was not rechecked, but he stays Co-Prince while President of France, and that term runs to May 2027. Leader stays headOfGovernment because the co-princes' role is mainly ceremonial."
+  },
+  {
+    "iso3": "ITA",
+    "iso2": "it",
+    "numeric": "380",
+    "name": "Italy",
+    "region": "Europe",
+    "system": "Unitary parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "stable",
+    "executive": {
+      "leader": "headOfGovernment",
+      "headOfState": {
+        "name": "Sergio Mattarella",
+        "title": "President",
+        "since": "2015"
+      },
+      "headOfGovernment": {
+        "name": "Giorgia Meloni",
+        "title": "President of the Council of Ministers",
+        "party": "Brothers of Italy (FdI)",
+        "since": "2022-10-22"
+      },
+      "governingParties": [
+        "Brothers of Italy",
+        "Lega",
+        "Forza Italia",
+        "Noi Moderati"
+      ]
+    },
+    "legislature": [
+      {
+        "name": "Chamber of Deputies (400)",
+        "control": "Centre-right coalition majority"
+      },
+      {
+        "name": "Senate (200 + life senators)",
+        "control": "Centre-right coalition majority"
+      }
     ],
     "judiciary": "Constitutional Court; a constitutional reform separating judges' and prosecutors' careers, a source of tension between the government and the judiciary, was rejected in a referendum on 22–23 March 2026.",
     "elections": [
-      { "name": "General election", "date": "2022-09-25", "status": "held" },
-      { "name": "Constitutional referendum (justice reform)", "date": "2026-03-22", "status": "held", "note": "Held on 22–23 March 2026 on the Nordio reform (separate careers for judges and prosecutors, the High Council of the Judiciary split in two with members partly chosen by lot, and a new High Disciplinary Court). Rejected: No 53.74%, Yes 46.26%; turnout 55.7% including Italians abroad (58.93% in Italy). No quorum applied." },
-      { "name": "General election (latest)", "date": "2027", "status": "upcoming" }
+      {
+        "name": "General election",
+        "date": "2022-09-25",
+        "status": "held"
+      },
+      {
+        "name": "Constitutional referendum (justice reform)",
+        "date": "2026-03-22",
+        "status": "held",
+        "note": "Held on 22–23 March 2026 on the Nordio reform (separate careers for judges and prosecutors, the High Council of the Judiciary split in two with members partly chosen by lot, and a new High Disciplinary Court). Rejected: No 53.74% (14,458,496), Yes 46.26% (12,445,627); turnout 58.93% in Italy (about 55.7% including Italians abroad). No quorum applied. Meloni did not seek a confidence vote afterwards."
+      },
+      {
+        "name": "General election",
+        "date": "2027",
+        "status": "upcoming",
+        "note": "Due by the end of the 19th legislature (autumn 2027); no official date set as of late November 2026, with an early vote in spring 2027 widely discussed. To be held under the new electoral law approved in October 2026."
+      }
     ],
-    "synopsis": "Meloni leads one of Italy's most stable post-war governments, combining fiscal prudence with conservative social and migration policy and an Atlanticist foreign policy. Voters rejected her government's justice reform in a constitutional referendum on 22–23 March 2026.",
-    "policies": ["Migration deterrence (including Albania processing centres)", "'Premierato' constitutional proposal", "Fiscal discipline to exit EU deficit procedure", "Support for Ukraine and close ties with the US"],
-    "challenges": ["Low growth and high public debt", "Demographic decline", "PNRR (EU recovery fund) deadline in 2026", "Defeat of the justice reform in the March 2026 referendum"],
-    "lastVerified": "2026-11-25",
-    "reviewNote": "The referendum's final figures (No 53.74%, Yes 46.26%; turnout 55.7% with Italians abroad, 58.93% in Italy) are from Il Post and Open (23 Mar 2026), and the No committee gives the same No share; the Interior Ministry's own Eligendo pages could not be read on 25 Nov 2026. Confirm on Eligendo."
+    "synopsis": "Meloni's centre-right coalition became the longest-serving government in the history of the Italian Republic in September 2026, combining fiscal prudence with conservative social and migration policy and an Atlanticist foreign policy. Voters rejected its justice reform in a constitutional referendum in March 2026, and Parliament gave final approval to a new proportional electoral law with a majority bonus in October 2026, ahead of the general election due in 2027.",
+    "policies": [
+      "Migration deterrence (including Albania processing centres)",
+      "New electoral law: proportional system with a majority bonus (final approval 8 October 2026); the 'premierato' constitutional reform has been set aside",
+      "Fiscal discipline to exit the EU excessive deficit procedure (suspended in June 2026, but still open)",
+      "Support for Ukraine and close ties with the US"
+    ],
+    "challenges": [
+      "Low growth and high public debt; the 2025 deficit of 3.1% of GDP keeps Italy in the EU deficit procedure through 2026",
+      "Demographic decline",
+      "PNRR (EU recovery fund) deadline in 2026",
+      "Aftermath of the justice reform's defeat and run-up to the 2027 general election under a new electoral law"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed on 1 Dec 2026: Meloni and Mattarella in office; referendum No 53.74% / Yes 46.26% and 58.93% turnout in Italy (Eligendo figures as reported by Il Riformista and LaPresse); electoral law final approval on 8 Oct 2026 (227-164); premierato shelved; EU deficit procedure suspended but not closed; no official 2027 election date. Not re-verified because the search limit was reached (existing values kept): the 55.7% turnout figure including voters abroad, the coalition's composition (including Noi Moderati), control of each chamber, the status of the Albania centres, and the PNRR deadline."
   },
   {
-    "iso3": "SMR", "iso2": "sm", "numeric": "674", "name": "San Marino", "region": "Europe",
-    "system": "Parliamentary directorial republic", "systemType": "directorial", "status": "stable",
+    "iso3": "SMR",
+    "iso2": "sm",
+    "numeric": "674",
+    "name": "San Marino",
+    "region": "Europe",
+    "system": "Parliamentary directorial republic",
+    "systemType": "directorial",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
-      "headOfState": { "name": "Two Captains Regent (rotate every 6 months, 1 Apr / 1 Oct)", "title": "Captains Regent" },
-      "headOfGovernment": { "name": "Congress of State (Secretary of State for Foreign Affairs: Luca Beccari)", "title": "Collective government", "party": "PDCS-led coalition" },
-      "governingParties": ["Sammarinese Christian Democratic Party (PDCS)", "coalition partners"]
-    },
-    "legislature": [{ "name": "Grand and General Council (60)", "control": "PDCS-led coalition" }],
-    "judiciary": "Guarantors' College (constitutional) and courts.",
-    "elections": [
-      { "name": "General election", "date": "2024-06-09", "status": "held" },
-      { "name": "General election", "date": "2029", "status": "upcoming" }
-    ],
-    "synopsis": "San Marino is governed by a PDCS-led coalition and finalising an association agreement with the EU.",
-    "policies": ["EU association agreement", "Public finances and pension reform"],
-    "challenges": ["Debt refinancing", "Small economy dependence on Italy"],
-    "lastVerified": "2026-10-25",
-    "reviewNote": "Update names of current Captains Regent each April and October."
-  },
-  {
-    "iso3": "VAT", "iso2": "va", "numeric": "336", "name": "Vatican City", "region": "Europe",
-    "system": "Absolute elective theocratic monarchy", "systemType": "theocratic", "status": "stable",
-    "executive": {
-      "leader": "headOfState",
-      "headOfState": { "name": "Pope Leo XIV (Robert Francis Prevost)", "title": "Sovereign Pontiff", "since": "2025-05-08" },
-      "headOfGovernment": { "name": "Sr. Raffaella Petrini (Governorate); Cardinal Pietro Parolin (Secretary of State)", "title": "President of the Governorate / Secretary of State" },
-      "governingParties": ["None"]
-    },
-    "legislature": [{ "name": "Pontifical Commission for Vatican City State", "control": "Appointed by the Pope" }],
-    "judiciary": "Vatican tribunals; the Pope holds supreme judicial power.",
-    "elections": [{ "name": "Papal conclave", "date": "2025-05-08", "status": "held", "note": "Elected the first US-born pope." }],
-    "synopsis": "Pope Leo XIV, the first American pope, has emphasised continuity with Francis on social issues while seeking unity within the Church.",
-    "policies": ["Peace diplomacy (Ukraine, Middle East)", "Financial reform of the Holy See", "Church reform and synodality"],
-    "challenges": ["Structural budget deficit", "Abuse-crisis accountability", "Internal divisions"],
-    "lastVerified": "2026-10-25"
-  },
-  {
-    "iso3": "ESP", "iso2": "es", "numeric": "724", "name": "Spain", "region": "Europe",
-    "system": "Parliamentary constitutional monarchy", "systemType": "parliamentary-monarchy", "status": "in-flux",
-    "executive": {
-      "leader": "headOfGovernment",
-      "headOfState": { "name": "Felipe VI", "title": "King", "since": "2014" },
-      "headOfGovernment": { "name": "Pedro Sánchez", "title": "President of the Government (acting since the 29 Nov 2026 election)", "party": "PSOE", "since": "2018" },
-      "governingParties": ["PSOE (acting)", "Sumar (acting; minority coalition)"]
+      "headOfState": {
+        "name": "Gerardo Giovagnoli and William Casali",
+        "title": "Captains Regent (six-month term, 1 October 2026 – 1 April 2027)",
+        "since": "2026-10-01"
+      },
+      "headOfGovernment": {
+        "name": "Congress of State (Secretary of State for Foreign Affairs: Luca Beccari)",
+        "title": "Collective government",
+        "party": "PDCS-led coalition"
+      },
+      "governingParties": [
+        "Sammarinese Christian Democratic Party (PDCS)",
+        "Reformist Alliance (AR)",
+        "Libera/PS",
+        "Party of Socialists and Democrats (PSD)"
+      ]
     },
     "legislature": [
-      { "name": "Congress of Deputies (350)", "control": "Elected 29 Nov 2026; the new Congress meets on 23 Dec 2026", "detail": "Provisional count, 99.99% counted: PP 132, PSOE 116, Vox 52, ERC 11, Frente Amplio 10, EH Bildu 7, Junts 5, Adelante Andalucía 4, Compromís 3, BNG 3, PNV 3, Coalición Canaria 2, UPN-PP 2. A majority is 176; the PP and Vox together hold 184 seats, 186 with UPN-PP." },
-      { "name": "Senate (266)", "control": "Elected 29 Nov 2026; the new Senate meets on 23 Dec 2026", "detail": "Provisional count: the PP won 128 of the directly elected seats, including 2 for UPN-PP, a majority of them. The other senators are appointed by the regional parliaments." }
+      {
+        "name": "Grand and General Council (60)",
+        "control": "PDCS-led coalition",
+        "detail": "PDCS holds 22 of 60 seats, its largest share since the 2024 election. It governs with AR, Libera/PS and PSD, which together hold a clear majority."
+      }
     ],
-    "judiciary": "Constitutional Court and Supreme Court; corruption probes touch PSOE figures.",
+    "judiciary": "Guarantors' College (constitutional) and ordinary courts. The courts are investigating an alleged 'parallel plan' to blackmail the state, which surfaced in the inquiry into a failed bank sale.",
     "elections": [
-      { "name": "General election", "date": "2023-07-23", "status": "held" },
-      { "name": "Snap general election", "date": "2026-11-29", "status": "held", "note": "Called on 5 October 2026 and held on 29 November 2026. Interior Ministry provisional count with 99.99% counted, as published by the press; turnout 79.52%. Congress of Deputies (350 seats; 176 for a majority): PP 132 (32.53%), PSOE 116 (28.87%), Vox 52 (16.10%), ERC 11 (3.00%), Frente Amplio 10 (5.07%), EH Bildu 7 (1.81%), Junts 5 (1.51%), Adelante Andalucía 4 (1.91%), Compromís 3 (1.39%), BNG 3 (1.01%), PNV 3 (0.90%), Coalición Canaria 2 (0.45%), UPN-PP 2 (0.41%). The PP and Vox together hold 184 seats, 186 with UPN-PP. In the Senate the PP won 128 of the directly elected seats, including 2 for UPN-PP, a majority of them. The final count by the electoral boards has not been published. The new Cortes meet on 23 December 2026; until a new government takes office, Sánchez's government continues in office as a caretaker (en funciones)." },
-      { "name": "General election (due)", "date": "2030", "status": "upcoming", "note": "Due by the end of the four-year term of the Cortes elected in 2026 (Article 68 of the Constitution), unless they are dissolved earlier." }
+      {
+        "name": "General election",
+        "date": "2024-06-09",
+        "status": "held",
+        "note": "The PDCS came first with 34.1% and 22 seats, running in the Democracy and Freedom coalition with AR. Turnout was about 50.7%. A PDCS–AR–Libera/PS–PSD government was then formed."
+      },
+      {
+        "name": "General election",
+        "date": "2029",
+        "status": "upcoming",
+        "note": "Due by the end of the five-year legislature unless called early."
+      }
     ],
-    "synopsis": "Sánchez called a snap election for 29 November 2026 after parliament rejected his housing decrees. On the provisional count the People's Party came first with 132 of the 350 seats in the Congress, ahead of the Socialists with 116 and Vox with 52; the PP and Vox together hold 184 seats, more than the 176 needed for a majority. No new government has been formed: the new Cortes meet on 23 December 2026, and Sánchez's government continues in office as a caretaker until a new one takes office.",
-    "policies": ["Housing affordability and rent regulation", "Labour-market and minimum-wage policy", "Migration regularisation", "Catalan amnesty and regional financing"],
-    "challenges": ["Housing crisis and protests", "Corruption investigations", "No budget passed since 2023", "Migration pressure (Ceuta, Canaries)"],
-    "lastVerified": "2026-11-30",
-    "reviewNote": "The 29 Nov 2026 results are the Interior Ministry's provisional count with 99.99% counted, as published by El Español, Público and The Objective (29-30 Nov); the ministry's own results site refused access and was not read. Seats and vote shares agree in Público and The Objective; El Español and Público count the PP's seats as 134 including the 2 of UPN-PP. The PP's 128 elected senators include 2 for UPN-PP (Público; The Objective lists PP 126 and UPN-PP 2 separately). The Objective's list of elected senators adds up to 209, one more than the 208 the electoral law provides, so the record gives no total of elected seats. The constitutive sessions of both chambers on 23 Dec 2026 at 10:00 are set by Royal Decree 806/2026 (BOE, 6 Oct 2026). Under Article 101 of the Constitution the outgoing government continues in office until the new one takes office; Público calls Sánchez president 'en funciones'. Not yet published: the final count by the electoral boards and any investiture timetable. Update the executive when a new President of the Government takes office."
+    "synopsis": "San Marino is a parliamentary directorial republic. Two Captains Regent serve as joint heads of state for six months each, and a collective Congress of State governs under a PDCS-led coalition. On 19 October 2026 Foreign Secretary Luca Beccari signed the long-negotiated Association Agreement with the European Union in Brussels.",
+    "policies": [
+      "Ratifying and implementing the EU Association Agreement, including gradual integration into the single market and banking sector",
+      "2027 state budget, with attention to housing and energy costs",
+      "Public finances, debt management and pension reform",
+      "Measures to protect state institutions following the 'parallel plan' investigation"
+    ],
+    "challenges": [
+      "Refinancing public debt and keeping public finances sustainable",
+      "Political tensions within the majority and opposition demands for an inquiry linked to the failed bank sale",
+      "Adapting law and the banking system to EU single-market rules",
+      "A small economy that depends heavily on Italy"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Captains Regent Giovagnoli and Casali took office on 1 October 2026; Beccari is Foreign Secretary and signed the EU agreement on 19 October 2026; the PDCS won 22 seats in 2024. Not confirmed: whether all four 2024 coalition partners (PDCS, AR, Libera/PS, PSD) are still in government after political tensions in the first half of 2026, and the Captains Regent's party affiliations. Check the coalition make-up, and update the Captains Regent on 1 April 2027."
   },
   {
-    "iso3": "PRT", "iso2": "pt", "numeric": "620", "name": "Portugal", "region": "Europe",
-    "system": "Unitary semi-presidential republic", "systemType": "semi-presidential", "status": "stable",
-    "executive": {
-      "leader": "headOfGovernment",
-      "headOfState": { "name": "António José Seguro", "title": "President", "party": "Socialist Party (PS)", "since": "2026-03-09" },
-      "headOfGovernment": { "name": "Luís Montenegro", "title": "Prime Minister", "party": "PSD (Democratic Alliance)", "since": "2024-04-02" },
-      "governingParties": ["PSD", "CDS–PP (Democratic Alliance)"]
-    },
-    "legislature": [{ "name": "Assembly of the Republic (230)", "control": "AD minority", "detail": "Chega became the second-largest party in May 2025." }],
-    "judiciary": "Constitutional Court and Supreme Court of Justice.",
-    "elections": [
-      { "name": "Legislative election", "date": "2025-05-18", "status": "held" },
-      { "name": "Presidential runoff", "date": "2026-02-08", "status": "held", "note": "Seguro beat Chega's André Ventura ~67–33%." },
-      { "name": "Legislative election (latest)", "date": "2029", "status": "upcoming" }
-    ],
-    "synopsis": "Montenegro's centre-right minority government faces a fragmented parliament with a strong far-right Chega, while a Socialist president was elected in 2026.",
-    "policies": ["Tax cuts and housing supply measures", "Tighter immigration and nationality rules", "Health-service waiting-time reduction"],
-    "challenges": ["Housing costs", "Minority government stability", "Rise of Chega"],
-    "lastVerified": "2026-10-25"
-  },
-  {
-    "iso3": "MLT", "iso2": "mt", "numeric": "470", "name": "Malta", "region": "Europe",
-    "system": "Unitary parliamentary republic", "systemType": "parliamentary-republic", "status": "stable",
-    "executive": {
-      "leader": "headOfGovernment",
-      "headOfState": { "name": "Myriam Spiteri Debono", "title": "President", "since": "2024-04" },
-      "headOfGovernment": { "name": "Robert Abela", "title": "Prime Minister", "party": "Labour Party", "since": "2020" },
-      "governingParties": ["Labour Party"]
-    },
-    "legislature": [{ "name": "House of Representatives", "control": "Labour majority", "detail": "Nationalist Party (led by Alex Borg) in opposition." }],
-    "judiciary": "Constitutional Court and Court of Appeal.",
-    "elections": [
-      { "name": "General election", "date": "2026-05-30", "status": "held", "note": "Labour's record fourth straight win (~52%), with a narrower margin." },
-      { "name": "General election (due)", "date": "2031", "status": "upcoming" }
-    ],
-    "synopsis": "Abela secured a third term as PM in May 2026, with Labour winning a record fourth consecutive election.",
-    "policies": ["Energy-price subsidies", "Infrastructure and economic growth", "Rule-of-law reforms"],
-    "challenges": ["Governance and corruption concerns", "Overdevelopment and congestion", "Labour shortages"],
-    "lastVerified": "2026-10-25"
-  },
-  {
-    "iso3": "GRC", "iso2": "gr", "numeric": "300", "name": "Greece", "region": "Europe",
-    "system": "Unitary parliamentary republic", "systemType": "parliamentary-republic", "status": "stable",
-    "executive": {
-      "leader": "headOfGovernment",
-      "headOfState": { "name": "Konstantinos Tasoulas", "title": "President", "since": "2025-03-13" },
-      "headOfGovernment": { "name": "Kyriakos Mitsotakis", "title": "Prime Minister", "party": "New Democracy", "since": "2019" },
-      "governingParties": ["New Democracy"]
-    },
-    "legislature": [{ "name": "Hellenic Parliament (300)", "control": "New Democracy majority" }],
-    "judiciary": "Supreme Civil and Criminal Court, Council of State.",
-    "elections": [
-      { "name": "Legislative election", "date": "2023-06-25", "status": "held" },
-      { "name": "Legislative election (latest)", "date": "2027", "status": "upcoming" }
-    ],
-    "synopsis": "Mitsotakis's single-party government has overseen economic recovery and rating upgrades but is weakened by the Tempi rail-disaster fallout and a subsidy scandal.",
-    "policies": ["Debt reduction and investment-grade economy", "Defence modernisation", "Housing and wage measures"],
-    "challenges": ["Tempi train crash accountability", "OPEKEPE farm-subsidy scandal", "Cost of living", "Relations with Turkey"],
-    "lastVerified": "2026-10-25"
-  },
-  {
-    "iso3": "CYP", "iso2": "cy", "numeric": "196", "name": "Cyprus", "region": "Europe",
-    "system": "Unitary presidential republic", "systemType": "presidential", "status": "stable",
+    "iso3": "VAT",
+    "iso2": "va",
+    "numeric": "336",
+    "name": "Vatican City",
+    "region": "Europe",
+    "system": "Absolute elective theocratic monarchy",
+    "systemType": "theocratic",
+    "status": "stable",
     "executive": {
       "leader": "headOfState",
-      "headOfState": { "name": "Nikos Christodoulides", "title": "President", "party": "Independent", "since": "2023-02-28" },
-      "headOfGovernment": { "name": "Nikos Christodoulides", "title": "President", "since": "2023-02-28" },
-      "governingParties": ["Independent president backed by DIKO and others"]
+      "headOfState": {
+        "name": "Pope Leo XIV (Robert Francis Prevost)",
+        "title": "Sovereign Pontiff",
+        "since": "2025-05-08"
+      },
+      "headOfGovernment": {
+        "name": "Sr. Raffaella Petrini (Governorate); Cardinal Pietro Parolin (Secretary of State)",
+        "title": "President of the Governorate / Secretary of State",
+        "since": "2025-03-01 (Petrini); 2013-10-15 (Parolin)"
+      },
+      "governingParties": [
+        "None"
+      ]
     },
-    "legislature": [{ "name": "House of Representatives (56)", "control": "No majority", "detail": "May 2026: DISY 17, AKEL 15, ELAM 8, DIKO 8, ALMA 4, Direct Democracy 4." }],
+    "legislature": [
+      {
+        "name": "Pontifical Commission for Vatican City State",
+        "control": "Appointed by the Pope",
+        "detail": "Presided over by Sr. Raffaella Petrini, who also heads the Governorate. Legislative power is delegated by the Pope, who keeps full legislative authority."
+      }
+    ],
+    "judiciary": "Vatican tribunals; the Pope holds supreme judicial power.",
+    "elections": [
+      {
+        "name": "Papal conclave",
+        "date": "2025-05-08",
+        "status": "held",
+        "note": "Elected Cardinal Robert Francis Prevost as Pope Leo XIV, the first US-born pope. A new conclave is held only when the papacy falls vacant. No national election is scheduled."
+      }
+    ],
+    "synopsis": "Pope Leo XIV, the first American pope, has emphasised continuity with Francis on social issues while seeking unity within the Church. In May 2026 he published his first encyclical, Magnifica humanitas, on protecting the human person in the age of artificial intelligence. He has also continued administrative and financial reforms in the Curia and the Diocese of Rome.",
+    "policies": [
+      "Peace diplomacy (Ukraine, Middle East) and disarmament",
+      "Ethics of artificial intelligence (encyclical Magnifica humanitas, 2026)",
+      "Financial reform of the Holy See, including the June 2026 overhaul of the financial watchdog",
+      "Curia and Diocese of Rome governance reform, and synodality"
+    ],
+    "challenges": [
+      "Fragile finances: a long-running structural deficit and pension fund shortfall, despite a small reported surplus for 2024",
+      "Abuse-crisis accountability",
+      "Internal divisions within the Church"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Pope Leo XIV is still in office (active as of 30 Nov 2026); Cardinal Parolin is still Secretary of State; Sr. Petrini is still President of the Governorate and the Pontifical Commission (since 1 March 2025). Added: the first encyclical (May 2026) and the June 2026 financial-watchdog overhaul. Not confirmed: the Holy See's 2025 accounts. The latest published result found is a EUR 1.6m surplus for 2024, reported in November 2025, so the finances challenge was reworded instead of called a current deficit. The executive leader is unchanged."
+  },
+  {
+    "iso3": "ESP",
+    "iso2": "es",
+    "numeric": "724",
+    "name": "Spain",
+    "region": "Europe",
+    "system": "Parliamentary constitutional monarchy",
+    "systemType": "parliamentary-monarchy",
+    "status": "in-flux",
+    "executive": {
+      "leader": "headOfGovernment",
+      "headOfState": {
+        "name": "Felipe VI",
+        "title": "King",
+        "since": "2014"
+      },
+      "headOfGovernment": {
+        "name": "Pedro Sánchez",
+        "title": "Acting President of the Government (en funciones; formally dismissed after the 29 Nov 2026 election, BOE 1 Dec 2026)",
+        "party": "PSOE",
+        "since": "2018"
+      },
+      "governingParties": [
+        "PSOE (acting)",
+        "Sumar (acting; minority coalition)"
+      ]
+    },
+    "legislature": [
+      {
+        "name": "Congress of Deputies (350)",
+        "control": "Elected 29 Nov 2026; the PP and Vox together hold a majority. The new Congress meets on 23 Dec 2026",
+        "detail": "Provisional count, 99.99% counted: PP 132, PSOE 116, Vox 52, ERC 11, Frente Amplio 10, EH Bildu 7, Junts 5, Adelante Andalucía 4, Compromís 3, BNG 3, PNV 3, Coalición Canaria 2, UPN-PP 2. A majority is 176. The PP and Vox together hold 184 seats, or 186 with UPN-PP. The provincial electoral boards carry out the final count from 4 to 7 Dec 2026."
+      },
+      {
+        "name": "Senate (266)",
+        "control": "Elected 29 Nov 2026; the PP has an absolute majority. The new Senate meets on 23 Dec 2026",
+        "detail": "Provisional count: the PP won 128 of the directly elected seats, including 2 for UPN-PP. That is a majority of them, and the press reports about 151 PP senators in total once the senators appointed by the regional parliaments are included. The PP and Vox together fall short of a three-fifths majority."
+      }
+    ],
+    "judiciary": "Constitutional Court and Supreme Court. Corruption investigations have involved PSOE figures. The PP and Vox lack the three-fifths Senate majority needed to renew Constitutional Court judges on their own.",
+    "elections": [
+      {
+        "name": "General election",
+        "date": "2023-07-23",
+        "status": "held"
+      },
+      {
+        "name": "Snap general election",
+        "date": "2026-11-29",
+        "status": "held",
+        "note": "Called on 5 October 2026 and held on 29 November 2026. Figures are the Interior Ministry's provisional count with 99.99% counted; turnout was 79.52%. Congress of Deputies (350 seats; 176 for a majority): PP 132 (32.53%), PSOE 116 (28.87%), Vox 52 (16.10%), ERC 11 (3.00%), Frente Amplio 10 (5.07%), EH Bildu 7 (1.81%), Junts 5 (1.51%), Adelante Andalucía 4 (1.91%), Compromís 3 (1.39%), BNG 3 (1.01%), PNV 3 (0.90%), Coalición Canaria 2 (0.45%), UPN-PP 2 (0.41%). The PP and Vox together hold 184 seats, or 186 with UPN-PP. In the Senate the PP won 128 of the directly elected seats, including 2 for UPN-PP, which gives it an absolute majority. The provincial electoral boards carry out the final count, including votes from abroad, from 4 to 7 December 2026. The BOE of 1 December 2026 published the formal dismissal of Sánchez and his government, which stays in office as a caretaker government (en funciones). The new Cortes meet on 23 December 2026; the investiture vote has no date yet and is expected in January 2027."
+      },
+      {
+        "name": "General election (due)",
+        "date": "2030",
+        "status": "upcoming",
+        "note": "Due by the end of the four-year term of the Cortes elected in 2026 (Article 68 of the Constitution), unless they are dissolved earlier."
+      }
+    ],
+    "synopsis": "In the snap election of 29 November 2026, Alberto Núñez Feijóo's People's Party came first with 132 of the 350 seats in the Congress. The Socialists won 116 and Vox 52, so the PP and Vox together hold 184 seats, more than the 176 needed for a majority. Pedro Sánchez's government was formally dismissed on 1 December and stays in office as a caretaker while the PP negotiates with Vox ahead of the new Cortes meeting on 23 December and an investiture vote expected in January 2027.",
+    "policies": [
+      "Caretaker government limited to routine business and urgent matters; it cannot submit bills or a budget",
+      "Housing affordability and rent regulation (outgoing government)",
+      "PP–Vox negotiations on a government programme; Vox has raised demands on immigration ('remigration', 'national priority') and deregulation",
+      "Catalan amnesty and regional financing"
+    ],
+    "challenges": [
+      "Government formation and the terms of a PP–Vox agreement",
+      "Housing crisis and protests",
+      "Corruption investigations",
+      "No budget passed since 2023",
+      "Migration pressure (Ceuta, Canaries)"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "The results are the Interior Ministry's provisional count with 99.99% counted. Datadista, CNBC and ABC (30 Nov) report the same Congress seats and vote shares. The final count by the provincial electoral boards (4–7 Dec 2026, per La Moncloa) has not yet been published. The Objective, Infobae and Córdoba BN report that the BOE of 1 Dec 2026 published Sánchez's dismissal (a decree dated 30 Nov, under Articles 62 and 101) and that the government stays en funciones until the new president takes office. Senate: Telecinco and Newtral report 128 PP seats including UPN-PP. Telecinco and The Objective put the number of seats contested at 209, against the 208 recorded in 2023, and Mundiario gives the PP about 151 senators in total. The chamber's total size was not confirmed, so '266' is kept. An Infobae live-blog headline (1 Dec) refers to Sánchez resigning from the PSOE leadership, but this could not be confirmed from the article text, so his party affiliation is left unchanged. Update the executive once a new President of the Government takes office."
+  },
+  {
+    "iso3": "PRT",
+    "iso2": "pt",
+    "numeric": "620",
+    "name": "Portugal",
+    "region": "Europe",
+    "system": "Unitary semi-presidential republic",
+    "systemType": "semi-presidential",
+    "status": "stable",
+    "executive": {
+      "leader": "headOfGovernment",
+      "headOfState": {
+        "name": "António José Seguro",
+        "title": "President",
+        "party": "Socialist Party (PS)",
+        "since": "2026-03-09"
+      },
+      "headOfGovernment": {
+        "name": "Luís Montenegro",
+        "title": "Prime Minister",
+        "party": "PSD (Democratic Alliance)",
+        "since": "2024-04-02"
+      },
+      "governingParties": [
+        "PSD",
+        "CDS–PP (Democratic Alliance)"
+      ]
+    },
+    "legislature": [
+      {
+        "name": "Assembly of the Republic (230)",
+        "control": "AD minority",
+        "detail": "Seats won in May 2025: AD 91, Chega 60, PS 58, IL 9, Livre 6, PCP 3, BE 1, PAN 1, JPP 1. The 2027 budget passed its first reading on 28 October 2026 because the PS abstained and Chega voted against. In late November the government lost several votes at committee stage."
+      }
+    ],
+    "judiciary": "Constitutional Court and Supreme Court of Justice.",
+    "elections": [
+      {
+        "name": "Legislative election",
+        "date": "2025-05-18",
+        "status": "held",
+        "note": "Snap election. Montenegro's AD came first but without a majority, and Chega overtook the PS to become the second-largest party."
+      },
+      {
+        "name": "Presidential runoff",
+        "date": "2026-02-08",
+        "status": "held",
+        "note": "Seguro, backed by the PS, beat Chega's André Ventura by about 67% to 33%. He took office on 9 March 2026, succeeding Marcelo Rebelo de Sousa."
+      },
+      {
+        "name": "Legislative election",
+        "date": "2029",
+        "status": "upcoming",
+        "note": "Due by 2029 at the latest. Montenegro has said he intends to complete his term to 2029."
+      }
+    ],
+    "synopsis": "Luís Montenegro's centre-right Democratic Alliance runs a minority government in a fragmented parliament where the far-right Chega is the second-largest party. It needs the Socialists or Chega to pass legislation. António José Seguro, a former Socialist leader, became president in March 2026.",
+    "policies": [
+      "Income-tax (IRS) cuts and a rise in the minimum wage to €970 in the 2027 budget",
+      "Housing supply measures",
+      "Labour-law reform package ('Trabalho XXI')",
+      "Tighter immigration and nationality rules",
+      "Health-service waiting-time reduction"
+    ],
+    "challenges": [
+      "Passing budgets and laws without a parliamentary majority",
+      "Housing costs and protests",
+      "Union opposition to labour reform, including general strikes in December 2025 and June 2026",
+      "Fiscal pressure from the energy crisis and storm damage",
+      "Growing support for Chega"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Seguro has been president since 9 March 2026 and Montenegro remains prime minister. Montenegro rejected calls to resign after the committee-stage budget defeats in late November 2026. Not confirmed: the result of the final vote on the 2027 budget, which was reported as scheduled for late November. Status stays 'stable' until a failed vote is confirmed. The 2025 seat breakdown and Seguro's party label could not be checked again in this review and are kept as they were."
+  },
+  {
+    "iso3": "MLT",
+    "iso2": "mt",
+    "numeric": "470",
+    "name": "Malta",
+    "region": "Europe",
+    "system": "Unitary parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "stable",
+    "executive": {
+      "leader": "headOfGovernment",
+      "headOfState": {
+        "name": "Myriam Spiteri Debono",
+        "title": "President",
+        "since": "2024-04"
+      },
+      "headOfGovernment": {
+        "name": "Robert Abela",
+        "title": "Prime Minister",
+        "party": "Labour Party",
+        "since": "2020-01"
+      },
+      "governingParties": [
+        "Labour Party"
+      ]
+    },
+    "legislature": [
+      {
+        "name": "House of Representatives",
+        "control": "Labour majority (42 of 79 seats)",
+        "detail": "Labour 42, Nationalist Party 37. The totals include 6 seats each from the gender corrective mechanism. Alex Borg leads the Nationalist Party and is Leader of the Opposition. Carmelo Abela (Labour) has been Speaker since 20 June 2026."
+      }
+    ],
+    "judiciary": "Constitutional Court and Court of Appeal.",
+    "elections": [
+      {
+        "name": "General election",
+        "date": "2026-05-30",
+        "status": "held",
+        "note": "Called nearly a year early. Labour won a record fourth straight term with about 52% of first-preference votes and 36 directly elected seats. The Nationalist Party won about 45% and 29 seats. With 6 gender-corrective seats each, the final count is 42 to 37. The vote gap narrowed from 39,474 in 2022 to 21,721."
+      },
+      {
+        "name": "General election (due)",
+        "date": "2031",
+        "status": "upcoming"
+      }
+    ],
+    "synopsis": "Robert Abela has been Prime Minister since January 2020. He won a third term in the early general election of 30 May 2026, when Labour secured a record fourth consecutive victory, but by a narrower margin. The Nationalist Party, led by Alex Borg since September 2025, forms the opposition with 37 of 79 seats.",
+    "policies": [
+      "Energy-price subsidies",
+      "Infrastructure and economic growth",
+      "Rule-of-law reforms"
+    ],
+    "challenges": [
+      "Governance and corruption concerns",
+      "Rising public spending and fiscal deficit",
+      "Overdevelopment and congestion",
+      "Labour shortages"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: 2026 election results and final seat totals, Abela as PM in the 2026–2031 government (ministers took office 4 June 2026), Borg as opposition leader, the new Speaker, and Spiteri Debono as head of state since 2024. Hit the search limit before the policies list and the president's current status could be checked again in detail, so those keep their existing values. Added the deficit challenge based on a Central Bank of Malta update reported in November 2026."
+  },
+  {
+    "iso3": "GRC",
+    "iso2": "gr",
+    "numeric": "300",
+    "name": "Greece",
+    "region": "Europe",
+    "system": "Unitary parliamentary republic",
+    "systemType": "parliamentary-republic",
+    "status": "stable",
+    "executive": {
+      "leader": "headOfGovernment",
+      "headOfState": {
+        "name": "Konstantinos Tasoulas",
+        "title": "President",
+        "party": "New Democracy",
+        "since": "2025-03-13"
+      },
+      "headOfGovernment": {
+        "name": "Kyriakos Mitsotakis",
+        "title": "Prime Minister",
+        "party": "New Democracy",
+        "since": "2019-07-08"
+      },
+      "governingParties": [
+        "New Democracy"
+      ]
+    },
+    "legislature": [
+      {
+        "name": "Hellenic Parliament (300)",
+        "control": "New Democracy majority",
+        "detail": "ND 156 of 300 seats (151 needed for a majority). PASOK–KINAL is the largest opposition party in parliament with 36 seats, followed by KKE with 21 and Syriza with 11. Alexis Tsipras's new party ELAS, founded in May 2026, polls second but is not yet represented as a parliamentary group."
+      }
+    ],
+    "judiciary": "Independent judiciary headed by the Supreme Civil and Criminal Court (Areios Pagos), the Council of State (supreme administrative court) and the Court of Audit; a Special Highest Court resolves constitutional and electoral disputes.",
+    "elections": [
+      {
+        "name": "Legislative election",
+        "date": "2023-06-25",
+        "status": "held",
+        "note": "Second election of 2023, held under a bonus-seat system. New Democracy won about 40.6% and 158 seats, an outright majority, and Mitsotakis was re-appointed Prime Minister."
+      },
+      {
+        "name": "Legislative election",
+        "date": "2027",
+        "status": "upcoming",
+        "note": "Due by mid-2027. In September 2026 Mitsotakis ruled out a snap vote and said the election will be held in spring 2027. Reports suggest May 2027, but no formal date has been set."
+      }
+    ],
+    "synopsis": "Kyriakos Mitsotakis's single-party New Democracy government holds a narrow parliamentary majority and has overseen economic recovery, debt reduction and credit-rating upgrades. It has lost support in the polls after the Tempi rail-disaster fallout and the OPEKEPE farm-subsidy scandal, while Alexis Tsipras's new ELAS party has risen to second place. The government is preparing for a general election in spring 2027.",
+    "policies": [
+      "Fiscal plan to 2030 with €11.45bn of permanent measures, including tax cuts and wage increases",
+      "Debt reduction and keeping investment-grade status",
+      "Defence modernisation and armed-forces reform",
+      "Housing and cost-of-living support",
+      "Opposing cuts to EU farm and cohesion funding in the next EU budget"
+    ],
+    "challenges": [
+      "Tempi train crash accountability",
+      "OPEKEPE farm-subsidy scandal",
+      "Cost of living and housing affordability",
+      "Falling poll support and a more fragmented opposition ahead of the 2027 election",
+      "Relations with Turkey"
+    ],
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "iso3": "CYP",
+    "iso2": "cy",
+    "numeric": "196",
+    "name": "Cyprus",
+    "region": "Europe",
+    "system": "Unitary presidential republic",
+    "systemType": "presidential",
+    "status": "stable",
+    "executive": {
+      "leader": "headOfState",
+      "headOfState": {
+        "name": "Nikos Christodoulides",
+        "title": "President",
+        "party": "Independent",
+        "since": "2023-02-28"
+      },
+      "headOfGovernment": {
+        "name": "Nikos Christodoulides",
+        "title": "President",
+        "since": "2023-02-28"
+      },
+      "governingParties": [
+        "Independent president backed by DIKO (two other supporting parties, reportedly DIPA and EDEK, lost all their House seats in May 2026)"
+      ]
+    },
+    "legislature": [
+      {
+        "name": "House of Representatives (56)",
+        "control": "No majority",
+        "detail": "Elected 24 May 2026: DISY 17, AKEL 15, ELAM 8, DIKO 8, ALMA 4, Direct Democracy 4. Speaker Annita Demetriou (DISY), re-elected 4 June 2026. 24 Turkish Cypriot seats remain vacant."
+      }
+    ],
     "judiciary": "Supreme Constitutional Court and Supreme Court.",
     "elections": [
-      { "name": "Parliamentary election", "date": "2026-05-24", "status": "held", "note": "Far-right ELAM became joint third; new outsider parties entered." },
-      { "name": "Presidential election", "date": "2028-02", "status": "upcoming" }
+      {
+        "name": "Parliamentary election",
+        "date": "2026-05-24",
+        "status": "held",
+        "note": "DISY 27.2% (17 seats), AKEL 23.9% (15), ELAM 10.9% (8), DIKO 10.0% (8), ALMA 5.8% (4), Direct Democracy 5.4% (4); turnout 66.9%. Far-right ELAM tied DIKO for third; two new parties entered."
+      },
+      {
+        "name": "Presidential election",
+        "date": "2028-02",
+        "status": "upcoming",
+        "note": "DISY picked Averof Neophytou as its candidate on 28 November 2026; Christodoulides is expected to launch his re-election bid in March 2027."
+      }
     ],
-    "synopsis": "Christodoulides holds Cyprus's EU Council presidency in the first half of 2026 and faces a fragmented House after ELAM's surge.",
-    "policies": ["EU Council presidency (Jan–Jun 2026)", "Reunification talks under UN auspices", "Energy and gas development"],
-    "challenges": ["Cyprus problem / division of the island", "Migration", "Corruption allegations"],
-    "lastVerified": "2026-10-25"
+    "synopsis": "President Nikos Christodoulides, an independent, leads the government. He faces a split House of Representatives after the May 2026 election, in which the far-right ELAM gained ground and two of his supporting parties lost all their seats. After Cyprus's EU Council presidency (January–June 2026) and an August 2026 cabinet reshuffle, the parties are turning to the February 2028 presidential election.",
+    "policies": [
+      "Held the EU Council presidency (January–June 2026)",
+      "Reunification talks under UN auspices",
+      "Energy and gas development",
+      "Attracting technology and investment (e.g. ties with the US)"
+    ],
+    "challenges": [
+      "Cyprus problem / division of the island",
+      "Migration",
+      "Corruption allegations",
+      "Governing without a stable majority in the House of Representatives"
+    ],
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed 2026-12-01: President, 2026 election results, Speaker, August 2026 cabinet reshuffle and DISY's 2028 candidate. Not re-checked because searches ran out: exact governing-party line-up after the reshuffle (sources say DIKO's role was expected to grow; DIPA and EDEK are not named in the results found), the exact 2028 election date (February 2028 assumed from the five-year cycle), the state of the UN-led talks, and details behind the existing corruption-allegations entry. Existing values kept."
   }
 ]

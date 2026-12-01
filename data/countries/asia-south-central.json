@@ -41,7 +41,7 @@
         "note": "Ashraf Ghani was declared the winner with 50.64% against 39.52% for Abdullah Abdullah, who disputed the result. This was the last national election before the Taliban took power in 2021. The Taliban dissolved the election commission in December 2021, and no national election is scheduled."
       }
     ],
-    "synopsis": "The Taliban have governed Afghanistan as the Islamic Emirate since taking Kabul in August 2021. Supreme leader Hibatullah Akhundzada rules by decree from Kandahar, and a cabinet led by Prime Minister Mohammad Hasan Akhund runs the government in Kabul. Russia is the only country that formally recognises the government, and Afghanistan's UN seat remains with a representative of the former republic.",
+    "synopsis": "The Taliban have governed Afghanistan as the Islamic Emirate since taking Kabul in August 2021. Supreme leader Hibatullah Akhundzada rules by decree, mainly from Kandahar, and a cabinet led by Prime Minister Mohammad Hasan Akhund runs the government in Kabul. Russia is the only country that formally recognises the government, and Afghanistan's UN seat remains with a representative of the former republic.",
     "policies": [
       "Rule by decree under the Taliban's interpretation of Sharia, with no parliament or elections",
       "Bans on secondary and university education for girls and women, and limits on women's work and public life",
@@ -56,7 +56,8 @@
       "Humanitarian and economic pressure, including returnees from Pakistan and Iran",
       "Security threats from the Islamic State's regional branch and disputes over militant groups operating across the border"
     ],
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Hibatullah Akhundzada is still supreme leader and made a rare visit to Kabul on 17 November 2026 (AFP via Dawn); Russia is still the only state with formal recognition (since July 2025); the Taliban had not obtained the UN seat as of August 2026. Not re-confirmed because the search limit was reached: Mohammad Hasan Akhund as prime minister (latest source found was from 2025), Abdul Hakim Haqqani as chief justice, any UN credentials decision in late 2026, and the current state of the Pakistan conflict (latest talks found were in Urumqi, China, in April 2026). These values are kept as they were."
   },
   {
     "iso3": "BGD",
@@ -82,14 +83,15 @@
         "since": "2026-02-17"
       },
       "governingParties": [
-        "Bangladesh Nationalist Party"
+        "Bangladesh Nationalist Party",
+        "BNP electoral allies (including Bangladesh Jatiya Party)"
       ]
     },
     "legislature": [
       {
         "name": "Jatiya Sangsad (National Parliament)",
         "control": "Bangladesh Nationalist Party (two-thirds majority with allies); Jamaat-e-Islami leads the opposition",
-        "detail": "350 seats: 300 directly elected and 50 reserved for women. February 2026 election: BNP 209 of 299 contested seats (212 with allies), Jamaat-e-Islami 68 (77 for its 11-party alliance), National Citizen Party 6. Reserved women's seats filled in 2026: BNP-led alliance 36, Jamaat-led alliance 13, independents 1."
+        "detail": "350 seats: 300 directly elected and 50 reserved for women. February 2026 election: BNP 209 of 299 contested seats (212 with allies), Jamaat-e-Islami 68 (77 for its 11-party alliance), National Citizen Party 6. Reserved women's seats filled in 2026: BNP-led alliance 36, Jamaat-led alliance 13, independents 1. A by-election for Thakurgaon-1, which Mirza Fakhrul vacated when he became president, was held on 29 October 2026 (BNP candidate Mirza Faisal Amin, Jamaat candidate Delwar Hossain)."
       }
     ],
     "judiciary": "The Supreme Court has an Appellate Division and a High Court Division and is headed by Chief Justice Zubayer Rahman Chowdhury, appointed in December 2025. The International Crimes Tribunal is trying cases over the 2024 crackdown on protesters, including in absentia proceedings against former Prime Minister Sheikh Hasina.",
@@ -113,23 +115,23 @@
         "note": "Due by law at the end of the parliament's five-year term. Union parishad (rural council) elections are scheduled in five phases from 21 January to 27 May 2027."
       }
     ],
-    "synopsis": "Bangladesh returned to elected government in February 2026 after an interim administration under Muhammad Yunus, which took over when the 2024 uprising ousted Sheikh Hasina. The BNP under Tarique Rahman won a two-thirds majority, Jamaat-e-Islami leads the opposition, and the Awami League's activities remain banned. Implementing the July Charter constitutional reforms approved in the referendum is the main dispute between the government and the opposition.",
+    "synopsis": "Bangladesh returned to elected government in February 2026 after an interim administration under Muhammad Yunus, which took over when the 2024 uprising ousted Sheikh Hasina. The BNP under Tarique Rahman won a two-thirds majority, Jamaat-e-Islami leads the opposition, and the Awami League's activities remain banned. Implementing the July Charter constitutional reforms is the main dispute between the government and the opposition, while political violence linked to the banned Awami League rose in late 2026.",
     "policies": [
-      "Constitutional amendments to implement the July Charter, drafted by a special parliamentary committee set up in July 2026",
+      "Constitutional amendments to implement the July Charter, drafted by a parliamentary committee that was re-formed on 11 November 2026 as a 12-member Constitution Amendment Committee without opposition members",
       "Laws on enforced disappearances and a national human rights commission, passed in September 2026",
       "Foreign policy based on sovereign equality, with warmer ties with Pakistan",
       "Seeking renewed international support for Rohingya refugees",
       "Preparing phased local elections for 2027"
     ],
     "challenges": [
-      "Dispute with the opposition, which is boycotting the process, over how to implement the July Charter reforms",
-      "A wave of makeshift bomb attacks that the government blames on the banned Awami League",
+      "Dispute with the opposition over how to implement the July Charter; Jamaat's leader warned on 29 November that the party may leave parliament if it becomes ineffective",
+      "Crude bomb attacks, arson and deadly clashes around Awami League 'lockdown' protests in November 2026, and reprisal attacks on Awami League property",
+      "Tension over Sheikh Hasina's announced plan to return from India in December, with rival rallies planned by the BNP, Jamaat and the NCP",
       "Strained relations with India, including over Sheikh Hasina's presence there and border push-ins",
-      "Energy crisis",
-      "Hosting Rohingya refugees from Myanmar"
+      "Energy crisis and hosting Rohingya refugees from Myanmar"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Seat totals differ slightly by source: BNP won 209 of 299 contested seats per most reports, but 210 of 300 per IPU Parline. The current party breakdown after the reserved-seat allocation and any by-elections, including for Thakurgaon-1, which Mirza Fakhrul vacated, could not be confirmed. It is also unconfirmed whether any BNP allies hold cabinet posts, and when the constitutional amendment bill will be put to parliament."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Search limits stopped me from checking everything. Not confirmed: the result of the 29 October 2026 Thakurgaon-1 by-election; the Chief Justice; the details of the International Crimes Tribunal proceedings against Sheikh Hasina; and whether the union parishad election schedule has changed. These keep their existing values. Seat totals also differ by source: BNP won 209 of 299 contested seats per most reports but 210 of 300 per IPU Parline. One reference source puts the 11-party alliance at 88 of 350 seats, against 90 from the figures above. Confirmed: BNP allies hold cabinet posts, including Andaleeve Rahman Partho (Bangladesh Jatiya Party) as information minister since the August 2026 reshuffle. No date has been confirmed for putting the constitutional amendment bill to parliament."
   },
   {
     "iso3": "BTN",
@@ -161,7 +163,7 @@
       {
         "name": "National Assembly (Tshogdu)",
         "control": "People's Democratic Party (majority, 31 of 47 seats); Bhutan Tendrel Party in opposition (16)",
-        "detail": "47 seats; 2023-24 election: People's Democratic Party 30, Bhutan Tendrel Party 17. The PDP won the Nubi-Tangsibji by-election in September 2025, taking the seat from the BTP. Speaker: Tempa Dorji, an opposition MP, elected in August 2026 after Lungten Dorji (PDP) resigned; he is the first opposition member to hold the post."
+        "detail": "47 seats. Result of the 2023-24 election: People's Democratic Party 30, Bhutan Tendrel Party 17. The PDP took the Nubi-Tangsibji seat from the BTP in a 2025 by-election. Speaker: Tempa Dorji (BTP, Maenbi-Tsaenkhar), elected on 19 August 2026 by 24 votes to 23 over the PDP candidate, Health Minister Tandin Wangchuk. He is the first opposition member to hold the post. The election followed the resignation of Lungten Dorji (PDP), which the King accepted on 15 August 2026. Lungten Dorji resigned to become Home Minister."
       },
       {
         "name": "National Council (Gyelyong Tshogde)",
@@ -169,7 +171,7 @@
         "detail": "25 members; last elected 20 April 2023"
       }
     ],
-    "judiciary": "The Supreme Court, led by Chief Justice Norbu Tshering (appointed in July 2025) and four Drangpons (justices), is the highest appellate court and guardian of the Constitution, above the High Court and dzongkhag and dungkhag courts. No notable conflict with the other branches has been reported.",
+    "judiciary": "The Supreme Court is the highest appellate court and guardian of the Constitution, above the High Court and the dzongkhag and dungkhag courts. It is led by Chief Justice Norbu Tshering, who took office on 30 July 2025 after Chogyal Dago Rigdzin's five-year term ended, and has four Drangpons (justices). No notable conflict with the other branches has been reported.",
     "elections": [
       {
         "name": "National Council election",
@@ -187,13 +189,19 @@
         "name": "National Assembly by-election (Nubi-Tangsibji)",
         "date": "2025-09-04",
         "status": "held",
-        "note": "Held after the BTP member for the constituency resigned. The PDP's Phuntsho Dendup won, raising the PDP to 31 of 47 seats."
+        "note": "Held after the BTP member for the constituency resigned. The PDP's Phuntsho Dendup won 57.37% of the vote against 42.63% for the BTP's Tashi Samdrup, raising the PDP to 31 of 47 seats."
       },
       {
         "name": "Local government elections: Dzongkhag Thromde Tshogde (first phase)",
         "date": "2026-07-15",
         "status": "held",
-        "note": "First phase of the fourth local government elections, held for the Thimphu and Phuentshogling thromdes (municipalities). Further phases are pending."
+        "note": "First phase of the fourth local government elections, held for the Thimphu and Phuentshogling thromdes (municipalities); the election was called on 11 June 2026. Turnout was 33.92% of registered voters, according to the Election Commission."
+      },
+      {
+        "name": "Local government elections (second phase)",
+        "date": "2027",
+        "status": "upcoming",
+        "note": "Remaining phase of the fourth local government elections. The Election Commission refers to the '4th Local Government Elections, 2027'. Exact date not yet confirmed."
       },
       {
         "name": "National Council election",
@@ -208,7 +216,7 @@
         "note": "Due by law at the end of the five-year term of the parliament elected in 2023-24. It could be held in late 2028 or early 2029. Date not yet set."
       }
     ],
-    "synopsis": "Bhutan is a constitutional monarchy that has held democratic elections since 2008. Prime Minister Tshering Tobgay's People's Democratic Party has governed since January 2024 and holds 31 of 47 National Assembly seats after a 2025 by-election, and the Bhutan Tendrel Party is the opposition. King Jigme Khesar Namgyel Wangchuck remains highly influential, notably through royal initiatives such as the Gelephu Mindfulness City.",
+    "synopsis": "Bhutan is a constitutional monarchy that has held democratic elections since 2008. Prime Minister Tshering Tobgay's People's Democratic Party has governed since January 2024 and holds 31 of 47 National Assembly seats, though in August 2026 the opposition Bhutan Tendrel Party's Tempa Dorji was elected Speaker. King Jigme Khesar Namgyel Wangchuck remains highly influential, notably through royal initiatives such as the Gelephu Mindfulness City.",
     "policies": [
       "Economic revival and private-sector growth to create jobs and slow emigration",
       "Development of the Gelephu Mindfulness City special administrative region",
@@ -221,10 +229,10 @@
       "Youth unemployment and limited private-sector jobs",
       "Fiscal pressures and heavy dependence on hydropower revenue",
       "Unresolved boundary with China",
-      "Falling voter turnout and a pattern of ruling parties being voted out"
+      "Low and falling voter turnout, notably among young voters in the 2026 thromde elections"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Unconfirmed: reports that two cabinet ministers resigned in 2026, and who succeeded them; the exact date of Tempa Dorji's election as Speaker (Lungten Dorji's term is listed as ending on 19 August 2026). Exact dates for the next National Council and National Assembly elections have not been announced."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Tempa Dorji (BTP) was elected Speaker on 19 August 2026 after Lungten Dorji resigned on 15 August 2026. The resignations of the Home Minister (Tshering) and the Energy and Natural Resources Minister were announced on 11 August 2026. Unconfirmed: whether Lungten Dorji was formally appointed Home Minister, and who succeeded the Energy and Natural Resources Minister. Exact date of the first-phase thromde elections (kept as 15 July 2026). An Election Commission notice refers to a National Assembly by-election whose petition period ended on 22 March 2026; it could not be confirmed whether this was a separate by-election, or whether it changed the seat counts. Exact dates for the second-phase local elections and the next National Council and National Assembly elections have not been announced."
   },
   {
     "iso3": "IND",
@@ -264,7 +272,7 @@
       {
         "name": "Lok Sabha (House of the People)",
         "control": "National Democratic Alliance (BJP-led) majority",
-        "detail": "543 seats. The 2024 election gave the BJP 240 seats and the NDA 293; Congress won 99. As of late October 2026 the NDA has 319 seats (BJP 241, Nationalist Citizens Party of India 20, TDP 16, Shiv Sena 13, JD(U) 12). Opposition: Congress 98, Samajwadi Party 37, DMK 22. The NDA's gain came mainly from 20 Trinamool Congress MPs who joined the Nationalist Citizens Party of India in June 2026, and from six Shiv Sena (UBT) MPs whose merger with the Shinde-led Shiv Sena the Speaker approved."
+        "detail": "543 seats. The 2024 election gave the BJP 240 seats and the NDA 293; Congress won 99. As of late October 2026 the NDA has 319 seats (BJP 241, Nationalist Citizens Party of India 20, TDP 16, Shiv Sena 13, JD(U) 12). Opposition: Congress 98, Samajwadi Party 37, DMK 22. The NDA's gain came mainly from 20 of the Trinamool Congress's 28 MPs, who rebelled against Mamata Banerjee and merged into the Nationalist Citizens Party of India in June 2026, led by Kakoli Ghosh Dastidar. Six Shiv Sena (UBT) MPs also merged with the Shinde-led Shiv Sena after the Speaker approved it."
       },
       {
         "name": "Rajya Sabha (Council of States)",
@@ -272,7 +280,7 @@
         "detail": "245 seats (233 elected by state legislatures, 12 nominated). Rajya Sabha elections were held in stages through 2026, and the NDA kept its majority; reported at about 153 of 245 seats."
       }
     ],
-    "judiciary": "The Supreme Court of India sits at the top of an integrated judiciary and has the power to review whether laws are constitutional; Chief Justice Surya Kant has led it since 24 November 2025. Judges are appointed through a collegium of senior judges, which has been a long-running source of friction with the executive. The 2026 Trinamool Congress defections have also raised fresh questions about how the anti-defection law (the Tenth Schedule of the Constitution) is applied.",
+    "judiciary": "The Supreme Court of India sits at the top of an integrated judiciary and has the power to review whether laws are constitutional; Chief Justice Surya Kant has led it since 24 November 2025. Judges are appointed through a collegium of senior judges, which has been a long-running source of friction with the executive. The 2026 Trinamool Congress defections, carried out as a merger into the Nationalist Citizens Party of India, have also raised fresh questions about how the anti-defection law (the Tenth Schedule of the Constitution) is applied.",
     "elections": [
       {
         "name": "General election (Lok Sabha)",
@@ -293,7 +301,7 @@
         "note": "Due by law by 2029, at the end of the 18th Lok Sabha's five-year term."
       }
     ],
-    "synopsis": "India is a federal parliamentary republic governed by the BJP-led National Democratic Alliance under Prime Minister Narendra Modi, who began a third term in June 2024 after the BJP lost its single-party majority. In 2026 the BJP won the West Bengal assembly for the first time, after which the Trinamool Congress split. Twenty of its MPs moved to the governing coalition; with six Shiv Sena (UBT) MPs who joined the Shinde-led Shiv Sena, this raised the NDA's strength in the Lok Sabha to 319 seats.",
+    "synopsis": "India is a federal parliamentary republic governed by the BJP-led National Democratic Alliance under Prime Minister Narendra Modi, who began a third term in June 2024 after the BJP lost its single-party majority. In 2026 the BJP won the West Bengal assembly for the first time, after which the Trinamool Congress split. Twenty of its 28 MPs moved to the governing coalition through the Nationalist Citizens Party of India. Together with six Shiv Sena (UBT) MPs who joined the Shinde-led Shiv Sena, this raised the NDA's strength in the Lok Sabha to a reported 319 seats.",
     "policies": [
       "Viksit Bharat 2047 goal of making India a developed country by its centenary of independence",
       "Large public investment in infrastructure such as roads, railways and ports",
@@ -308,8 +316,8 @@
       "Relations between the central government and opposition-run states, including disputes over funding and federal powers",
       "Disputes over party defections and the anti-defection law after the 2026 Trinamool Congress split"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "The Rajya Sabha party tallies, including the NDA's figure of about 153 of 245 seats, come from secondary tallies and were not confirmed against Rajya Sabha Secretariat data. The Lok Sabha party-by-party figures behind the NDA's reported 319 seats were also not confirmed against Lok Sabha Secretariat data."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Only part of this record was verified on 2026-12-01 because the search tool hit its usage limit after one query. That query confirmed the following: in June 2026, 20 of the Trinamool Congress's 28 Lok Sabha MPs rebelled against Mamata Banerjee and merged into the Nationalist Citizens Party of India (NCPI), led by Kakoli Ghosh Dastidar. All other facts are carried over from the 2026-11-13 record and were not re-checked. These include the President, the Prime Minister, the Chief Justice, the governing parties, the Shiv Sena (UBT) merger and the West Bengal result. The Lok Sabha party-by-party figures behind the NDA's reported 319 seats are still unconfirmed against Lok Sabha Secretariat data. The Rajya Sabha tally of about 153 of 245 seats is still unconfirmed against Rajya Sabha Secretariat data. No national election date has passed since the last review, and none is under way. The status stays 'stable'."
   },
   {
     "iso3": "MDV",
@@ -342,33 +350,34 @@
       {
         "name": "People's Majlis",
         "control": "People's National Congress (supermajority)",
-        "detail": "93 seats; in February 2026, 72 of the 73 MPs who voted backed the government's constitutional amendment on holding presidential and parliamentary elections together"
+        "detail": "93 seats. The PNC holds 74, after winning 66 in the April 2024 election and gaining members since then. The Maldives Development Alliance holds 2. The Majlis passed the government's amendment to hold presidential and parliamentary elections together in early 2026, before it was put to a referendum."
       }
     ],
-    "judiciary": "The Supreme Court, headed by Chief Justice Abdul Ghanee Mohamed, is the highest court, above the High Court. The bench was reorganised in 2025, when several justices left office, and in April 2026 it upheld a challenged constitutional amendment, amid opposition concerns about judicial independence.",
+    "judiciary": "The Supreme Court, headed by Chief Justice Abdul Ghanee Mohamed (appointed in 2025 after Ahmed Muthasim Adnan retired in July 2025), is the highest court, above the High Court. The bench was reorganised in 2025. On 29 April 2026, in Ali Hussain v. State, it upheld a challenged constitutional amendment, amid opposition concerns about judicial independence.",
     "elections": [
       {
         "name": "Constitutional referendum and local council elections",
         "date": "2026-04-04",
         "status": "held",
-        "note": "Voters rejected the government's amendment to hold presidential and parliamentary elections together, with about 68% voting No in provisional results. This was the first national referendum under the 2008 constitution. In the same-day local council and Women's Development Committee elections (turnout about 73%), the PNC won the most seats in the final gazetted results (584 to the MDP's 563), while the opposition MDP won all five city mayoralties."
+        "note": "Voters rejected the government's amendment to hold presidential and parliamentary elections together, with about 68% voting No in provisional results. Official results announced on 5 April confirmed the rejection. This was the first national referendum under the 2008 constitution. Local council and Women's Development Committee elections were held the same day (turnout about 73%), with run-offs on some islands on 18 April. The PNC won the most seats overall (584 to the MDP's 563 in the gazetted results), while the opposition MDP won all five city mayoralties."
       },
       {
         "name": "Presidential election",
-        "date": "2028",
+        "date": "2028-09",
         "status": "upcoming",
-        "note": "Due by law at the end of the five-year presidential term"
+        "note": "Scheduled for September 2028, at the end of the five-year presidential term. The rejection of the April 2026 referendum keeps it separate from the parliamentary election. The opposition MDP's primary is expected in 2027."
       },
       {
         "name": "People's Majlis election",
         "date": "2029",
         "status": "upcoming",
-        "note": "Due by law at the end of the five-year parliamentary term elected in 2024"
+        "note": "Expected in early 2029, at the end of the five-year parliamentary term elected in April 2024"
       }
     ],
-    "synopsis": "President Mohamed Muizzu of the People's National Congress has led the Maldives since November 2023, and his party holds a supermajority in the People's Majlis. In April 2026 voters rejected his proposal to hold presidential and parliamentary elections together. The opposition Maldivian Democratic Party is divided but has kept a strong local base, including the Malé mayoralty.",
+    "synopsis": "President Mohamed Muizzu of the People's National Congress has led the Maldives since November 2023, and his party holds a supermajority of 74 of the 93 seats in the People's Majlis. In April 2026 voters rejected his proposal to hold presidential and parliamentary elections together. The opposition Maldivian Democratic Party, now chaired by former president Mohamed Nasheed, kept a strong local base including the city mayoralties and has set out a constitutional reform agenda before the September 2028 presidential election.",
     "policies": [
       "Reducing the public debt and seeking economic independence, which the President describes as the country's main task",
+      "Raising revenue through tax changes, including amendments to the income tax, GST and tax administration laws published in November 2026",
       "Large foreign-investment and development projects, including a contested deal with the Gulf developer Eagle Hills",
       "Reshaping the constitution and institutions, including a failed attempt to hold presidential and parliamentary elections together",
       "Lobbying for climate adaptation and climate finance in international forums"
@@ -378,10 +387,10 @@
       "Opposition and press-freedom groups' concerns about power concentrated in the executive, protest restrictions and media freedom",
       "Public controversy over transparency and foreign control of land in the Eagle Hills deal",
       "Sea-level rise and climate vulnerability",
-      "Political divisions, including a split between the MDP and The Democrats"
+      "Upheaval in the opposition before 2028: the MDP's presidency is vacant, and Abdulla Shahid, a senior MDP figure who was seeking its presidential nomination, was arrested in November 2026 on a charge of sexually abusing a minor"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Not confirmed: the current seat count by party in the People's Majlis (elected April 2024) and the current members of the governing coalition beyond the People's National Congress. Also not confirmed: the referendum's final certified percentage (provisional results gave about 68% No), and the exact dates of the next presidential (2028) and parliamentary (2029) elections."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed 2026-12-01: Muizzu is still President. The PNC holds 74 of 93 Majlis seats and the MDA holds 2, according to party data as of late November 2026. Abdul Ghanee Mohamed is Chief Justice. The presidential election is scheduled for September 2028 and the parliamentary election for early 2029. Mohamed Nasheed now chairs the MDP, and Abdulla Shahid was arrested in November 2026. The 'split between the MDP and The Democrats' challenge was replaced because Nasheed, who founded The Democrats, now leads the MDP. Not confirmed: (1) whether the MDA or other parties are formally in the governing coalition, so governingParties lists only the PNC; (2) the referendum's final certified percentage (provisional results gave about 68% No); (3) the local council seat totals: a secondary source gives the PNC 216 council seats, which may count councils only and not Women's Development Committees, so the gazetted figures of 584 to 563 are kept; (4) the exact vote count when the Majlis passed the amendment: one report says 46 votes, and the earlier figure of 72 of 73 was removed because it could not be confirmed; (5) whether Shahid has been formally charged in court and the outcome of the case; (6) whether Muizzu has been re-nominated as the PNC's 2028 candidate."
   },
   {
     "iso3": "NPL",
@@ -413,21 +422,21 @@
       {
         "name": "House of Representatives (Pratinidhi Sabha)",
         "control": "Rastriya Swatantra Party (single-party majority)",
-        "detail": "275 seats (165 first-past-the-post, 110 proportional). 5 March 2026 result: Rastriya Swatantra Party 182, Nepali Congress 38, CPN (UML) 25, Nepal Communist Party 17, Shram Sanskriti Party 7, Rastriya Prajatantra Party 5, independent 1 (Mahabir Pun). Speaker: Dol Prasad Aryal (Rastriya Swatantra Party), elected unopposed on 5 April 2026. Leader of the Opposition: Bhishma Raj Angdembe (Nepali Congress), since April 2026."
+        "detail": "275 seats (165 first-past-the-post, 110 proportional). 5 March 2026 result: Rastriya Swatantra Party 182, Nepali Congress 38, CPN (UML) 25, Nepal Communist Party 17, Shram Sanskriti Party 7, Rastriya Prajatantra Party 5, independent 1 (Mahabir Pun). Speaker: Dol Prasad Aryal (Rastriya Swatantra Party), elected unopposed on 5 April 2026. Leader of the Opposition: Bhishma Raj Angdembe (Nepali Congress), since April 2026. In mid-November 2026 the law minister said the government would soon summon the next parliamentary session, after the Prime Minister's official visit to India."
       },
       {
         "name": "National Assembly (Rashtriya Sabha)",
         "control": "No single-party majority; opposition parties hold most seats, with the Nepali Congress the largest group",
-        "detail": "59 seats (56 elected by provincial electoral colleges, 3 nominated). Composition reported in March 2026: Nepali Congress 24, Nepal Communist Party 17, CPN (UML) 10, Janata Samajbadi Party-Nepal 3, Rastriya Janamorcha 1, nominated 2 (including the chair), vacant 2. Chairperson: Narayan Prasad Dahal."
+        "detail": "59 seats (56 elected by provincial electoral colleges, 3 nominated). Composition reported in March 2026: Nepali Congress 24, Nepal Communist Party 17 (some later sources list 18), CPN (UML) 10, Janata Samajbadi Party-Nepal 3, Rastriya Janamorcha 1, nominated 2 (including the chair), vacant 2. Chairperson: Narayan Prasad Dahal (Nepal Communist Party). Deputy Chairperson: Lila Kumari Bhandari (CPN (UML)), since 7 April 2026."
       }
     ],
-    "judiciary": "The Supreme Court heads the judiciary. Manoj Kumar Sharma has been Chief Justice since 19 May 2026, and a parliamentary hearing committee cleared further judicial nominees in November 2026 before their appointment by the President.",
+    "judiciary": "The Supreme Court heads the judiciary. Manoj Kumar Sharma has been Chief Justice since 19 May 2026. A parliamentary hearing committee endorsed his appointment, after Sapana Pradhan Malla had been acting chief justice from 1 April 2026. A parliamentary hearing committee cleared further judicial nominees in November 2026 before their appointment by the President.",
     "elections": [
       {
         "name": "National Assembly election (one-third renewal)",
         "date": "2026-01-25",
         "status": "held",
-        "note": "Indirect election to replace retiring Class I members. Members took office on 4 March 2026 and Narayan Prasad Dahal remained chairperson."
+        "note": "Indirect election for 18 of the 19 retiring Class I seats. Members took office in early March 2026, and Narayan Prasad Dahal remained chairperson."
       },
       {
         "name": "House of Representatives general election",
@@ -439,7 +448,13 @@
         "name": "Local elections (nationwide)",
         "date": "2027",
         "status": "upcoming",
-        "note": "Local representatives' terms end on 13 May 2027. Parties have said the vote could come as early as February 2027, but no date has been confirmed."
+        "note": "The terms of representatives in all 753 local governments end in May 2027 (on 13 or 14 May, depending on the source). The RSP has told party workers the vote could come as early as February 2027. In November 2026 officials were looking at ways to hold the local and provincial elections together. No date has been confirmed."
+      },
+      {
+        "name": "Provincial assembly elections (all seven provinces)",
+        "date": "2027",
+        "status": "upcoming",
+        "note": "The terms of the 550 provincial assembly members end between mid-November and mid-December 2027. Officials are considering combining these elections with the local elections. No date has been set."
       },
       {
         "name": "Presidential election (electoral college)",
@@ -454,22 +469,22 @@
         "note": "Due by law at the end of the five-year term, unless the House is dissolved earlier."
       }
     ],
-    "synopsis": "After youth-led Gen Z protests toppled K.P. Sharma Oli's government in September 2025, interim Prime Minister Sushila Karki held early elections in March 2026. The Rastriya Swatantra Party, a party formed in 2022, won an outright majority, and former Kathmandu mayor Balen Shah became prime minister on 27 March 2026. The established parties, now in opposition in the lower house, still hold most seats in the National Assembly.",
+    "synopsis": "After youth-led Gen Z protests toppled K.P. Sharma Oli's government in September 2025, interim Prime Minister Sushila Karki held early elections in March 2026. The Rastriya Swatantra Party won an outright majority, and former Kathmandu mayor Balen Shah became prime minister on 27 March 2026. The established parties, now in opposition in the lower house, still hold most seats in the National Assembly, and local and provincial elections are due in 2027.",
     "policies": [
-      "Anti-corruption and governance reform agenda promised after the 2025 protests",
+      "Anti-corruption and governance reform agenda, including a '100-Point Charter of Governance' and administrative restructuring",
       "Job creation and economic revival, led by Finance Minister Swarnim Wagle",
       "Ministries told to carry out the fiscal year 2026/27 annual work plan, with domestic products prioritised in public procurement",
       "Public release of ministers' asset declarations"
     ],
     "challenges": [
       "Restoring political stability and public trust after the deadly 2025 unrest",
+      "Recovery from the Rasuwa–Bhote Koshi flood: in November 2026 officials recommended that 3,915 missing people be declared dead",
       "Unemployment and large-scale youth labour migration",
       "Controversies over government decisions, including a passport-printing deal and alleged pressure on the anti-corruption agency",
-      "An upper house in which the opposition holds most seats",
-      "Local and provincial elections due in 2027"
+      "Holding local and provincial elections in 2027 with an upper house in which the opposition holds most seats"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Not confirmed in the latest sources: the current party breakdown of the National Assembly (sources differ slightly, the figures given are from March 2026, and it is unclear whether the two vacancies have since been filled). The dates of the 2027 local and 2028 presidential elections have not been set."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Search was limited during this review. Confirmed: Balen Shah as Prime Minister, Ram Chandra Paudel as President, Manoj Kumar Sharma as Chief Justice, and the 2027 local and provincial election timing. Not re-checked, so existing values are kept: the House of Representatives seat breakdown, the Speaker, the Leader of the Opposition, the November 2026 judicial hearings, and the Finance Minister and other policy items. The National Assembly party breakdown is still uncertain: sources list the Nepal Communist Party at 17 or 18 seats, and it is unclear whether the vacancies have been filled. No dates have been set for the 2027 local and provincial elections or the 2028 presidential election."
   },
   {
     "iso3": "PAK",
@@ -505,12 +520,12 @@
     "legislature": [
       {
         "name": "National Assembly",
-        "control": "Governing coalition led by the Pakistan Muslim League (N) with the Pakistan Peoples Party; the opposition is led by Mahmood Khan Achakzai (PkMAP), Leader of the Opposition since January 2026",
+        "control": "Governing coalition led by the Pakistan Muslim League (N) with the Pakistan Peoples Party; the Leader of the Opposition since 16 January 2026 is Mahmood Khan Achakzai (PkMAP chairman and head of the Tehreek Tahafuz Ayeen-i-Pakistan opposition alliance)",
         "detail": "336 seats; Speaker Ayaz Sadiq (PML-N)"
       },
       {
         "name": "Senate",
-        "control": "Governing coalition (PML-N and PPP); Chairman Syed Yousuf Raza Gilani (PPP)"
+        "control": "Governing coalition (PML-N and PPP); Chairman Syed Yousaf Raza Gilani (PPP)"
       }
     ],
     "judiciary": "The 27th Constitutional Amendment of November 2025 created a Federal Constitutional Court, led by its first Chief Justice, Aminuddin Khan, to hear constitutional cases. This left the Supreme Court of Pakistan, headed by Chief Justice Yahya Afridi since October 2024, mainly as the top court of appeal. Critics, including the opposition and parts of the legal community, have contested the change as reducing judicial independence.",
@@ -534,23 +549,23 @@
         "note": "Due by law by February 2029."
       }
     ],
-    "synopsis": "Pakistan is governed by a coalition led by Prime Minister Shehbaz Sharif of the PML-N, with the PPP's Asif Ali Zardari as President. The armed forces remain highly influential: under the 27th Amendment, Field Marshal Asim Munir became the first Chief of Defence Forces in December 2025 while staying army chief. Former Prime Minister Imran Khan remains in prison, and his PTI is in opposition.",
+    "synopsis": "Pakistan is governed by a coalition led by Prime Minister Shehbaz Sharif of the PML-N, with the PPP's Asif Ali Zardari as President; coalition parties are negotiating a proposed 28th Amendment on local government and possible new provinces. The armed forces remain highly influential: under the 27th Amendment, Field Marshal Asim Munir became the first Chief of Defence Forces in December 2025 while staying army chief. Former Prime Minister Imran Khan has been in prison since August 2023, and his PTI is in opposition.",
     "policies": [
-      "Economic stabilisation and structural reform under an IMF programme",
-      "Second phase of the China-Pakistan Economic Corridor (CPEC) and wider investment ties with China",
-      "Expansion of solar and nuclear power in the energy mix",
+      "Economic stabilisation and structural reform under the IMF Extended Fund Facility and Resilience and Sustainability Facility (fourth EFF review agreed at staff level in November 2026)",
+      "Second phase of the China-Pakistan Economic Corridor (CPEC) and closer defence and economic ties with China, Saudi Arabia and Gulf states",
+      "Proposed 28th Constitutional Amendment on local government powers, federal-provincial relations and possible new provinces",
       "Military command restructuring and constitutional court reform under the 27th Amendment",
       "Counter-terrorism operations in Khyber Pakhtunkhwa and Balochistan"
     ],
     "challenges": [
       "Militant violence in Khyber Pakhtunkhwa and Balochistan, and tensions with Afghanistan",
       "Hostility with India after the May 2025 military conflict",
-      "Political confrontation over the imprisonment of Imran Khan and the PTI's place in politics",
+      "Political confrontation over Imran Khan's imprisonment, his conditions and health, and the PTI's place in politics",
       "High public debt, fiscal pressure and dependence on external financing",
       "Exposure to climate disasters such as floods"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Not confirmed in this research: the current party seat counts in the National Assembly and Senate, and the full list of smaller coalition partners (MQM-P, PML-Q and IPP are listed from earlier information)."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed in November 2026: Zardari as President, Shehbaz Sharif as Prime Minister, Achakzai as Leader of the Opposition, Gilani as Senate Chairman, Imran Khan still in prison, the 28th Amendment talks and the IMF fourth review (Executive Board meeting set for 11 December 2026). The search limit was reached before these could be checked, so the existing values are kept: party seat counts in both houses, the full list of smaller coalition partners (MQM-P, PML-Q and IPP), Ayaz Sadiq as Speaker, the court leadership (Aminuddin Khan and Yahya Afridi), Asim Munir's posts, the exact date of the 2027 Senate election, and the latest state of relations with Afghanistan and India."
   },
   {
     "iso3": "LKA",
@@ -583,7 +598,7 @@
       {
         "name": "Parliament",
         "control": "National People's Power (two-thirds majority)",
-        "detail": "225 seats, 14 November 2024 election: NPP 159, Samagi Jana Balawegaya 40, Ilankai Tamil Arasu Kachchi 8, New Democratic Front 5, Sri Lanka Podujana Peramuna 3, Sri Lanka Muslim Congress 3, others 7. Speaker: Jagath Wickramaratne (NPP). Leader of the Opposition: Sajith Premadasa (SJB)."
+        "detail": "225 seats, 14 November 2024 election: NPP 159, Samagi Jana Balawegaya 40, Ilankai Tamil Arasu Kachchi 8, New Democratic Front 5, Sri Lanka Podujana Peramuna 3, Sri Lanka Muslim Congress 3, others 7. Speaker: Jagath Wickramaratne (NPP). Leader of the Opposition: Sajith Premadasa (SJB). On 20 November 2026 the second reading of the 2027 budget passed by 157 votes to 60, a majority of 97. The Ilankai Tamil Arasu Kachchi voted with the opposition."
       }
     ],
     "judiciary": "The Supreme Court is the highest court and reviews whether bills are constitutional. It is headed by Chief Justice Padman Surasena, sworn in by President Dissanayake in July 2025. The Court of Appeal sits below it.",
@@ -613,20 +628,23 @@
         "note": "Due by law at the end of the five-year term of the Parliament elected in November 2024."
       }
     ],
-    "synopsis": "Anura Kumara Dissanayake of the left-wing National People's Power won the presidency in September 2024, and the NPP then won a two-thirds majority in Parliament in November 2024. Dissanayake also serves as finance minister. His government is continuing an IMF-backed recovery from the 2022 debt crisis, and in November 2026 it presented its third budget, for 2027.",
+    "synopsis": "Anura Kumara Dissanayake of the left-wing National People's Power won the presidency in September 2024, and the NPP then won a two-thirds majority in Parliament in November 2024. Dissanayake also serves as finance minister. His government is continuing an IMF-backed recovery from the 2022 debt crisis, and its third budget, for 2027, passed its second reading on 20 November 2026 by 157 votes to 60.",
     "policies": [
       "Economic recovery and fiscal consolidation under the IMF programme that followed the 2022 debt default",
       "The 2027 budget: support for industrial output and exports, capital spending, some tax relief, and a new investment promotion agency",
       "Anti-corruption measures and changes to how the state is run",
+      "Resettlement and rebuilding in areas hit by Cyclone Ditwah",
       "A new constitution, including the long-promised abolition of the executive presidency; no timetable has been set, and the President said in August 2026 that he remains committed to it"
     ],
     "challenges": [
       "Keeping a fragile economic recovery going while servicing restructured debt and facing global headwinds",
+      "Rebuilding and resettlement in areas hit by Cyclone Ditwah",
       "Provincial council elections, last held more than a decade ago, remain postponed while a dispute over electoral boundaries is unresolved",
       "Criticism from civil society that the government is retreating from its promise to abolish the executive presidency",
-      "Devolution of power and reconciliation with the Tamil and Muslim communities after the civil war"
+      "Devolution of power and reconciliation with the Tamil and Muslim communities after the civil war; the main Tamil party, ITAK, voted against the 2027 budget"
     ],
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: President Dissanayake; Prime Minister Amarasuriya (still active in late November 2026); Speaker Wickramaratne; Chief Justice Surasena; the 20 November 2026 second-reading vote on the 2027 budget (157 to 60), with ITAK joining the opposition. Kept without fresh confirmation because the search limit was reached: Leader of the Opposition; the 2024 seat breakdown (no by-election changes checked); Dissanayake still serving as finance minister; that provincial council elections are still postponed; and IMF programme status. One reference source lists a constitutional amendment dated 25 September 2026. Its content was not checked, and it may bear on the presidency-abolition item. The date of the budget's third reading is not yet confirmed."
   },
   {
     "iso3": "KAZ",
@@ -657,10 +675,10 @@
       {
         "name": "Kurultai",
         "control": "Adilet (absolute majority)",
-        "detail": "145 seats, elected 23 August 2026: Adilet 110, Auyl 10, Respublica 9, Ak Zhol 8, Nationwide Social Democratic Party 8. Chairman: Aibek Dadebai (Adilet), elected 28 August 2026. The Kurultai replaced the bicameral Parliament (Senate and Mazhilis) when the new constitution took effect on 1 July 2026."
+        "detail": "145 seats, elected 23 August 2026: Adilet 110, Auyl 10, Respublica 9, Ak Zhol 8, Nationwide Social Democratic Party 8. Chairman: Aibek Dadebai (Adilet leader), elected 28 August 2026 after President Tokayev nominated him. The Kurultai replaced the bicameral Parliament (Senate and Mazhilis) when the new constitution took effect on 1 July 2026. It passed the 2027-2029 national budget in November 2026."
       }
     ],
-    "judiciary": "The Supreme Court is the highest court for civil and criminal cases, and the Constitutional Court reviews whether laws are constitutional. In 2026 the Constitutional Court ruled that the new constitution resets President Tokayev's term count, so he may run again when his term ends in 2029; critics see this as part of a wider concentration of presidential power.",
+    "judiciary": "The Supreme Court is the highest court for civil and criminal cases, and the Constitutional Court reviews whether laws are constitutional. In July 2026 the Constitutional Court ruled that the new constitution resets President Tokayev's term count, so he may run again when his term ends in 2029; critics see this as part of a wider concentration of presidential power.",
     "elections": [
       {
         "name": "Constitutional referendum",
@@ -684,23 +702,26 @@
         "name": "Kurultai (legislative) election",
         "date": "2031",
         "status": "upcoming",
-        "note": "Due by law when the Kurultai's five-year term ends."
+        "note": "Due by law when the Kurultai's five-year term ends (no later than June 2031)."
       }
     ],
-    "synopsis": "Kazakhstan is a presidential republic led by President Kassym-Jomart Tokayev, who has been in office since 2019. A new constitution approved by referendum in March 2026 replaced the bicameral parliament with a unicameral Kurultai, created a People's Council (Halyk Kenesi) and revived the office of vice president, to which Erlan Karin was appointed in August 2026. The pro-government Adilet party, which absorbed the former ruling Amanat party, won 110 of 145 seats in the August 2026 election, and Olzhas Bektenov was kept on as prime minister.",
+    "synopsis": "Kazakhstan is a presidential republic led by President Kassym-Jomart Tokayev, who has been in office since 2019. A new constitution approved by referendum in March 2026 replaced the bicameral parliament with a unicameral Kurultai, created a People's Council (Halyk Kenesi) and revived the office of vice president, to which Erlan Karin was appointed on 31 August 2026. The pro-government Adilet party, which absorbed the former ruling Amanat party, won 110 of 145 seats in the August 2026 election, Olzhas Bektenov stayed on as prime minister, and early elections to local councils (maslikhats) were held on 29 November 2026.",
     "policies": [
-      "Putting the 2026 constitution into practice, including the unicameral Kurultai, the vice presidency and the People's Council",
+      "Putting the 2026 constitution into practice, including the unicameral Kurultai, the vice presidency, the People's Council and early elections to local councils (maslikhats) at every level",
       "Developing digital services and artificial intelligence",
-      "Diversifying the economy, with the core economic team kept in the government formed in September 2026",
+      "Diversifying the economy under the 2027-2029 national budget, signed in November 2026, with the core economic team kept in the post-election government",
+      "Military reform, with the government told to approve a reform plan by the end of 2026",
       "A multi-vector foreign policy that balances relations with Russia, China, the West and its Central Asian neighbours"
     ],
     "challenges": [
       "Critics question how genuine the political competition is: the pro-government Adilet party holds a large majority, and opponents call the 2026 reforms a facade of democratisation",
-      "Managing presidential succession, since the term-count reset lets Tokayev seek another term in 2029",
+      "Managing presidential succession: the term-count reset lets Tokayev seek another term in 2029, while the new vice president is first in line to succeed him",
+      "Corruption in state-owned companies: the heads of Samruk-Kazyna and Kazakhstan Temir Zholy were arrested, and the head of the National Security Committee was dismissed in November 2026",
       "Economic dependence on oil and other raw materials",
       "Strains on the electric power industry and ageing infrastructure"
     ],
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: the referendum and Kurultai election results (turnout 74.08%, per the CEC's final figures), Erlan Karin's appointment as vice president on 31 August 2026, Bektenov staying on as prime minister, the Constitutional Court's ruling on the term reset, and the early local (maslikhat) elections on 29 November 2026. Those local elections are not listed in elections because they are not national. Not independently confirmed: the exact date of Aibek Dadebai's election as Kurultai chairman (28 August 2026). Sources confirm he was nominated and elected at the Kurultai's first session, so the existing date has been kept. The November 2026 dismissal of the National Security Committee chairman after the arrests of the Samruk-Kazyna and KTZ chairmen comes from a single reference source and should be checked again."
   },
   {
     "iso3": "KGZ",
@@ -732,7 +753,7 @@
         "detail": "90 seats, snap election of 30 November 2025 (OSCE/ODIHR preliminary figures): Ata-Jurt Kyrgyzstan 15, Ishenim 12, Yntymak 9, Aliance 7, Butun Kyrgyzstan 6, Yiman Nuru 5, deputies not nominated by parties 36"
       }
     ],
-    "judiciary": "The Supreme Court heads the ordinary courts and the Constitutional Court rules on constitutional questions. In early 2026 there was public debate over the constitution and whether President Japarov may seek a second term.",
+    "judiciary": "The Supreme Court heads the ordinary courts and the Constitutional Court rules on constitutional questions. In February 2026 the Constitutional Court ruled that President Japarov's six-year mandate, won in 2021 under the 2010 constitution, runs until January 2027 and counts as his first term. This ruled out an early presidential election and allows him to seek a second five-year term under the 2021 constitution.",
     "elections": [
       {
         "name": "Parliamentary election (snap)",
@@ -744,23 +765,25 @@
         "name": "Presidential election",
         "date": "2027-01-27",
         "status": "upcoming",
-        "note": "Parliament set the date. President Sadyr Japarov has applied to run for a second term."
+        "note": "Moved by law from the expected October 2026 date to 27 January 2027. By the 13 November 2026 deadline the Central Election Commission had received 11 applications, all self-nominated, including one from President Sadyr Japarov, who is seeking a second term. Candidates must submit 30,000 voter signatures by 8 December 2026. For the first time, signatures can also be collected through the state's Tunduk digital system."
       }
     ],
-    "synopsis": "Kyrgyzstan has had a strongly presidential system since constitutional changes in 2021, under President Sadyr Japarov, who came to power after the October 2020 unrest. In February 2026 Japarov dismissed security chief and deputy cabinet chairman Kamchybek Tashiev, which ended their informal ruling partnership and further concentrated power in the presidency. A snap parliamentary election in November 2025 returned a legislature dominated by the president's allies, and the next presidential election is set for 27 January 2027.",
+    "synopsis": "Kyrgyzstan has had a strongly presidential system since constitutional changes in 2021, under President Sadyr Japarov, who came to power after the October 2020 unrest. In February 2026 Japarov dismissed security chief Kamchybek Tashiev, which ended their informal ruling partnership. The same month the Constitutional Court confirmed that he may run again. The November 2025 snap election returned a parliament dominated by the president's allies, and Japarov is seeking a second term in the presidential election of 27 January 2027.",
     "policies": [
       "A government drive for industrialisation and new production and social facilities",
       "Digital finance work, including a digital som and talks on a state crypto reserve",
       "Settling borders with neighbours, including a 2025 agreement on where the Kyrgyz, Tajik and Uzbek borders meet",
-      "Attracting foreign investment and developing ties within Central Asia and the Organization of Turkic States"
+      "Attracting foreign investment and developing ties in Central Asia, the SCO (Bishkek hosted its 2026 summit) and the Organization of Turkic States",
+      "Fuel price subsidies and tighter tax enforcement, including powers to suspend businesses flagged for sanctions risks"
     ],
     "challenges": [
-      "Uncertainty within the elite after Japarov's split with Tashiev, in the run-up to the 2027 presidential election",
-      "Constitutional debate over the length of the president's term and whether he can seek a second one",
-      "Rights groups' concerns about restrictions on civil society, the media and the opposition",
+      "Shifts within the elite after Japarov's split with Tashiev, in the run-up to the January 2027 presidential election",
+      "Rights groups' concerns about restrictions on civil society, the media and the opposition, including prosecutions of politicians and journalists",
+      "Western sanctions pressure over the re-export of goods to Russia, including a proposed EU ban on Kyrgyz crypto platforms",
       "Dependence on remittances from labour migrants and on trade with Russia and other neighbours"
     ],
-    "lastVerified": "2026-11-13"
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed as of late November 2026: Japarov is President, Kasymaliev is Cabinet Chairman and Mamataliev is Speaker. The presidential election date (27 January 2027), the 11 applicants and the 8 December deadline for signatures are also confirmed. Added the February 2026 Constitutional Court ruling on Japarov's term. The 2025 seat counts per party were not re-checked this cycle and are kept as recorded, from OSCE/ODIHR preliminary figures. 'since' dates are kept as recorded. Status stays 'stable' because the presidential campaign is still at the registration stage. Leader is unchanged (headOfState)."
   },
   {
     "iso3": "TJK",
@@ -826,18 +849,18 @@
     "policies": [
       "Building large infrastructure projects, including the Rogun hydropower complex",
       "Balancing security ties with Russia and growing economic dependence on China, its largest creditor",
-      "Moving towards leaving the International Criminal Court: the lower house considered a resolution ending the Rome Statute's application at an extraordinary sitting on 16 September 2026, after the Court found that Tajikistan had failed to arrest Vladimir Putin during his October 2025 visit; a withdrawal takes effect one year after formal notification to the UN",
+      "Leaving the International Criminal Court: after the lower house approved a resolution, Tajikistan notified the UN Secretary-General of its withdrawal from the Rome Statute on 20 November 2026, the day Vladimir Putin visited Dushanbe; the withdrawal takes effect on 20 November 2027",
       "Tighter state oversight of civil society, framed as countering extremism and terrorism"
     ],
     "challenges": [
       "Heavy dependence on remittances from migrant workers, mainly in Russia",
       "Security threats from Afghanistan, including Islamic State-linked violence",
-      "International criticism of repression of government opponents, journalists and civil society, raised again at the November 2026 UN Universal Periodic Review",
+      "International criticism of repression of government opponents, journalists and civil society, raised again at its fourth UN Universal Periodic Review on 5 November 2026",
       "Managing a possible dynastic transfer of power from the President to his son",
       "Poverty and high foreign debt"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Not confirmed: what the lower house decided on 16 September 2026 about leaving the International Criminal Court (its press service said only that the relevant decisions were adopted), and whether Tajikistan has formally notified the UN of a withdrawal. Rahmon's start date of 16 November 1994 (his inauguration as President; he had led the country as head of parliament since November 1992) was not found on an official Tajik government page."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed: Tajikistan sent its Rome Statute withdrawal notification to the UN on 20 November 2026 (UN depositary notification; reported by AFP, Meduza and The Diplomat), and the withdrawal takes effect on 20 November 2027. Not confirmed: the date of the lower-house vote. The Diplomat reports the resolution was adopted on 1 October 2026, but the previous record had an extraordinary sitting on 16 September 2026, so no date is given. Rahmon's start date of 16 November 1994 (his inauguration as President; he had led the country as head of parliament since November 1992) was not found on an official Tajik government page. The search limit was reached before the 2025 seat counts, the presiding officers and the ICC non-compliance finding over Putin's October 2025 visit could be checked again; those values are kept. No reports of changes in the presidency, premiership or ruling party were found."
   },
   {
     "iso3": "TKM",
@@ -845,7 +868,7 @@
     "numeric": "795",
     "name": "Turkmenistan",
     "region": "Asia",
-    "system": "Presidential republic under a personalist authoritarian system: power is shared by President Serdar Berdimuhamedov and his father, Gurbanguly Berdimuhamedov, who chairs the Halk Maslahaty, the highest representative body",
+    "system": "Presidential republic under a personalist authoritarian system: power is shared by President Serdar Berdimuhamedov and his father, Gurbanguly Berdimuhamedov, the \"National Leader of the Turkmen people\", who chairs the Halk Maslahaty, the highest representative body",
     "systemType": "presidential",
     "status": "stable",
     "executive": {
@@ -870,12 +893,12 @@
       {
         "name": "Mejlis (Assembly)",
         "control": "Democratic Party of Turkmenistan (majority); the other parties and citizens' groups in the chamber support the government and there is no opposition",
-        "detail": "125 seats, March 2023 election: Democratic Party of Turkmenistan 65, Agrarian Party 24; the other 36 seats went to the Party of Industrialists and Entrepreneurs and candidates nominated by citizens' groups"
+        "detail": "125 seats, March 2023 election: Democratic Party of Turkmenistan 65, Agrarian Party 24; the other 36 seats went to the Party of Industrialists and Entrepreneurs and candidates nominated by citizens' groups. Chaired by Dünýägözel Gulmanowa since April 2023. Approved the 2027 state budget in late November 2026."
       },
       {
         "name": "Halk Maslahaty (People's Council)",
         "control": "Chaired by Gurbanguly Berdimuhamedov. Since the January 2023 constitutional changes it has been a non-partisan, supreme representative body above the Mejlis, made up of officials and appointed or delegated public representatives",
-        "detail": "Last met on 2026-09-23 in Ashgabat"
+        "detail": "Last met on 2026-09-23 in Ashgabat, at the Maslahat Palace"
       }
     ],
     "judiciary": "The Supreme Court is the highest court, and there is no constitutional court; judges are appointed by the president. Independent observers describe the judiciary, like the legislature, as dominated by the executive and the Halk Maslahaty.",
@@ -905,7 +928,7 @@
         "note": "Due by law at the end of the seven-year presidential term that began in 2022."
       }
     ],
-    "synopsis": "Turkmenistan is a tightly controlled authoritarian state run by the Berdimuhamedov family. President Serdar Berdimuhamedov succeeded his father, Gurbanguly, in 2022. Since 2023, Gurbanguly has held the title \"National Leader of the Turkmen people\" and chairs the Halk Maslahaty, which constitutional changes made the country's highest representative body. The legislature and courts are dominated by the executive, and no election has been judged free or fair by international observers.",
+    "synopsis": "Turkmenistan is a tightly controlled authoritarian state run by the Berdimuhamedov family: President Serdar Berdimuhamedov succeeded his father, Gurbanguly, in 2022. Since 2023, Gurbanguly has held the title \"National Leader of the Turkmen people\" and chairs the Halk Maslahaty, which constitutional changes made the country's highest representative body. The legislature and courts are dominated by the executive, and no election has been judged free or fair by international observers.",
     "policies": [
       "A foreign policy of permanent neutrality, which the national motto for 2026, the 35th anniversary of independence, highlights",
       "Growing natural gas exports and diversifying export routes, including the planned Turkmenistan–Afghanistan–Pakistan–India (TAPI) gas pipeline",
@@ -918,8 +941,8 @@
       "A closed, state-dominated economy with limited transparency and reliable statistics",
       "Long-term questions over the Berdimuhamedov father-son arrangement for sharing power"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Sources do not agree on the full March 2023 Mejlis seat breakdown. The DPT's 65 and the Agrarian Party's 24 are confirmed. For the other 36 seats, the IPU gives the Party of Industrialists and Entrepreneurs 8 and citizens' groups 28, while Freedom House and ElectionGuide give the Party of Industrialists and Entrepreneurs 18. The President's party is listed as the DPT because the DPT nominated him in 2022; whether he is formally a party member is not confirmed."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed on 2026-12-01: the President, the National Leader and Chairman of the Halk Maslahaty, the 2026-09-23 Halk Maslahaty session, and the DPT 65 and Agrarian 24 seats. Still unresolved: sources do not agree on the other 36 Mejlis seats from 2023. Freedom House and ElectionGuide give the Party of Industrialists and Entrepreneurs 18 (Freedom House also gives citizens' groups 18), while the IPU breakdown recorded earlier (PIE 8, citizens' groups 28) was not rechecked. Not re-verified in this review and kept from the previous version: the January 2026 virtual-assets law, the 2030–2045 industrial strategy and the IPU's expected Mejlis election date of 31 March 2028. The President's party is listed as the DPT because the DPT nominated him in 2022; whether he is formally a party member is not confirmed."
   },
   {
     "iso3": "UZB",
@@ -956,7 +979,7 @@
       {
         "name": "Senate (upper house of the Oliy Majlis)",
         "control": "Non-partisan. Senators are elected indirectly by regional councils or appointed by the president. Chaired by Tanzila Narbaeva.",
-        "detail": "65 members since the 2024 elections (cut from 100 by the 2023 constitutional amendments): 56 elected by local councils, four from each of 14 administrative units, plus members appointed by the president."
+        "detail": "65 members since the 2024 elections (cut from 100 by the 2023 constitutional amendments): 56 elected by local councils, four from each of 14 administrative units (12 regions, Karakalpakstan and Tashkent city), plus 9 appointed by the president."
       }
     ],
     "judiciary": "The top courts are the Constitutional Court and the Supreme Court. Their judges are elected by the Senate on the president's nomination, and observers describe the judiciary as having little independence from the executive.",
@@ -990,7 +1013,7 @@
     "policies": [
       "Economic liberalisation, privatisation and attracting foreign investment, including the Tashkent International Financial Center",
       "A foreign policy of close ties with Russia, China, Turkic states and Western partners, and an active role in the SCO and Central Asian bodies",
-      "Regional security cooperation, including proposals against cyber, AI-related and terrorist threats",
+      "Regional security and connectivity, including SCO cooperation against cyber threats and the China–Kyrgyzstan–Uzbekistan railway",
       "Administrative reform under the 2023 constitution and the 2026 law on the Presidential Administration"
     ],
     "challenges": [
@@ -1000,7 +1023,7 @@
       "Water scarcity and regional water management, including the effects of the Aral Sea disaster",
       "Security risks linked to neighbouring Afghanistan"
     ],
-    "lastVerified": "2026-11-13",
-    "reviewNote": "Only Wikipedia confirms that UzLiDeP and Milliy Tiklanish formally govern as a coalition (93 seats); no official source was found. The party affiliations of President Mirziyoyev and Prime Minister Aripov were not confirmed and are left out: the IPU describes UzLiDeP as led by the president, while Wikipedia lists Aripov as its leader. The exact number of presidential appointees to the 65-member Senate was not confirmed."
+    "lastVerified": "2026-12-01",
+    "reviewNote": "Confirmed on 2026-12-01: Mirziyoyev is President; Aripov is Prime Minister (meetings with the Russian and Chinese premiers, June and October 2026); Narbaeva is Senate chair (November 2026); the August 2026 Presidential Administration law; and the Senate's nine presidential appointees. Not reconfirmed because the search limit was reached: whether UzLiDeP and Milliy Tiklanish formally govern as a coalition (93 seats) is supported only by Wikipedia, and the party affiliations of Mirziyoyev and Aripov are still unconfirmed and left out (the IPU says the president leads UzLiDeP; Wikipedia lists Aripov as its leader)."
   }
 ]
