@@ -130,7 +130,7 @@
     "region": "Europe",
     "system": "Unitary parliamentary constitutional monarchy",
     "systemType": "parliamentary-monarchy",
-    "status": "in-flux",
+    "status": "stable",
     "executive": {
       "leader": "headOfGovernment",
       "headOfState": {
@@ -140,21 +140,22 @@
       },
       "headOfGovernment": {
         "name": "Ulf Kristersson",
-        "title": "Prime Minister (caretaker since 17 Sep 2026)",
+        "title": "Prime Minister",
         "party": "Moderates",
         "since": "2022-10-18"
       },
       "governingParties": [
-        "Moderates (caretaker)",
-        "Christian Democrats (caretaker)",
-        "Liberals (caretaker)"
+        "Moderates",
+        "Centre Party",
+        "Christian Democrats",
+        "Liberals"
       ]
     },
     "legislature": [
       {
         "name": "Riksdag (349)",
-        "control": "Ulf Kristersson (M) approved as PM on 30 Nov 2026; his M, C, KD and L minority government (136 of 349 seats) has not yet taken office",
-        "detail": "S 99, M 70, SD 62, V 30, C 25, KD 22, MP 22, L 19. Speaker Andreas Norlén (M). On 15 Oct 2026 the Riksdag rejected Magdalena Andersson (S) as PM of a Social Democrat-only government, 248 against and 99 in favour, and on 3 Nov 2026 it rejected Elisabeth Thand Ringqvist (C), 324 against and 25 in favour. On 24 Nov 2026 the Speaker proposed Ulf Kristersson (M) as PM of a Moderate, Centre, Christian Democrat and Liberal government. The Centre Party says SD would have no ministers, no officials in the Government Offices and no structured budget cooperation. On 29 Nov the Centre Party's trust council (förtroenderådet) voted 36 to 23 to let Kristersson through and join the government. On 30 Nov 2026, in the third vote, the Riksdag approved him: 127 yes, 158 no, 63 abstaining and 1 absent (a proposal falls only if 175 or more vote no). M, KD and L voted yes; S, V and MP no; SD abstained (61, with one absent); C split, 16 yes, 7 no and 2 abstaining. On 4 Dec 2026 Kristersson gave the government declaration in the Riksdag and named the 24 other ministers: 10 M, 5 KD, 5 C and 4 L, so that with the Prime Minister the Moderates hold 11 of the 25 posts. The change of government takes place at a council (skifteskonselj) with the King at the Royal Palace, set for 11:30 that day (Government Offices programme, 1 Dec)."
+        "control": "Minority government of M, C, KD and L under Ulf Kristersson (M), 136 of 349 seats, in office since 4 Dec 2026",
+        "detail": "S 99, M 70, SD 62, V 30, C 25, KD 22, MP 22, L 19. Speaker Andreas Norlén (M). On 15 Oct 2026 the Riksdag rejected Magdalena Andersson (S) as PM of a Social Democrat-only government, 248 against and 99 in favour, and on 3 Nov 2026 it rejected Elisabeth Thand Ringqvist (C), 324 against and 25 in favour. On 24 Nov 2026 the Speaker proposed Ulf Kristersson (M) as PM of a Moderate, Centre, Christian Democrat and Liberal government. The Centre Party says SD would have no ministers, no officials in the Government Offices and no structured budget cooperation. On 29 Nov the Centre Party's trust council (förtroenderådet) voted 36 to 23 to let Kristersson through and join the government. On 30 Nov 2026, in the third vote, the Riksdag approved him: 127 yes, 158 no, 63 abstaining and 1 absent (a proposal falls only if 175 or more vote no). M, KD and L voted yes; S, V and MP no; SD abstained (61, with one absent); C split, 16 yes, 7 no and 2 abstaining. On 4 Dec 2026 Kristersson gave the government declaration in the Riksdag and named the 24 other ministers: 10 M, 5 KD, 5 C and 4 L, so that with the Prime Minister the Moderates hold 11 of the 25 posts. The new government took office the same day at a council (skifteskonselj) with the King and the Speaker at the Royal Palace, set for 11:30 (Government Offices programme, 1 Dec)."
       }
     ],
     "judiciary": "Independent courts headed by the Supreme Court and the Supreme Administrative Court; the Council on Legislation reviews draft bills.",
@@ -163,7 +164,7 @@
         "name": "General election (Riksdag)",
         "date": "2026-09-13",
         "status": "held",
-        "note": "Turnout 84.9%. Opposition parties won 176 seats against 173 for the Tidö parties. Seats and vote share: S 99 (28.0%), M 70 (19.9%), SD 62 (17.5%), V 30 (8.4%), C 25 (7.0%), KD 22 (6.2%), MP 22 (6.1%), L 19 (5.3%). Kristersson asked to be relieved of office on 17 Sep and now leads a caretaker government."
+        "note": "Turnout 84.9%. Opposition parties won 176 seats against 173 for the Tidö parties. Seats and vote share: S 99 (28.0%), M 70 (19.9%), SD 62 (17.5%), V 30 (8.4%), C 25 (7.0%), KD 22 (6.2%), MP 22 (6.1%), L 19 (5.3%). Kristersson asked to be relieved of office on 17 Sep and led a caretaker government until his new government took office on 4 Dec 2026."
       },
       {
         "name": "General election (Riksdag)",
@@ -172,12 +173,11 @@
         "note": "Regular election, held on the second Sunday of September. No extra election follows from the 2026 government formation: after two failed PM votes (15 Oct and 3 Nov 2026), the Riksdag approved Ulf Kristersson in the third vote on 30 Nov 2026. An extra election is called only if four PM votes fail."
       }
     ],
-    "synopsis": "The opposition parties (Social Democrats, Left, Centre and Greens) narrowly won the September 2026 election with 176 of 349 seats. They disagree over which parties should sit in government: on 15 October 2026 the Riksdag rejected Magdalena Andersson as prime minister of a Social Democrat-only government, and on 3 November it rejected the Centre Party leader Elisabeth Thand Ringqvist. Ulf Kristersson leads a caretaker government. On 24 November the Speaker proposed him as prime minister of a Moderate, Centre, Christian Democrat and Liberal government; the Centre Party's trust council (förtroenderådet) agreed on 29 November, by 36 votes to 23, and on 30 November the Riksdag approved him in its third vote, with 127 for, 158 against and 63 abstaining, the Sweden Democrats among them. On 4 December 2026 Kristersson gave the government declaration and named his ministers: 11 Moderates including himself, 5 Christian Democrats, 5 from the Centre Party and 4 Liberals. Ebba Busch (KD) is to be foreign minister, and the Centre Party leader Elisabeth Thand Ringqvist business minister and deputy prime minister. The four-party minority government takes office at a council (skifteskonselj) with the King at the Royal Palace, set for 11:30 that day; until then his caretaker government stays in office.",
+    "synopsis": "The opposition parties (Social Democrats, Left, Centre and Greens) narrowly won the September 2026 election with 176 of 349 seats. They disagree over which parties should sit in government: on 15 October 2026 the Riksdag rejected Magdalena Andersson as prime minister of a Social Democrat-only government, and on 3 November it rejected the Centre Party leader Elisabeth Thand Ringqvist. Ulf Kristersson led a caretaker government. On 24 November the Speaker proposed him as prime minister of a Moderate, Centre, Christian Democrat and Liberal government; the Centre Party's trust council (förtroenderådet) agreed on 29 November, by 36 votes to 23, and on 30 November the Riksdag approved him in its third vote, with 127 for, 158 against and 63 abstaining, the Sweden Democrats among them. On 4 December 2026 Kristersson gave the government declaration and named his ministers: 11 Moderates including himself, 5 Christian Democrats, 5 from the Centre Party and 4 Liberals. Ebba Busch (KD) became foreign minister, and the Centre Party leader Elisabeth Thand Ringqvist business minister and deputy prime minister. The four-party minority government, with 136 of 349 seats, took office that day at a council with the King at the Royal Palace.",
     "policies": [
-      "Caretaker government limited to routine business pending a new government",
-      "Measures against gang crime (outgoing government's agenda)",
+      "Measures against gang crime (previous government's agenda)",
       "NATO integration and higher defence spending",
-      "Stricter migration policy (outgoing government's agenda)"
+      "Stricter migration policy (previous government's agenda)"
     ],
     "challenges": [
       "A four-party minority government (M, C, KD and L) with 136 of 349 seats, approved on 30 Nov 2026 with the Sweden Democrats abstaining",
@@ -186,7 +186,7 @@
       "Housing and economic slowdown"
     ],
     "lastVerified": "2026-12-04",
-    "reviewNote": "Confirmed: election results, seat counts, Kristersson's caretaker status and the PM votes of 15 Oct (248–99 against Andersson), 3 Nov (324–25 against Thand Ringqvist) and 30 Nov (Kristersson approved: 127 yes, 158 no, 63 abstaining, 1 absent) (Riksdag, 3 and 30 Nov). On 4 Dec the Riksdag's calendar lists the government declaration at 09:00 and the notification of the appointed ministers. The Government Offices' release of 4 Dec (\"Sveriges nya regering\", regeringen.se) names the Prime Minister and 24 other ministers with their posts, among them Ebba Busch as foreign minister and Elisabeth Thand Ringqvist as business minister and deputy prime minister, and the declaration names the four parties, M, C, KD and L. The release gives no parties for the ministers; these are from SVT, TV4 and Yle (4 Dec), which agree: M 10 besides the Prime Minister, KD 5, C 5, L 4 (Altinget gives the same totals; one line of Yle's text says six for KD, but its own list has five). The council at the palace was set for 11:30 (Government Offices and Royal Court programmes, 1 Dec). SVT's live report said at about 11:50 that the 25 ministers had formally taken office there with the King, the Crown Princess and the Speaker; by 12:20 no second source had reported it (no notice from the Royal Court or the Government Offices; Reuters, TT copy, TV4, Yle and Altinget still spoke of the change as due later that day). The executive, governing parties and Riksdag control therefore stay as caretaker for now: change them once a second source confirms the council was held, with the date 4 Dec 2026."
+    "reviewNote": "Confirmed: election results, seat counts and the PM votes of 15 Oct (248–99 against Andersson), 3 Nov (324–25 against Thand Ringqvist) and 30 Nov (Kristersson approved: 127 yes, 158 no, 63 abstaining, 1 absent) (Riksdag, 3 and 30 Nov). The new government: the Government Offices' release of 4 Dec (\"Sveriges nya regering\", regeringen.se) names the Prime Minister and 24 other ministers with their posts, among them Ebba Busch as foreign minister and Elisabeth Thand Ringqvist as business minister and deputy prime minister, and the government declaration of the same day names the four parties, M, C, KD and L. The release gives no parties for the ministers; these are from SVT, TV4 and Yle (4 Dec), which agree: M 10 besides the Prime Minister, KD 5, C 5, L 4 (Altinget gives the same totals; one line of Yle's text says six for KD, but its own list has five). The council at the palace was set for 11:30 Stockholm time (Government Offices and Royal Court programmes, 1 Dec). SVT's live report said at 11:50 Stockholm time that the 25 ministers had formally taken office there with the King, the Crown Princess and the Speaker, and dpa reported at 12:48 Stockholm time (11:48 UTC) that Kristersson had started his second term at the head of a new government that day. The Government Offices' site notice of 4 Dec (regeringen.se, no hour given) says that Sweden has a new government led by Prime Minister Ulf Kristersson, and the Royal Court has published the King's opening address at the change-of-government council (kungahuset.se, 4 Dec). No official notice giving the hour at which the council ended had been published when this was checked at about 13:25 Stockholm time. The policies listed are those of Kristersson's previous government; the new government's programme has not been read for this record."
   },
   {
     "iso3": "NOR",
