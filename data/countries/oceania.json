@@ -447,7 +447,7 @@
       {
         "name": "House of Representatives",
         "control": "Hung: on the official results the National–ACT–NZ First coalition holds 65 of 130 seats, one short of the 66 needed for a majority. Labour, the Greens and Te Pāti Māori hold 58, and even with the Opportunity Party's 7 seats they would reach only 65, so the coalition's only route to a majority is Opportunity's support",
-        "detail": "Official results of the 2026-11-07 election, declared on 2026-11-27 (130 seats, 66 for a majority, including 10 overhang seats: 6 for National and 4 for Te Pāti Māori): National 40, Labour 36, Green 17, ACT 13, NZ First 12, Opportunity 7, Te Pāti Māori 5. Recount applications close on 2026-12-02; if none is made, the writ is due to be returned on 2026-12-03. The 54th Parliament was dissolved on 2026-10-01."
+        "detail": "Official results of the 2026-11-07 election, declared on 2026-11-27 (130 seats, 66 for a majority, including 10 overhang seats: 6 for National and 4 for Te Pāti Māori): National 40, Labour 36, Green 17, ACT 13, NZ First 12, Opportunity 7, Te Pāti Māori 5. On 2026-12-02 National applied for judicial recounts in Wairarapa (won by Labour by 81 votes) and Hamilton East (won by Labour by 173); the return of the writ, which had been due on 2026-12-03, waits until the recounts are complete. The 54th Parliament was dissolved on 2026-10-01."
       }
     ],
     "judiciary": "The Supreme Court, led by Chief Justice Dame Helen Winkelmann since 2019, is the final court of appeal. The Court of Appeal and the High Court sit below it. New Zealand has no codified constitution, and the courts cannot strike down Acts of Parliament.",
@@ -456,7 +456,7 @@
         "name": "General election",
         "date": "2026-11-07",
         "status": "held",
-        "note": "Official results were declared on 2026-11-27, after 484,865 special votes (16.5% of 2,931,604 votes) were counted. Labour won 29.88% of the party vote and National 28.35%. National fell from 42 seats on preliminary results to 40, the Greens rose from 16 to 17, and the House shrank from 131 to 130 seats. Labour took Hamilton East (by 173 votes) and Wairarapa (by 81) from National. The Greens' Julie Anne Genter won Wellington Bays, where Labour had led on election night. Turnout was 77.2% of enrolled voters. The National–ACT–NZ First coalition lost its majority, winning 65 of 130 seats. Candidates have until 2026-12-02 to apply to a District Court for a recount."
+        "note": "Official results were declared on 2026-11-27, after 484,865 special votes (16.5% of 2,931,604 votes) were counted. Labour won 29.88% of the party vote and National 28.35%. National fell from 42 seats on preliminary results to 40, the Greens rose from 16 to 17, and the House shrank from 131 to 130 seats. Labour took Hamilton East (by 173 votes) and Wairarapa (by 81) from National. The Greens' Julie Anne Genter won Wellington Bays, where Labour had led on election night. Turnout was 77.2% of enrolled voters. The National–ACT–NZ First coalition lost its majority, winning 65 of 130 seats. On 2026-12-02 National applied for recounts in Wairarapa and Hamilton East."
       },
       {
         "name": "Next general election",
@@ -480,8 +480,8 @@
       "Fiscal pressures and returning the budget to surplus",
       "Tensions over Māori rights and Treaty of Waitangi issues"
     ],
-    "lastVerified": "2026-11-27",
-    "reviewNote": "In flux: the official results of the 2026-11-07 general election, declared on 2026-11-27, leave no side with a majority (National–ACT–NZ First 65 of 130; Labour, Greens and Te Pāti Māori 58; Opportunity 7). The Luxon government is acting under caretaker conventions while talks go on. Recount applications close on 2026-12-02, and the writ is due back on 2026-12-03 if none is made. No coalition or confidence agreement has been signed."
+    "lastVerified": "2026-12-04",
+    "reviewNote": "In flux: the official results of the 2026-11-07 general election, declared on 2026-11-27, leave no side with a majority (National–ACT–NZ First 65 of 130; Labour, Greens and Te Pāti Māori 58; Opportunity 7). The Luxon government is acting under caretaker conventions while talks go on. On 2026-12-02 National applied for recounts in Wairarapa and Hamilton East, and the return of the writ waits for them (RNZ, 2 Dec; The Brief, 3 Dec). No coalition or confidence agreement has been signed."
   },
   {
     "iso3": "PLW",

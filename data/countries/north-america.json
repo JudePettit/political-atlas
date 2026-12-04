@@ -400,17 +400,17 @@
       "headOfGovernment": { "name": "Roosevelt Skerrit", "title": "Prime Minister", "party": "Dominica Labour Party (DLP)", "since": "2004" },
       "governingParties": ["DLP"]
     },
-    "legislature": [{ "name": "House of Assembly", "control": "DLP (19 of 21 elected seats); dissolved 18 Nov 2026 for the 16 Dec 2026 election" }],
+    "legislature": [{ "name": "House of Assembly", "control": "DLP (19 of 21 elected seats); dissolved 18 Nov 2026 for the 16 Dec 2026 election, in which the DLP's candidate in Cottage was returned unopposed on nomination day" }],
     "judiciary": "Eastern Caribbean Supreme Court; Caribbean Court of Justice.",
     "elections": [
       { "name": "General election", "date": "2022-12-06", "status": "held", "note": "Boycotted by the main opposition." },
-      { "name": "General election", "date": "2026-12-16", "status": "upcoming", "note": "Snap election called by Prime Minister Roosevelt Skerrit in an address to the nation on 18 Nov 2026; the President has issued the writs; nomination day 30 Nov 2026." }
+      { "name": "General election", "date": "2026-12-16", "status": "upcoming", "note": "Snap election called by Prime Minister Roosevelt Skerrit in an address to the nation on 18 Nov 2026; the President has issued the writs. On nomination day, 30 Nov 2026, 45 candidates were nominated in the 21 constituencies (Electoral Office list of 1 Dec): Dominica Labour Party (DLP) 21, United Workers' Party (UWP) 16, United Progressive Party 2 (Salybia and Petite Savanne), Team Unity Dominica 1 and independents 5; the Dominica Freedom Party nominated no one. In Cottage the DLP's Roland Royer was the only candidate and is reported to have been declared elected unopposed, so 20 seats go to the poll. UWP leader Thomson Fontaine stands in Morne Jaune/Riviere Cyrique; in Mahaut the independent Gregor Nassief faces the DLP, with neither the UWP nor the UPP standing. Skerrit said 36,923 electors were registered when he called the election. The UWP and the Dominica Freedom Party boycotted the 2022 election; the UWP is taking part in 2026." }
     ],
-    "synopsis": "Skerrit is the Caribbean's longest-serving leader, positioning Dominica as a 'climate-resilient nation'. He called a snap general election for 16 December 2026, and the House of Assembly was dissolved on 18 November; he remains Prime Minister through the campaign.",
+    "synopsis": "Skerrit is the Caribbean's longest-serving leader, positioning Dominica as a 'climate-resilient nation'. He called a snap general election for 16 December 2026, and the House of Assembly was dissolved on 18 November; he remains Prime Minister through the campaign. On nomination day, 30 November, 45 candidates were nominated; the United Workers' Party, which boycotted the 2022 election, is contesting 16 of the 21 seats, and the DLP's candidate in Cottage was returned unopposed.",
     "policies": ["Climate resilience", "Geothermal energy and international airport", "Citizenship-by-investment"],
     "challenges": ["Hurricane exposure", "Electoral reform demands", "US visa restrictions linked to CBI"],
-    "lastVerified": "2026-11-25",
-    "reviewNote": "Snap general election on 16 Dec 2026 (nomination day 30 Nov): update the result. Dissolution with effect from 18 Nov is from the Prime Minister's address and press reports; the proclamation in the Official Gazette was not read."
+    "lastVerified": "2026-12-04",
+    "reviewNote": "Snap general election on 16 Dec 2026: update the result. Nominations are from the Electoral Office of Dominica's notice of nominated candidates (1 Dec 2026, with the list at electoraloffice.gov.dm/images/candidates.pdf). That Royer was declared elected unopposed in Cottage is reported by WIC News (2 Dec) and Caribbean National Weekly (30 Nov); no Electoral Office or Government Information Service notice of the return was read. The 36,923 electors are Skerrit's figure (CMC via Demerara Waves, 18-20 Nov; WIC News, 1 Dec). Not confirmed: whether voter identification cards are required at this election, and any change to the Electoral Commission. Dissolution with effect from 18 Nov is from the Prime Minister's address and press reports; the proclamation in the Official Gazette was not read."
   },
   {
     "iso3": "GRD", "iso2": "gd", "numeric": "308", "name": "Grenada", "region": "North America",

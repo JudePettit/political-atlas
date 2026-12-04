@@ -58,7 +58,7 @@
         "name": "Local elections (communal and provincial people's assemblies)",
         "date": "2026-11-28",
         "status": "held",
-        "note": "Held on 28 November 2026 for councils in 1,541 municipalities and 69 provinces, with 162,864 candidates and 24,236,959 registered voters, according to the Independent National Authority for Elections (ANIE). ANIE's preliminary turnout at noon was 9.16% for the communal assemblies and 8.76% for the provincial assemblies; the later turnout figures and the results had not been published, and no date for results had been announced. Opposition parties including the FFS and the RCD fielded candidates."
+        "note": "Held on 28 November 2026 for councils in 1,541 municipalities and 69 provinces, with 162,864 candidates and 24,236,959 registered voters, according to the Independent National Authority for Elections (ANIE). On 29 November ANIE's president, Saad Arous, announced the preliminary results: turnout was 34.98% for the communal assemblies and 33.37% for the provincial assemblies. The FLN came first with 7,981 communal and 756 provincial seats, ahead of the RND (6,100 and 566), the El-Moustakbel Front (4,399 and 424), El-Binaa (1,902 and 288) and the MSP (1,579 communal seats); independent lists won 1,275 and 143. The provincial assemblies have 2,855 seats in all. Opposition parties including the FFS (821 and 43) and the RCD fielded candidates. The preliminary results can be challenged before the administrative courts (48 hours to file, five days for a ruling, then an appeal); final results are published by ANIE's provincial coordinators once appeals are settled. The final results, and the number of councils each party controls, had not been published by 4 December."
       },
       {
         "name": "Presidential election",
@@ -67,7 +67,7 @@
         "note": "Due at the end of Tebboune's second and constitutionally final term."
       }
     ],
-    "synopsis": "Algeria is governed by President Abdelmadjid Tebboune, re-elected in 2024, who sets policy, chairs the Council of Ministers and holds the defence portfolio; the military high command remains an influential actor. Prime Minister Sifi Ghrieb, a technocrat, has led the government since September 2025. The FLN stayed the largest party in the July 2026 legislative elections, which had record-low turnout, and the government relies on a pro-government majority in Parliament.",
+    "synopsis": "Algeria is governed by President Abdelmadjid Tebboune, re-elected in 2024, who sets policy, chairs the Council of Ministers and holds the defence portfolio; the military high command remains an influential actor. Prime Minister Sifi Ghrieb, a technocrat, has led the government since September 2025. The FLN stayed the largest party in the July 2026 legislative elections, which had record-low turnout, and the government relies on a pro-government majority in Parliament. The FLN also came first in the local elections of 28 November 2026, on preliminary results with turnout of about 35%.",
     "policies": [
       "Diversifying the economy beyond oil and gas, with emphasis on industry, mining and pharmaceutical production",
       "Expanding natural gas exports and energy partnerships with European countries, notably Italy and Germany",
@@ -82,8 +82,8 @@
       "Criticism by rights groups of restrictions on the press, opposition parties and civil society, including opposition complaints that candidate lists were rejected for the 2026 local elections",
       "Youth unemployment and pressure on purchasing power"
     ],
-    "lastVerified": "2026-11-28",
-    "reviewNote": "The parties in the Ghrieb cabinet are not confirmed; governingParties lists the three parties that the IPU calls the pro-government majority. No formal reappointment of Ghrieb after the July 2026 legislative elections was found, but official and press reports up to 5 November 2026 name him as Prime Minister. Party seat totals for the Council of the Nation could not be confirmed."
+    "lastVerified": "2026-12-04",
+    "reviewNote": "The parties in the Ghrieb cabinet are not confirmed; governingParties lists the three parties that the IPU calls the pro-government majority. No formal reappointment of Ghrieb after the July 2026 legislative elections was found, but official and press reports up to 5 November 2026 name him as Prime Minister. Party seat totals for the Council of the Nation could not be confirmed. The 28 Nov 2026 local election figures are ANIE's preliminary results announced by Saad Arous on 29 Nov, as reported by TSA, L'Express DZ and Algérie Eco (29 Nov); ANIE's and APS's own releases were not read. The appeal procedure is from Le Jeune Indépendant (30 Nov). Reports differ on some smaller parties' provincial seats (MSP 272 or 279; RCD 23 or 20), which are left out, and the published party rows do not add up to the stated totals. Check for the final results after the appeals."
   },
   {
     "iso3": "EGY",
